@@ -403,4 +403,4 @@ corrections to code-edition references. Keep `SKILL.md` lean; put depth in `refe
 
 ## License
 
-[MIT](LICENSE) © Matthew M. Emma / ibuilder. Built with Claude.
+[MIT](LICENSE) © Matthew M. Emma / iBuilder. Built with Claude.
