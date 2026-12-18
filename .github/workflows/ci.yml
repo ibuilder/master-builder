@@ -16,12 +16,24 @@ permissions:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # Keep the check name `verify (3.9)` / `verify (3.12)`. Adding `os` to the
+    # matrix would otherwise rename the jobs and break a required-check rule.
+    name: verify (${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         # Stdlib-only, so it must work on any supported Python without a lockfile.
-        python-version: ["3.9", "3.12"]
+        # ubuntu-latest is Ubuntu 26.04, and actions/python-versions publishes no
+        # CPython 3.9 build for that image (3.9.25 exists for 22.04 and 24.04
+        # only). Pin the 3.9 job to 24.04 — the newest image that can still
+        # install it — so the floor stays executed instead of being dropped.
+        # 3.12 keeps running on ubuntu-latest.
+        include:
+          - python-version: "3.9"
+            os: ubuntu-24.04
+          - python-version: "3.12"
+            os: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
