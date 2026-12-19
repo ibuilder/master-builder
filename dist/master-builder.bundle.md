@@ -4,7 +4,7 @@
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 1.3.0** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 1.3.1** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -3770,6 +3770,10 @@ notice deadlines can forfeit otherwise valid rights.
   A201 family these sit mainly in Articles 8 (time), 14 (termination or suspension) and 15 (claims); in
   FIDIC 2017, Clause 8 (including the Employer's suspension) and Clause 18 (Exceptional Events); in NEC4,
   compensation events and early warnings.
+- **Know the claim-notice clock.** In AIA A201-2017 a claim must be initiated within 21 days of the event
+  or of first recognizing it (§15.1.3); in FIDIC 2017 the notice of claim is due within 28 days of
+  becoming aware (Sub-Clause 20.2.1), and missing it can bar the claim. Other forms and amended contracts
+  differ — read the actual contract, not the standard form.
 - Give **written notice** within the deadline, even if the impact is not yet known — say so and promise
   updates.
 - Pass notices down to subcontractors and suppliers and require theirs up.
@@ -5943,4 +5947,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v1.3.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v1.3.1 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*

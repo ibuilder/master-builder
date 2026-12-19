@@ -2,6 +2,18 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.3.1] — 2026-12-19
+### Added
+- **`evals/results/2026-12-19-v1.3-ab.md`** (+ answers) — blinded A/B on the 14 behaviour cases added in
+  1.1–1.3: **no skill 8/14 PASS, with skill 14/14**. Ties on general practice a strong model knows; wins on
+  practitioner detail (floor-cycle multiplier, signed ICRA permit, FF&E responsibility matrix, wrap-up
+  enrollment, cost-to-complete discipline, modular design freeze).
+
+### Fixed
+- **`disruption-and-recovery.md` §2** — the skill arm cited the wrong A201 section for claim notices.
+  The reference now states the clocks: A201-2017 §15.1.3 (21 days) and FIDIC 2017 Sub-Clause 20.2.1
+  (28 days), and warns that amended contracts differ.
+
 ## [1.3.0] — 2026-12-19
 Money in the field, the superintendent's system, off-site construction, and what to do when the job stops.
 
