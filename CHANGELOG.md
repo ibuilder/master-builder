@@ -27,6 +27,11 @@ worked examples, 51 retrieval and 36 behaviour cases.
   tilt-up, data centers, licensed uses, schedule review and buyout), and `validate.py` now enforces the
   limit so it cannot regrow unnoticed.
 
+- **CI's "dist is in sync" check compared zip files byte for byte**, which fails whenever the builder's
+  zlib differs from the runner's (zlib-ng ships in Fedora and several Python builds) even with identical
+  contents. New `scripts/check_dist.py` compares text artifacts exactly and the two zips by member names
+  and bytes. Found when this release was built on a zlib-ng Python.
+
 ### Not done, stated plainly
 - **No blinded behaviour rerun for this release.** The 0.17 runs (two models, blinded) remain the latest
   graded evidence; the 15 new behaviour cases are well-formed and CI-checked but have not yet been graded
