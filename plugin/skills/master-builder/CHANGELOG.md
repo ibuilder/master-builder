@@ -2,6 +2,39 @@
 
 All notable changes to the **master-builder** skill.
 
+## [0.20.0] — 2026-12-19
+Places and asset types. The skill's dossiers covered four countries and no US state, while every live
+project it was used on was in the US; and two asset types it kept being asked about — data centers and
+licensed-use buildings — had no home.
+
+### Added
+- **US dossiers in `jurisdiction-dossiers.md`** — **Arizona / Maricopa County** (*the utility is the AHJ
+  that sets the finish date*: no statewide code, Rule 310 dust permits from 0.10 acre, AZPDES, Arizona
+  811, APS/SRP, ADOSH State Plan, ROC and TPT); **New York State and NYC** (*two code systems, one map*:
+  2025 Uniform Code effective 31 Dec 2025, NYC's own codes and new Existing Building Code, the All-Electric
+  Buildings Act suspended pending appeal, DOB NOW and site safety, LL97, OASAS); **New Jersey** (*one
+  statewide code, two editions at once*: 2024 I-Codes from 17 Aug 2026 with a grace period to 17 Feb
+  2027, the Rehabilitation Subcode, NJDEP's REAL rules with a climate-adjusted flood elevation).
+- **`references/mission-critical.md`** — data centers and other must-not-fail buildings: power as the
+  critical path, redundancy vocabulary (N+1, 2N, Tiers — and not claiming a Tier you have not certified),
+  air vs liquid cooling, the building and site, owner-direct long-lead procurement, commissioning L1–L5
+  and integrated systems testing, delivery and the owner's rep role.
+- **`references/healthcare-and-supportive-housing.md`** — licensed-use real estate: the license gates the
+  building; ASAM levels (and the 4th edition's integration of withdrawal management into level 3.7);
+  occupancy follows the program; FGI and behavioral-health design; payers, break-even per bed-day and the
+  operating gap; supportive and recovery housing (NARR, state certification, fair housing); LIHTC and
+  operating-subsidy stacks; siting and community.
+- **SKILL.md** — routing rows for both, and a protocol note that licensed uses invert the order.
+- **`examples/licensed-use-campus-walkthrough.md`** — a recovery campus and detox network underwritten
+  license-first, with the break-even arithmetic checked a second way.
+- Eval cases: 7 retrieval (**49/49**), 3 behaviour (**35 cases**).
+
+### Fixed
+- Three more retrieval terms collided with common substrings (`VA` in "value", `air` in "repair",
+  `rack` in "track"); replaced with distinctive phrases. Two cases (`data-center-power`,
+  `bed-day-breakeven`) now accept the new, more specific reference as a valid home alongside the old one —
+  a placement improvement, recorded rather than hidden.
+
 ## [0.19.0] — 2026-12-19
 Field operations. Five months of live preconstruction on large tilt-up warehouses taught the skill things
 it could only describe before; this release writes them down.

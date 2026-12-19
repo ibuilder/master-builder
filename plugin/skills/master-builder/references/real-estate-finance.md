@@ -203,7 +203,7 @@ the specifics to a CPA — eligibility turns on dates, property classes and elec
   the 10-year exclusion retained. Check whether a site sits in a *current* tract, not a 2018 one.
 - **LIHTC expanded** — a larger 9% allocation and a lower bond-financing test for the 4% credit, which
   brings more 4%/bond deals into feasibility. Pair it with operating subsidy for supportive housing
-  (supportive-housing stacks are covered in their own reference).
+  (see `healthcare-and-supportive-housing.md` §7).
 - **Green incentives curtailed.** **179D** (commercial efficiency deduction) ends for construction
   beginning after 30 June 2026 and **45L** (new energy-efficient homes) for homes acquired after that
   date; 48E solar and wind credits phase down on placed-in-service deadlines. Do not carry them in a pro
@@ -235,7 +235,7 @@ living, behavioral health, detox and residential treatment, child care, data cen
 - **Ramp-up is a real period.** Occupancy climbs over months while full staff is on payroll. Carry an
   operating reserve for the ramp and pre-opening costs (hiring, training, licensing surveys).
 - **The license gates the asset.** No license, no revenue; and a license is often tied to the operator
-  and the specific building.
+  and the specific building. See `healthcare-and-supportive-housing.md`.
 
 ---
 

@@ -4,7 +4,7 @@
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 0.19.0** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 0.20.0** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -23,7 +23,7 @@ The one behavior you lose versus the native Claude skill is *progressive disclos
 
 1. **The Master Builder Protocol** — the core reasoning method (from `SKILL.md`).
 2. **global-codes.md** — Any jurisdiction, code, permit, load, **fire/life-safety and egress, accessibility**, utility gates, or "is this allowed / how is it done in country X"
-3. **jurisdiction-dossiers.md** — **The localization procedure** for any place on Earth + a code-family router, four worked dossiers (UK, UAE, Australia, Canada), and a template
+3. **jurisdiction-dossiers.md** — **The localization procedure** for any place on Earth + a code-family router, worked dossiers (UK, UAE, Australia, Canada, **Arizona/Maricopa, New York State and NYC, New Jersey**), and a template
 4. **climate-building-science.md** — Climate → envelope and assemblies: vapour drive and drying, control layers, Köppen families, mixed climates, ground, durability, build window
 5. **development-lifecycle.md** — Site selection, feasibility, entitlements, due diligence, phase gates, stakeholders
 6. **real-estate-finance.md** — Pro formas, underwriting, returns, capital stack, construction loans, JV waterfalls
@@ -33,11 +33,13 @@ The one behavior you lose versus the native Claude skill is *progressive disclos
 10. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
 11. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
 12. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
-13. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
-14. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
-15. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
-16. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
-17. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
+13. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
+14. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
+15. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
+16. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
+17. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
+18. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
+19. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
 
 ====================================================================================================
 
@@ -123,6 +125,9 @@ relevant steps and let the rest inform your framing.
    landlord play, and that reframing changes the comps, tenants, and buyers. → `references/development-lifecycle.md`
    *If a building already stands, the order inverts — the structure is the fixed constraint and the
    program must be fitted to it.* → `references/adaptive-reuse.md`
+   *If the use needs a license (treatment, care, supportive housing), the order inverts the other way — the
+   license gates the building.* → `references/healthcare-and-supportive-housing.md`; for data centers and
+   other power-first buildings → `references/mission-critical.md`
 3. **Feasibility & the money** — Does it pencil? Sources and uses, development budget, return
    metrics, and the capital stack are the spine every other decision hangs from. → `references/real-estate-finance.md`
 4. **Regulatory path** — Land use/zoning/planning first, then building code, fire, energy,
@@ -155,7 +160,7 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | Read this | When the task involves |
 |---|---|
 | `references/global-codes.md` | Any jurisdiction, code, permit, load, **fire/life-safety and egress, accessibility**, utility gates, or "is this allowed / how is it done in country X" |
-| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, four worked dossiers (UK, UAE, Australia, Canada), and a template |
+| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, worked dossiers (UK, UAE, Australia, Canada, **Arizona/Maricopa, New York State and NYC, New Jersey**), and a template |
 | `references/climate-building-science.md` | Climate → envelope and assemblies: vapour drive and drying, control layers, Köppen families, mixed climates, ground, durability, build window |
 | `references/development-lifecycle.md` | Site selection, feasibility, entitlements, due diligence, phase gates, stakeholders |
 | `references/real-estate-finance.md` | Pro formas, underwriting, returns, capital stack, construction loans, JV waterfalls |
@@ -165,6 +170,8 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
 | `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
+| `references/mission-critical.md` | **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST |
+| `references/healthcare-and-supportive-housing.md` | **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks |
 | `references/adaptive-reuse.md` | Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards |
 | `references/digital-toolkit.md` | BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work |
 | `references/document-intelligence.md` | Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable** |
@@ -570,7 +577,10 @@ physics; this file is how you land somewhere new and assemble both into a govern
 4. Worked dossier — Dubai, UAE (*the AHJ depends on the plot*)
 5. Worked dossier — Australia (*published ≠ adopted*)
 6. Worked dossier — Canada (*a model code is not law*)
-7. Dossier template — for contributing a new jurisdiction
+7. Worked dossier — Arizona / Maricopa County, US (*the utility is the AHJ that sets the finish date*)
+8. Worked dossier — New York State and New York City, US (*two code systems, one map*)
+9. Worked dossier — New Jersey, US (*one statewide code, but two editions at once*)
+10. Dossier template — for contributing a new jurisdiction
 
 > **Everything specific below is provisional and decays fast.** Editions, fees, processing times, and
 > authority boundaries all move. Use this for *structure and the questions to ask*; **web-search the
@@ -773,7 +783,133 @@ north (`climate-building-science.md` §6).
 
 ---
 
-## 7. Dossier template — for contributing a new jurisdiction
+## 7. Worked dossier — Arizona / Maricopa County, US
+### *The lesson: the utility is the AHJ that sets the finish date*
+
+**Code family.** ICC, but **Arizona has no statewide building code for private buildings**: each city or
+county adopts its own I-Code edition with local amendments, so Phoenix, Glendale, Buckeye and the
+unincorporated county can differ. Find the adopted edition on the city's building-safety page for the
+exact parcel; do not assume the newest.
+
+**Land-use track.** City zoning and site-plan review; large industrial sites often need a preliminary
+and final site plan, a drainage report, and traffic studies, with retention required on site.
+
+**Technical track.** City building permit and inspections; a separate **Maricopa County Air Quality dust
+control permit** for any dust-generating operation that disturbs 0.10 acre (4,356 sf) or more, with
+trained dust-control staff on larger sites (Rule 310 basic training for 1–5 acre sites; a comprehensive-
+trained coordinator on larger ones). **ADEQ's AZPDES Construction General Permit** and a SWPPP for
+stormwater on one acre or more. **Arizona 811 (Blue Stake)** before any digging.
+
+**Utilities — the real gate.** An investor-owned utility (**APS**) and a public power provider (**SRP**) split the
+Phoenix metro, each with its own design process, standards and schedule. The utility's design
+(service count, transformer location, conduit routes) can differ from the engineer's drawings, and
+**permanent power is frequently the critical path** on industrial work. Get the utility's design early
+and coordinate the drawings to it. Water and sewer capacity letters from the city are a second gate.
+
+**Climate & hazards.** Hot desert (Köppen **BWh**). **Heat** shapes work hours, concrete placement and
+production; the **monsoon** (roughly June–September) brings dust storms, wind events and flash flooding
+that stop crane work and test temporary bracing. Caliche and expansive or collapsible soils drive
+geotechnical programs. Seismic demand is low in most of the metro.
+
+**Safety regime.** Arizona runs an **OSHA-approved State Plan (ADOSH)** for private employers — not
+federal OSHA (`site-logistics-safety.md` §5).
+
+**Licensure & commercial.** Contractors are licensed by the **Registrar of Contractors (ROC)** by
+classification. Arizona's **transaction privilege tax (TPT)** applies to prime contracting on a portion of
+gross receipts — carry it in the estimate. Arizona has prompt-pay statutes for private construction that
+set billing, approval and payment timelines and retention limits; read the current statute for the days
+and percentages.
+
+**The trap.** Treating power as a utility line item. On a 500,000 sf warehouse the zero-float path ran
+through the utility's design and transformer delivery, not the structure.
+
+**Verify.** The city's adopted code edition; the utility's current design and energization schedule; the
+dust permit category and training requirements; TPT rates for the city; ROC classification.
+
+---
+
+## 8. Worked dossier — New York State and New York City, US
+### *The lesson: two code systems, one map*
+
+**Code family.** Outside New York City, the **NYS Uniform Fire Prevention and Building Code** applies:
+the **2025 Uniform Code** (based on the 2024 I-Codes) and the 2025 Energy Code took effect **31 December
+2025**. **New York City writes its own Construction Codes** (the NYC Building Code and companions, based
+on but heavily amended from the I-Codes), and in December 2025 the City Council passed legislation for a
+**NYC Existing Building Code**. A site in Nassau County and a site in Queens are under different codes.
+
+**All-electric new buildings.** The state's All-Electric Buildings Act was to bar fossil-fuel equipment in
+most new buildings of seven stories or fewer from 1 January 2026, but in November 2025 the state agreed
+to **suspend implementation pending a federal appeal**. NYC's own Local Law 154 restricts fossil-fuel
+combustion in most new city buildings. Check the current status of both before designing systems.
+
+**Land-use track.** In NYC, zoning (the Zoning Resolution, amended by the 2024 "City of Yes" changes),
+and **ULURP** for rezonings and special permits, with community board review; landmarks review where
+designated. Outside the city, local zoning and SEQRA environmental review.
+
+**Technical track (NYC).** **DOB NOW** filings and permits; Site Safety Plans and licensed Site Safety
+Managers/Coordinators on larger jobs; **SST** training cards for workers; crane permits; FDNY for fire
+protection and alarm; special inspections; a Certificate of Occupancy (or TCO) at the end. DOB
+complaints, violations, stop-work orders and ECB/OATH hearings are public and worth monitoring weekly for
+your own lots — a DOB administrative problem can cost months.
+
+**Building performance.** **Local Law 97** carbon caps on most buildings over 25,000 sf, tightening in
+2030 (`adaptive-reuse.md` §6); facade inspections (FISP / Local Law 11); gas-piping inspections.
+
+**Health and licensed uses.** Treatment and residential programs need state agency approval (for
+addiction services, **OASAS**) before they open — the license gates the building
+(`healthcare-and-supportive-housing.md`).
+
+**Safety regime.** Federal OSHA for private employers (New York's State Plan covers public employees only),
+plus the city's site-safety layer.
+
+**Climate & hazards.** Humid continental to humid subtropical (Köppen **Dfa/Cfa**): mixed climate,
+freeze-thaw, coastal flood (use the current FEMA maps and the city's climate-resilience guidance), and
+wind for tall buildings.
+
+**The trap.** Using state code knowledge inside the five boroughs, or city practice on Long Island.
+
+**Verify.** Which code applies to the parcel; the all-electric status; DOB NOW requirements for the job
+type; whether the use needs a state license; LL97 coverage.
+
+---
+
+## 9. Worked dossier — New Jersey, US
+### *The lesson: one statewide code, but two editions at once*
+
+**Code family.** The **Uniform Construction Code (UCC)** is statewide and administered by the
+**Department of Community Affairs (DCA)**; local construction officials enforce it but do not write their
+own amendments. The **2024 I-Codes**, 2024 National Standard Plumbing Code and 2023 NEC were adopted
+effective **17 August 2026**, with a six-month **grace period to 17 February 2027**. During the grace
+period a design may follow either edition — pick one, name it on the drawings, and design the whole
+building to it. New Jersey's **Rehabilitation Subcode** governs work in existing buildings.
+
+**Land-use track.** Municipal planning and zoning boards (site plan, variances) under the Municipal Land
+Use Law, with county planning review; regional overlays — **Highlands**, **Pinelands**, the coastal zone
+(**CAFRA**) and the Meadowlands — each with its own authority.
+
+**Flood.** NJDEP's **REAL rules** (adopted 20 January 2026) replaced the old tidal design flood elevation
+with a **Climate-Adjusted Flood Elevation** (in tidal areas, FEMA's 100-year elevation plus four feet),
+created an **Inundation Risk Zone**, and expanded stormwater triggers to some reconstruction. A legacy
+window for older applications ran to 20 July 2026, with further transition guidance since; inland, the
+2023 Inland Flood Protection Rule already raised fluvial elevations. Check flood hazard area permits early
+on any site near water — the regulated floodplain is now larger than FEMA's.
+
+**Safety regime.** Federal OSHA for private employers (New Jersey's State Plan covers public employees
+only).
+
+**Licensure & commercial.** No general state license for commercial general contractors, but home
+improvement contractors and new-home builders register with the state; prevailing wage applies to public
+work and many subsidized projects.
+
+**The trap.** Assuming the newest code applies to a project already in design, or that FEMA's map defines
+the floodplain.
+
+**Verify.** The edition chosen during the grace period; NJDEP flood and wetlands jurisdiction for the
+site; regional overlay boundaries; municipal approvals and conditions.
+
+---
+
+## 10. Dossier template — for contributing a new jurisdiction
 
 Contributions welcome (see `CONTRIBUTING.md`). Keep dossiers short, structural, and honest about what
 must be verified — one that hard-codes fees and durations rots quickly; one that names the **authorities,
@@ -1404,7 +1540,7 @@ the specifics to a CPA — eligibility turns on dates, property classes and elec
   the 10-year exclusion retained. Check whether a site sits in a *current* tract, not a 2018 one.
 - **LIHTC expanded** — a larger 9% allocation and a lower bond-financing test for the 4% credit, which
   brings more 4%/bond deals into feasibility. Pair it with operating subsidy for supportive housing
-  (supportive-housing stacks are covered in their own reference).
+  (see `healthcare-and-supportive-housing.md` §7).
 - **Green incentives curtailed.** **179D** (commercial efficiency deduction) ends for construction
   beginning after 30 June 2026 and **45L** (new energy-efficient homes) for homes acquired after that
   date; 48E solar and wind credits phase down on placed-in-service deadlines. Do not carry them in a pro
@@ -1436,7 +1572,7 @@ living, behavioral health, detox and residential treatment, child care, data cen
 - **Ramp-up is a real period.** Occupancy climbs over months while full staff is on payroll. Carry an
   operating reserve for the ramp and pre-opening costs (hiring, training, licensing surveys).
 - **The license gates the asset.** No license, no revenue; and a license is often tied to the operator
-  and the specific building.
+  and the specific building. See `healthcare-and-supportive-housing.md`.
 
 ---
 
@@ -2299,7 +2435,7 @@ material cost alone.
   tests are critical-path activities near the end.
 - **Power.** Service size, the utility's design and transformer, switchgear lead times, and energization
   dates. On a speculative shell, power is often the last thing to arrive and the first thing a tenant asks
-  about; on a powered shell for a data center it is the whole point (mission-critical facilities have their own reference).
+  about; on a powered shell for a data center it is the whole point (see `mission-critical.md`).
 - **Office and tenant improvements** are usually a separate, later package; keep the shell's turnover
   definition (what "complete" means) written down.
 
@@ -2726,6 +2862,361 @@ liability in France/Spain and much of the civil-law world, inherent-defects insu
 statutory bond requirements on public work (US Miller Act and state "Little Miller" acts), enforceability
 of LDs and indemnities, lien rights, and the entire pricing environment. Get local broker and counsel
 input before treating any of the numbers or structures above as settled.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: mission-critical.md -->
+
+# Mission-Critical Facilities — data centers and buildings that cannot go down
+
+Read this for data centers (hyperscale, colocation, enterprise, edge, "AI factories"), powered shells,
+and other facilities where downtime is the failure mode: telecom, critical labs, some hospital systems.
+It is written for an owner's representative or a builder's project manager, not a design engineer — it
+names the decisions and the risks, and routes the engineering to the engineer of record.
+
+The governing fact for 2026: **power, not land or structure, decides where and when these buildings get
+built.** Rack densities climbing into the hundreds of kilowatts per rack for AI training have pushed
+cooling from air to liquid and pushed electrical gear and utility capacity onto every critical path.
+
+## Contents
+1. What makes it mission-critical
+2. Power is the critical path
+3. Redundancy and the vocabulary (Tier, N+1, 2N)
+4. Cooling — air, liquid, and both
+5. The building and the site
+6. Long-lead equipment and procurement
+7. Commissioning — levels 1 to 5
+8. Delivery models and the owner's rep role
+9. Where these projects go wrong
+10. Universal vs local
+11. Dated facts
+
+---
+
+## 1. What makes it mission-critical
+
+The building exists to keep a load running. Everything is judged by **availability**: what single
+failure, or maintenance activity, can take the load down? That one question drives redundancy, the
+electrical and mechanical topology, the testing program and the cost. A data hall costs far more per
+square foot than the shell around it, and most of the money sits in electrical and mechanical systems.
+
+Three kinds of project look alike from the outside and differ inside:
+- **Powered shell** — a warehouse-like building with utility capacity and pathways; the tenant fits out
+  (see `industrial-tiltup.md` for the shell).
+- **Turnkey / build-to-suit** — the developer delivers the full critical infrastructure to the tenant's
+  basis of design.
+- **AI / high-density hall** — liquid-cooled, very high rack density, often designed around one chip
+  generation, with a short and fixed delivery window tied to hardware arrival.
+
+---
+
+## 2. Power is the critical path
+
+- **Utility capacity.** Large campuses need tens to hundreds of megawatts. The utility's **will-serve**
+  letter, load study, interconnection queue and any transmission or substation work can run years and
+  decide the site. A site without a realistic power date is not a site.
+- **On-site substation and medium-voltage distribution**, often built by or for the utility under its
+  own standards and schedule.
+- **Backup power.** Diesel (or gas) generators sized for the critical load, with fuel storage — which
+  brings **air permits** for emissions and run hours, fire-code limits on fuel, and noise.
+- **UPS and batteries.** Increasingly lithium-ion, which brings energy-storage fire-code requirements
+  (the 2027 I-Codes add provisions for data centers and energy storage systems).
+- **Interim power.** Some projects bridge to the utility date with temporary or on-site generation;
+  price its permits, fuel and emissions limits honestly.
+
+Build the schedule backwards from the energization date and the hardware delivery date, not forwards
+from groundbreaking.
+
+---
+
+## 3. Redundancy and the vocabulary (Tier, N+1, 2N)
+
+- **N** — the capacity the load needs. **N+1** — one spare component. **2N** — two complete systems,
+  each able to carry the load. Distributed and block-redundant topologies sit in between.
+- **Concurrently maintainable** — any component can be taken out for maintenance without dropping the
+  load. **Fault tolerant** — any single failure is tolerated without dropping the load.
+- **Uptime Institute Tiers I–IV** describe these levels (Tier III is concurrently maintainable, Tier IV
+  fault tolerant), and certification of design and constructed facility is a separate, paid process.
+  **TIA-942** and **EN 50600** are other frameworks. Do not call a building "Tier III" unless it is
+  certified, or say "designed to Tier III principles".
+
+Redundancy is a cost decision the owner makes against the cost of downtime; make it explicit early.
+
+---
+
+## 4. Cooling — air, liquid, and both
+
+- **Air** (CRAH/CRAC units, hot/cold aisle containment, economizers) works to moderate densities.
+- **Liquid** — direct-to-chip cold plates fed by **coolant distribution units (CDUs)**, rear-door heat
+  exchangers, or immersion — is now standard for AI training hardware; industry forecasts expected
+  liquid-cooled capacity to overtake air cooling during 2026.
+- **Both, always.** Even fully liquid-cooled racks reject some heat to air (power shelves, memory,
+  storage, switches), so halls carry both systems.
+- **Heat rejection and water.** Chillers, dry coolers, cooling towers and adiabatic systems trade power
+  against water. Water use is now a permitting and community issue in many places; get the water source
+  and its approvals in writing.
+- **Building consequences.** Liquid cooling brings piping in or under the hall, leak detection, heavier
+  floor loads, and coordination that is denser than any office or warehouse.
+
+---
+
+## 5. The building and the site
+
+- **Structure.** Heavy floor and roof loads (racks, batteries, rooftop equipment), vibration limits,
+  and wide clear spans.
+- **Envelope and security.** Physical security layers, setbacks, anti-ram barriers, controlled entries.
+- **Fire protection.** Pre-action sprinklers, clean-agent suppression in some rooms, very early smoke
+  detection, and NFPA 75/76 where adopted or specified; energy-storage rooms have their own rules.
+- **Site.** Generator yards, fuel, substation, fiber diversity (two separate routes in), stormwater,
+  noise at the property line, and room for the next phase.
+- **Community and permitting.** Noise, water, diesel emissions and tax incentives make data centers
+  politically visible; plan for public hearings and conditions.
+
+---
+
+## 6. Long-lead equipment and procurement
+
+Large power transformers, medium-voltage switchgear, generators, UPS, busway, CDUs and chillers carry
+lead times measured in quarters or years (`construction-delivery.md` §4). Common practice:
+**owner-direct procurement** or early **reservation agreements** with manufacturers, standardized
+designs repeated across sites, factory witness testing, and an expediting log tied to the CPM. The
+contractor installs equipment it did not buy, so the interfaces (who receives, stores, insures, sets and
+warranties) must be written down.
+
+Metals tariffs hit this equipment hard: transformers, switchgear and conductors are copper- and
+steel-heavy. Run the tariff-exposure check from `construction-delivery.md` §3.
+
+---
+
+## 7. Commissioning — levels 1 to 5
+
+Commissioning proves the redundancy works. The common staged program:
+
+| Level | What it proves |
+|---|---|
+| L1 | Factory witness testing of major equipment |
+| L2 | Site acceptance — delivered undamaged, installed per manufacturer |
+| L3 | Start-up of each piece of equipment |
+| L4 | Functional performance testing of each system |
+| L5 | **Integrated systems testing (IST)** — the whole facility under simulated load, including failure scenarios (utility loss, generator start, transfer, cooling failure) |
+
+Load banks, failure scenarios and the scripts for each are planned months ahead. IST is usually on the
+critical path, and a failed scenario means rework and a retest. Budget time for it honestly.
+
+---
+
+## 8. Delivery models and the owner's rep role
+
+Delivery is usually design-build or CM at risk with heavy early-trade involvement (electrical and
+mechanical design-assist), and often a **program** of repeated buildings rather than a single project.
+The owner's representative manages the basis of design, the utility, owner-furnished equipment,
+commissioning, change control and the schedule against hardware delivery. Speed and repeatability beat
+custom optimization; a design that changes building to building loses the learning curve.
+
+---
+
+## 9. Where these projects go wrong
+
+- Power date assumed rather than contracted.
+- Owner-furnished equipment arrives late or without the interface agreements.
+- Design churn as chip generations change cooling and power assumptions mid-project.
+- Commissioning compressed at the end, so IST fails or is rushed.
+- Water, noise or emissions conditions discovered at a public hearing rather than in due diligence.
+- A powered shell sold as "data-center ready" without the utility capacity behind it.
+
+---
+
+## 10. Universal vs local
+
+Redundancy logic, commissioning and the power-first schedule are universal. Local: the utility's process
+and tariff, air permits for generators, water rights and use limits, the fire code's treatment of
+energy storage, tax incentives (sales-tax exemptions on equipment are common in US states), and grid
+connection rules abroad (EU grid queues, national data-center energy rules).
+
+---
+
+## 11. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| Liquid-cooled capacity forecast to exceed air during 2026 | 2026-04-22 | 2027-04-30 |
+| 2027 I-Codes add data-center and energy-storage provisions | 2026-11-30 | 2027-06-30 |
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: healthcare-and-supportive-housing.md -->
+
+# Licensed-Use Real Estate — healthcare, treatment and supportive housing
+
+Some buildings are worth nothing until a regulator says a particular operator may run a particular
+program inside them. Read this for addiction treatment and detox, behavioral health, residential care,
+recovery and supportive housing, clinics, and similar projects — and for any development where the
+**license, not the building permit, is the gate**.
+
+The order inverts. In ordinary development you secure the site, design, permit and build, then lease.
+Here you confirm that the **program can be licensed and paid for** at this site by this operator first;
+the building follows the license.
+
+## Contents
+1. The license gates the building
+2. Program levels decide the building (the ASAM example)
+3. Occupancy follows the program
+4. Design guidelines and approvals
+5. Who pays — rates, payers and the operating gap
+6. Supportive and recovery housing
+7. Capital stacks for mission-driven projects
+8. Siting and community
+9. Where these projects go wrong
+10. Universal vs local
+
+---
+
+## 1. The license gates the building
+
+- **Identify the licensing agency and the license type before choosing a site.** In New York, addiction
+  treatment programs are certified by **OASAS**, mental health programs by OMH, and hospitals and nursing
+  homes by the Department of Health; other states split these duties differently.
+- **Some licenses need prior approval of the need or the site** (a certificate of need, or a program
+  approval process that reviews location, capacity and operator). That review can take longer than design
+  and construction together.
+- **The license usually attaches to an operator at a location.** Moving, expanding or changing the
+  operator can mean a new approval. Structure leases and ownership so the licensed operator can stay.
+- **Four ways to get a license:** apply as a new operator; partner with an existing licensed operator;
+  acquire an operator; or build for, and lease to, a licensed operator. Each trades time against control.
+  Compare them explicitly.
+
+Corporate structure (who holds the license, who owns the real estate, and how money moves between them,
+including to any affiliated nonprofit) is regulated in health care. Get health-care counsel before
+fixing it.
+
+---
+
+## 2. Program levels decide the building (the ASAM example)
+
+For addiction treatment, the **ASAM Criteria** define levels of care that payers and licensors use. The
+**4th edition (2023)** keeps the broad levels (outpatient, intensive outpatient, residential, inpatient)
+and **integrates withdrawal management into the x.7 levels**, so a medically managed residential level
+(3.7) now covers both treatment and withdrawal management, with a "3.7 BIO" variant for programs able to
+give IV medications. Many states and payers are still moving from the 3rd edition's separate "-WM"
+levels. **Confirm which edition the licensor and the payers in that state use** before designing, because
+the level sets staffing (nursing around the clock, physician availability), the rooms needed (exam,
+medication, observation, nursing station sightlines), and therefore the building.
+
+The same logic applies elsewhere: the licensed program level (crisis stabilization, residential mental
+health, assisted living, skilled nursing) sets staffing and space before any architect draws.
+
+---
+
+## 3. Occupancy follows the program
+
+Building-code occupancy depends on whether residents can evacuate on their own and on the care given:
+
+- People who can self-evacuate, with limited supervision → often residential (R-2 or R-4 type
+  classifications in the I-Codes).
+- More than a threshold number of people receiving custodial care, or people who cannot self-evacuate →
+  institutional (I-1, I-2) classifications, with sprinklers, smoke compartments, corridor and door
+  requirements, and much higher cost.
+
+Read the adopted code's definitions and thresholds for the exact cut-offs (`global-codes.md` §2); a
+program that slides across a threshold mid-design can force a new building type. The licensing agency
+often has its own physical-plant rules on top of the building code.
+
+---
+
+## 4. Design guidelines and approvals
+
+- **FGI Guidelines** (Facility Guidelines Institute) for hospitals, outpatient and residential health,
+  care and support facilities are adopted or referenced by many states; check the edition.
+- **Behavioral-health safety.** Ligature-resistant fixtures and hardware, sightlines, secure outdoor
+  space, and anti-barricade doors in rooms where people may be at risk. These drive door hardware,
+  plumbing fixtures, ceilings and furniture across the building.
+- **Agency plan review.** Licensing agencies often review drawings separately from the building
+  department. Put both reviews on the schedule.
+
+---
+
+## 5. Who pays — rates, payers and the operating gap
+
+Underwrite the operation first (`real-estate-finance.md` §11):
+
+- **Payers and rates.** Medicaid (often the largest payer for addiction treatment), Medicare where it
+  applies, commercial insurance, and self-pay. State Medicaid rates are published fee schedules or
+  negotiated; commercial rates vary by contract. Use the actual rate for the level of care in that
+  state, dated.
+- **Break-even per bed-day.** Annual cost ÷ (beds × 365 × occupancy). Compare with the blended payer rate.
+  If break-even is higher, the gap must be funded every year, by grants, philanthropy, or a sponsor.
+- **Staffing is set by the license.** Model it from the required ratios and shifts; it is most of the cost.
+- **Ramp-up and pre-opening.** Occupancy builds over months; licensing surveys, hiring and training
+  happen before revenue. Carry a reserve.
+- **Location changes the answer.** Rent and wages can make the same program profitable in one city and
+  marginal in another; rank sites on margin, not need alone.
+
+---
+
+## 6. Supportive and recovery housing
+
+- **Supportive housing** pairs affordable apartments with on-site services for people leaving
+  homelessness or with disabilities. Tenants usually hold leases. It is financed like affordable housing
+  (§7) plus a services contract.
+- **Recovery housing** (recovery residences, sober living) is peer-supported housing without clinical
+  treatment on site. Standards come from the **National Alliance for Recovery Residences (NARR)** and,
+  in some states, state certification (New York OASAS certifies some recovery residences); Oxford House
+  is a self-run model. Certification often decides access to referrals and funding.
+- **A continuum** (step-up / step-down between treatment, transitional and permanent housing) is a set of
+  separately licensed or unlicensed programs. Map each step to its license, occupancy, funding source and
+  operator before designing a campus that holds several.
+- **Fair housing.** Residents in recovery and people with disabilities are protected under federal fair
+  housing law; zoning that singles out group homes can be challenged. Get land-use counsel for
+  contested sites.
+
+---
+
+## 7. Capital stacks for mission-driven projects
+
+- **LIHTC** (9% competitive, 4% with tax-exempt bonds) — expanded under the 2025 tax law
+  (`real-estate-finance.md` §10).
+- **Operating and rental subsidy** — Section 8 project-based vouchers, HUD Continuum of Care, Section 811,
+  and state programs (in New York, ESSHI funds services and operations for supportive housing; in New
+  York City, NYC 15/15). Without operating subsidy, supportive housing rarely works.
+- **Capital grants and settlement funds** — state capital programs and opioid-settlement funds; the
+  latter flow through states and counties, and county allocations are often small.
+- **Health-care capital** — conventional debt for a licensed operator with payer contracts; HUD 232 for
+  some residential care.
+- **Philanthropy** for the operating gap and amenities that payers do not cover.
+
+Every source has its own compliance period, rent and income limits, and reporting. Stack them on one
+sources-and-uses with each source's restrictions beside it.
+
+---
+
+## 8. Siting and community
+
+Treatment and supportive-housing sites draw community opposition more than almost any other use. Plan
+for it: early meetings with elected officials and community boards (in New York City, community board
+review is part of the process for many projects), clear operating commitments (security, staffing,
+neighbor contact), and a record of outcomes. Proximity to transit, hospitals and partner services
+matters more than land cost.
+
+---
+
+## 9. Where these projects go wrong
+
+- Building before the license is secured, or on a site the licensor will not approve.
+- Designing to the wrong level of care or ASAM edition, so staffing and rooms do not match the license.
+- An occupancy that changes mid-design as the program changes.
+- An operating gap nobody funded beyond year one.
+- Relying on settlement or grant money that is smaller or slower than expected.
+- Corporate structures that move money between a licensed entity and affiliates in ways regulators do not
+  allow.
+
+---
+
+## 10. Universal vs local
+
+The sequence (license, then building), break-even per bed-day and the occupancy logic travel. Almost
+everything else is local: which agency licenses what, certificate-of-need rules, Medicaid rates and
+covered services, supportive-housing subsidy programs, and the code's institutional thresholds. Name the
+state and the agency in every answer, and verify the current rules with the agency.
 
 ----------------------------------------------------------------------------------------------------
 
@@ -3812,4 +4303,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v0.19.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v0.20.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*

@@ -141,7 +141,7 @@ material cost alone.
   tests are critical-path activities near the end.
 - **Power.** Service size, the utility's design and transformer, switchgear lead times, and energization
   dates. On a speculative shell, power is often the last thing to arrive and the first thing a tenant asks
-  about; on a powered shell for a data center it is the whole point (mission-critical facilities have their own reference).
+  about; on a powered shell for a data center it is the whole point (see `mission-critical.md`).
 - **Office and tenant improvements** are usually a separate, later package; keep the shell's turnover
   definition (what "complete" means) written down.
 

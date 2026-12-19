@@ -95,6 +95,9 @@ relevant steps and let the rest inform your framing.
    landlord play, and that reframing changes the comps, tenants, and buyers. → `references/development-lifecycle.md`
    *If a building already stands, the order inverts — the structure is the fixed constraint and the
    program must be fitted to it.* → `references/adaptive-reuse.md`
+   *If the use needs a license (treatment, care, supportive housing), the order inverts the other way — the
+   license gates the building.* → `references/healthcare-and-supportive-housing.md`; for data centers and
+   other power-first buildings → `references/mission-critical.md`
 3. **Feasibility & the money** — Does it pencil? Sources and uses, development budget, return
    metrics, and the capital stack are the spine every other decision hangs from. → `references/real-estate-finance.md`
 4. **Regulatory path** — Land use/zoning/planning first, then building code, fire, energy,
@@ -127,7 +130,7 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | Read this | When the task involves |
 |---|---|
 | `references/global-codes.md` | Any jurisdiction, code, permit, load, **fire/life-safety and egress, accessibility**, utility gates, or "is this allowed / how is it done in country X" |
-| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, four worked dossiers (UK, UAE, Australia, Canada), and a template |
+| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, worked dossiers (UK, UAE, Australia, Canada, **Arizona/Maricopa, New York State and NYC, New Jersey**), and a template |
 | `references/climate-building-science.md` | Climate → envelope and assemblies: vapour drive and drying, control layers, Köppen families, mixed climates, ground, durability, build window |
 | `references/development-lifecycle.md` | Site selection, feasibility, entitlements, due diligence, phase gates, stakeholders |
 | `references/real-estate-finance.md` | Pro formas, underwriting, returns, capital stack, construction loans, JV waterfalls |
@@ -137,6 +140,8 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
 | `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
+| `references/mission-critical.md` | **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST |
+| `references/healthcare-and-supportive-housing.md` | **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks |
 | `references/adaptive-reuse.md` | Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards |
 | `references/digital-toolkit.md` | BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work |
 | `references/document-intelligence.md` | Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable** |
