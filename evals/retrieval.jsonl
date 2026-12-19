@@ -4,7 +4,7 @@
 {"id": "vapour-barrier-side", "question": "Which side of the wall does the vapour barrier go on in Manitoba?", "terms": ["vapour retarder", "drying", "warm side", "condensation", "control layers"], "expect": ["climate-building-science.md"]}
 {"id": "mould-tropics", "question": "Our air-conditioned hotel in Bangkok keeps growing mould inside the exterior walls. Why?", "terms": ["cooling-dominated", "dry inward", "permeable", "advection", "humid"], "expect": ["climate-building-science.md"]}
 {"id": "does-it-pencil", "question": "Here's a development pro forma. Does this deal actually pencil?", "terms": ["reconcile", "defect", "NOI", "verdict", "assumption"], "expect": ["pro-forma-review.md"]}
-{"id": "interest-reserve", "question": "How do I model the interest reserve on a construction loan?", "terms": ["interest reserve", "circularity", "draw", "S-curve", "iteratively"], "expect": ["real-estate-finance.md"]}
+{"id": "interest-reserve", "question": "How do I model the interest reserve on a construction loan?", "terms": ["interest reserve", "circularity", "draws", "S-curve", "iteratively"], "expect": ["real-estate-finance.md"]}
 {"id": "jv-promote", "question": "How does the promote work in a JV waterfall with an 8% pref?", "terms": ["waterfall", "promote", "preferred return", "hurdle", "catch-up"], "expect": ["real-estate-finance.md"]}
 {"id": "hbu", "question": "I own a site. How do I decide the highest and best use?", "terms": ["highest-and-best-use", "legally permissible", "financially feasible", "site control", "entitlement"], "expect": ["development-lifecycle.md"]}
 {"id": "delivery-method", "question": "Should we use design-build or CM at risk for a complex hospital?", "terms": ["delivery method", "CMAR", "design-build", "GMP", "cost certainty"], "expect": ["construction-delivery.md"]}
@@ -34,3 +34,9 @@
 {"id": "oz-2", "question": "Is my site still in an Opportunity Zone after the new law?", "terms": ["Opportunity Zone", "designat", "step-up", "rural"], "expect": ["real-estate-finance.md"]}
 {"id": "assumable-va", "question": "Should I assume the seller's 2.9% VA loan on this house?", "terms": ["assum", "VA", "entitlement", "equity gap"], "expect": ["real-estate-finance.md"]}
 {"id": "bed-day-breakeven", "question": "What rate per bed-day does a 32-bed residential program need to break even?", "terms": ["bed-day", "break-even", "occupancy", "staffing"], "expect": ["real-estate-finance.md"]}
+{"id": "p6-print-dcma", "question": "I only have a PDF print of the GC's P6 schedule. How do I check whether it's any good?", "terms": ["print", "DCMA", "native file", "float", "calendar"], "expect": ["schedule-forensics.md"]}
+{"id": "line-of-balance", "question": "Where do my subcontractor crews cross or stack on this schedule?", "terms": ["line-of-balance", "flowline", "crew", "cross"], "expect": ["schedule-forensics.md"]}
+{"id": "double-stack-tilt", "question": "Should we double-stack the tilt panels on this warehouse slab?", "terms": ["double-stacked", "casting", "panel", "slab"], "expect": ["industrial-tiltup.md"]}
+{"id": "lntp-procurement-only", "question": "Write a procurement-only scope for joists and deck under our limited notice to proceed.", "terms": ["procurement-only", "LNTP", "lock-in", "erection"], "expect": ["construction-delivery.md"]}
+{"id": "osha-fall-zone", "question": "Who is allowed inside the fall zone while we tilt panels, and which OSHA section says so?", "terms": ["fall zone", "1926.1425", "1926.704", "State Plan"], "expect": ["site-logistics-safety.md"]}
+{"id": "utility-single-service", "question": "The utility's design shows one service but our drawings show two. What do I do?", "terms": ["pothole", "inverts", "crossing", "utility company"], "expect": ["document-intelligence.md"]}

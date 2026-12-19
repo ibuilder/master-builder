@@ -105,6 +105,8 @@ relevant steps and let the rest inform your framing.
 6. **Delivery strategy** — How to buy it, build it, sequence it, and control it: delivery method,
    contract form, estimate, schedule, procurement, long-leads. → `references/construction-delivery.md`;
    for getting reliable numbers *out of* the drawings, specs, and priced submittals → `references/document-intelligence.md`
+   for reviewing or rebuilding a schedule → `references/schedule-forensics.md`; for the site plan, cranes and
+   safety → `references/site-logistics-safety.md`
 7. **Risk** — Name the risks, then *allocate* them (to whoever can best control, price, *and* absorb
    each — via contract, insurance, bond, contingency, or design) and *mitigate* what remains. A risk
    nobody was assigned is carried by the owner by default. → `references/risk-insurance.md`
@@ -130,7 +132,10 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | `references/development-lifecycle.md` | Site selection, feasibility, entitlements, due diligence, phase gates, stakeholders |
 | `references/real-estate-finance.md` | Pro formas, underwriting, returns, capital stack, construction loans, JV waterfalls |
 | `references/pro-forma-review.md` | Reviewing/critiquing/stress-testing an existing model or deal — model-integrity audit, "does this pencil", forensic reconciliation |
-| `references/construction-delivery.md` | Delivery methods, contracts, estimating, scheduling, **delay analysis and EOT claims**, procurement, construction admin, controls |
+| `references/construction-delivery.md` | Delivery methods, contracts, estimating, **tariff exposure**, scheduling, **delay analysis and EOT claims**, procurement, **buyout and scope exhibits, LNTP and procurement-only packages**, construction admin, controls |
+| `references/schedule-forensics.md` | Reviewing a CPM schedule — **rebuilding logic from a PDF print**, DCMA 14-point, the real critical path, Monte Carlo and hidden buffer, resource loading, **line-of-balance crossings**, marking up another party's schedule |
+| `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
+| `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
 | `references/adaptive-reuse.md` | Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards |
 | `references/digital-toolkit.md` | BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work |
@@ -191,6 +196,10 @@ whole project; it does not replace licensed judgment or a permit.
 - **The reference filenames in this skill are navigation, not citations.** `global-codes.md §2` tells
   *you* where to look; it means nothing to the user and reads as a leaked internal note. Cite the
   actual authority instead — the code section, the standard, the hazard map.
+- **Check every citation before it ships.** Any deliverable that cites a code section, regulation or
+  standard — especially safety rules — gets each citation opened at the source and confirmed (number,
+  requirement, conditions, jurisdiction) before it goes out, by an independent reviewer or sub-agent
+  where one is available. In practice this step finds errors in plans that otherwise look finished.
 - **A check you cannot verify is not a check.** If you sanity-test a figure, the test itself has to be
   right: carry the units through it and confirm the arithmetic lands in the same order of magnitude as
   the claim. A "sanity check" that is itself wrong by a factor of a thousand is worse than none — it

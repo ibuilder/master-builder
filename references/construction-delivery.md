@@ -136,6 +136,9 @@ design maturity and risk. State currency + date on every number.
   deliverable Matt has produced on live projects.)
 
 
+For reviewing, rebuilding, health-checking, resource-loading or marking up a schedule — especially a PDF
+print with no native file — see `schedule-forensics.md`.
+
 ### Delay analysis — how you prove it, not just assert it
 
 When the job runs late, "who caused it" stops being a conversation and becomes an evidentiary exercise.
@@ -304,6 +307,9 @@ work, not just describe it.
 - **Non-Conformance Reports (NCRs)** and formal notices — document defective/nonconforming work,
   the disposition (rework/repair/accept-by-concession), and prevention. A paper trail that protects
   the project.
+- **Logistics and safety planning** — phased site plans, crane and lift plans, fall zones, OSHA and State
+  Plan citations, heat, and QA/QC hold points: `site-logistics-safety.md`. For warehouse and tilt-up
+  sequencing: `industrial-tiltup.md`.
 - **Safety** — the non-negotiable. OSHA (US, incl. OSHA 30), CDM Regulations (UK), local equivalents.
   Safety is a leading indicator of a well-run job; a chaotic site is an unsafe site and usually a
   late one. Design for safety and constructability, plan the high-risk sequences, and never let

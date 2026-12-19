@@ -2,6 +2,45 @@
 
 All notable changes to the **master-builder** skill.
 
+## [0.19.0] — 2026-12-19
+Field operations. Five months of live preconstruction on large tilt-up warehouses taught the skill things
+it could only describe before; this release writes them down.
+
+### Added
+- **`references/schedule-forensics.md`** — reading a P6/MS Project **print** with no native file (what is
+  knowable, inferable, unknowable); rebuilding logic from date arithmetic; the **DCMA 14-point** screen;
+  where the critical path really runs (permanent power, life-safety acceptance, procurement, equipment
+  vendors, named weather allowances); **Monte Carlo** percentiles and pulling **hidden buffer** into a
+  named one; resource loading and **line-of-balance** crossings (the slab-cure crossing); a triage of
+  logic fix vs crew fix vs no fix; how to mark up someone else's schedule.
+- **`references/industrial-tiltup.md`** — the big-box warehouse: the numbers that drive it, the
+  slab-first sequence, **single-layer vs double-stacked casting**, crane selection and pick sequencing,
+  bracing and the open-building period, stick-built vs **panelized** (all-steel and hybrid wood) roofs,
+  docks, ESFR and fire pumps, powered shells, early procurement, and where these jobs go wrong.
+- **`references/site-logistics-safety.md`** — one plan per phase, the **space check**, lift plans and
+  fall zones, the US federal subparts most cited and **how each is commonly mis-cited**, State Plans
+  (Arizona ADOSH; NY and NJ public-sector only) and NYC's site-safety layer, **heat without a federal
+  standard**, QA/QC hold points, and the **citation check**.
+- **`construction-delivery.md`** — **buyout and scope exhibits** (the exhibit skeleton, the scope-gap
+  matrix and classic orphans, buyout-gap RFIs, LNTP and **procurement-only** early releases with a price
+  lock-in letter, partial awards, bid leveling, one price per change item, the owner- and
+  design-furnished register); equipment-driven projects; phasing on a live operating site.
+- **`document-intelligence.md`** — drawn/scaled/assumed tags carried into models; check which discipline
+  sheets exist before modeling; "LOD 500" is field-verified, never document-derived; utility crossings,
+  potholing, and checking the drawings against the utility company's own design.
+- **SKILL.md** — a "check every citation before it ships" rule; routing rows and protocol pointers for
+  the three new references.
+- **`examples/tiltup-precon-walkthrough.md`** — an anonymized preconstruction review of a ~495,000 sf
+  tilt-up warehouse: schedule found at ~P01 with the path through permanent power, a slab-cure crossing,
+  double-stacked casting cutting same-crew overlaps 28 → 5, logistics space conflicts, and **seven OSHA
+  citation errors** caught by an independent check.
+- Eval cases: 6 retrieval (**42/42**), 7 behaviour (**32 cases**).
+
+### Fixed
+- Retrieval case `interest-reserve` used the term `draw`, which substring-matches every "drawing" in the
+  corpus; it began misrouting once document content grew. Now `draws`. A term-collision, not a content
+  regression — recorded so the next one is recognized faster.
+
 ## [0.18.0] — 2026-12-19
 The freshness pass. Five months of the industry moving, brought into the references, with a mechanism so
 the next five months cannot slip past silently.
