@@ -106,7 +106,9 @@ relevant steps and let the rest inform your framing.
    contract form, estimate, schedule, procurement, long-leads. → `references/construction-delivery.md`;
    for getting reliable numbers *out of* the drawings, specs, and priced submittals → `references/document-intelligence.md`
    for reviewing or rebuilding a schedule → `references/schedule-forensics.md`; for the site plan, cranes and
-   safety → `references/site-logistics-safety.md`
+   safety → `references/site-logistics-safety.md`; for towers → `references/high-rise-construction.md`; for
+   work inside an operating building → `references/occupied-renovation.md`; and always plan the finish
+   **backward from occupancy** → `references/turnover-and-closeout.md`
 7. **Risk** — Name the risks, then *allocate* them (to whoever can best control, price, *and* absorb
    each — via contract, insurance, bond, contingency, or design) and *mitigate* what remains. A risk
    nobody was assigned is carried by the owner by default. → `references/risk-insurance.md`
@@ -134,6 +136,9 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | `references/pro-forma-review.md` | Reviewing/critiquing/stress-testing an existing model or deal — model-integrity audit, "does this pencil", forensic reconciliation |
 | `references/construction-delivery.md` | Delivery methods, contracts, estimating, **tariff exposure**, scheduling, **delay analysis and EOT claims**, procurement, **buyout and scope exhibits, LNTP and procurement-only packages**, construction admin, controls |
 | `references/schedule-forensics.md` | Reviewing a CPM schedule — **rebuilding logic from a PDF print**, DCMA 14-point, the real critical path, Monte Carlo and hidden buffer, resource loading, **line-of-balance crossings**, marking up another party's schedule |
+| `references/high-rise-construction.md` | Towers — the **concrete floor cycle**, reshoring, steel tiers, **tower cranes and hoists** as the fit-out schedule, the stacking diagram, the envelope chase, risers and temporary systems, sidewalk sheds and neighbors |
+| `references/occupied-renovation.md` | Building inside an **operating** facility — phasing and swing space, shutdowns and tie-ins, **hospital ICRA 2.0 and interim life safety**, working between events at venues, protecting museum collections |
+| `references/turnover-and-closeout.md` | **Planning backward from occupancy** — life-safety acceptance (fire alarm, sprinklers, fire pump, smoke control, emergency power), TCO and final CO, commissioning, rolling punch, closeout documents, phased turnover |
 | `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
 | `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |

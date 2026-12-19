@@ -2,6 +2,29 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.1.0] — 2026-12-19
+The work most of a New York builder's career is spent on, and the skill had almost nothing about: towers,
+renovating buildings that stay open, and getting a building occupied.
+
+### Added
+- **`references/high-rise-construction.md`** — the tower as a production line; the **concrete floor
+  cycle** (formwork systems, reshoring, PT stressing, inspections — and why every extra day multiplies by
+  the floor count); steel tiers and column shortening; **tower cranes and hoists**, where hoist capacity is
+  the fit-out schedule and elevator turnover for construction use is a critical milestone; the stacking
+  diagram; the envelope chase; risers and temporary systems; NYC sidewalk sheds under Local Laws 48 and 51
+  of 2025 (90-day permits); neighbors and adjacent buildings.
+- **`references/occupied-renovation.md`** — start from the operation; phasing, swing space and the
+  capacity ledger; compressed seasons; shutdowns, tie-ins and impairments with fire watch; hospitals —
+  **ASHE ICRA 2.0** (activity type × patient risk group → class of precautions), interim life safety,
+  state health approvals; venues between events; museums and collections; separation, noise, dust and
+  vibration.
+- **`references/turnover-and-closeout.md`** — **plan backward from occupancy**: the occupancy chain,
+  life-safety acceptance as the real critical path (fire alarm, sprinklers and fire pumps, smoke control,
+  emergency power, integrated testing, elevators), TCO vs final CO, commissioning, rolling punch,
+  closeout documents collected during the job, phased turnover, a backward-planning checklist.
+- **SKILL.md** routing rows and protocol pointers; `construction-delivery.md` links to closeout.
+- Eval cases: 6 retrieval (**57/57**), 5 behaviour (**41 cases**).
+
 ## [1.0.1] — 2026-12-19
 First model run of the 15 behaviour cases added in 0.18–1.0, and the fixes it found.
 
