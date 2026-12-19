@@ -13,6 +13,8 @@ All notable changes to the **master-builder** skill.
 - **`disruption-and-recovery.md` §2** — the skill arm cited the wrong A201 section for claim notices.
   The reference now states the clocks: A201-2017 §15.1.3 (21 days) and FIDIC 2017 Sub-Clause 20.2.1
   (28 days), and warns that amended contracts differ.
+- Retrieval case `delay-claim` now also accepts `disruption-and-recovery.md`, whose claims section (§8)
+  is a legitimate home for testing an extension-of-time claim alongside `construction-delivery.md` §4.
 
 ## [1.3.0] — 2026-12-19
 Money in the field, the superintendent's system, off-site construction, and what to do when the job stops.
