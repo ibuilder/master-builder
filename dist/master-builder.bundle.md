@@ -4,7 +4,7 @@
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 1.0.1** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 1.3.1** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -30,16 +30,26 @@ The one behavior you lose versus the native Claude skill is *progressive disclos
 7. **pro-forma-review.md** — Reviewing/critiquing/stress-testing an existing model or deal — model-integrity audit, "does this pencil", forensic reconciliation
 8. **construction-delivery.md** — Delivery methods, contracts, estimating, **tariff exposure**, scheduling, **delay analysis and EOT claims**, procurement, **buyout and scope exhibits, LNTP and procurement-only packages**, construction admin, controls
 9. **schedule-forensics.md** — Reviewing a CPM schedule — **rebuilding logic from a PDF print**, DCMA 14-point, the real critical path, Monte Carlo and hidden buffer, resource loading, **line-of-balance crossings**, marking up another party's schedule
-10. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
-11. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
-12. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
-13. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
-14. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
-15. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
-16. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
-17. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
-18. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
-19. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
+10. **high-rise-construction.md** — Towers — the **concrete floor cycle**, reshoring, steel tiers, **tower cranes and hoists** as the fit-out schedule, the stacking diagram, the envelope chase, risers and temporary systems, sidewalk sheds and neighbors
+11. **occupied-renovation.md** — Building inside an **operating** facility — phasing and swing space, shutdowns and tie-ins, **hospital ICRA 2.0 and interim life safety**, working between events at venues, protecting museum collections
+12. **turnover-and-closeout.md** — **Planning backward from occupancy** — life-safety acceptance (fire alarm, sprinklers, fire pump, smoke control, emergency power), TCO and final CO, commissioning, rolling punch, closeout documents, phased turnover
+13. **mep-coordination.md** — Running MEP coordination as a production process — BIM execution plan, priority rules (gravity first), **clash triage**, area sign-off and release to fabrication, the hard spaces
+14. **hospitality-resort.md** — Hotels, resorts and entertainment — brand standards, the model room, **owner-furnished FF&E/OS&E tracking**, island and remote logistics, hurricane and seismic response, wrap-up insurance (OCIP/CCIP) in practice, pools and indoor waterparks, opening
+15. **core-shell-tenant.md** — Core and shell vs fit-out — delivery conditions (cold dark shell, warm shell, **white box**), the **work letter** and TI allowance, base building capacity, delivering floors to tenants, tenant contractors, tenant-level COs
+16. **cost-control-pay-apps.md** — Money in the field — schedule of values, **AIA G702/G703** pay apps, retainage and stored materials, **US sales tax on construction** (NY, NJ, AZ), change-event exposure, buyout savings and contingency, cost to complete, over/under-billing
+17. **superintendent-field-ops.md** — Running the field — **Last Planner** levels, pull planning, the three-week lookahead and **constraint removal**, weekly work plans and PPC, the daily rhythm, foreman meetings, field quality, safety leadership, the daily report as evidence, developing builders
+18. **offsite-modular.md** — **Off-site and modular** — volumetric, panelized, pods and MEP prefab; **ICC/MBI 1200-series** and the 2027 codes, state modular programs vs HUD Code, design freeze and factory slots, transport and setting, mate lines, deposits and lenders, manufacturer risk
+19. **disruption-and-recovery.md** — When the job stops — the first 72 hours, **notices under the contract** (AIA, FIDIC, NEC), securing the site, cost and time records, damage events, insurance, remobilization and recovery schedules, delay claims, long suspensions
+20. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
+21. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
+22. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
+23. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
+24. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
+25. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
+26. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
+27. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
+28. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
+29. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
 
 ====================================================================================================
 
@@ -139,7 +149,9 @@ relevant steps and let the rest inform your framing.
    contract form, estimate, schedule, procurement, long-leads. → `references/construction-delivery.md`;
    for getting reliable numbers *out of* the drawings, specs, and priced submittals → `references/document-intelligence.md`
    for reviewing or rebuilding a schedule → `references/schedule-forensics.md`; for the site plan, cranes and
-   safety → `references/site-logistics-safety.md`
+   safety → `references/site-logistics-safety.md`; for towers → `references/high-rise-construction.md`; for
+   work inside an operating building → `references/occupied-renovation.md`; and always plan the finish
+   **backward from occupancy** → `references/turnover-and-closeout.md`
 7. **Risk** — Name the risks, then *allocate* them (to whoever can best control, price, *and* absorb
    each — via contract, insurance, bond, contingency, or design) and *mitigate* what remains. A risk
    nobody was assigned is carried by the owner by default. → `references/risk-insurance.md`
@@ -167,6 +179,16 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | `references/pro-forma-review.md` | Reviewing/critiquing/stress-testing an existing model or deal — model-integrity audit, "does this pencil", forensic reconciliation |
 | `references/construction-delivery.md` | Delivery methods, contracts, estimating, **tariff exposure**, scheduling, **delay analysis and EOT claims**, procurement, **buyout and scope exhibits, LNTP and procurement-only packages**, construction admin, controls |
 | `references/schedule-forensics.md` | Reviewing a CPM schedule — **rebuilding logic from a PDF print**, DCMA 14-point, the real critical path, Monte Carlo and hidden buffer, resource loading, **line-of-balance crossings**, marking up another party's schedule |
+| `references/high-rise-construction.md` | Towers — the **concrete floor cycle**, reshoring, steel tiers, **tower cranes and hoists** as the fit-out schedule, the stacking diagram, the envelope chase, risers and temporary systems, sidewalk sheds and neighbors |
+| `references/occupied-renovation.md` | Building inside an **operating** facility — phasing and swing space, shutdowns and tie-ins, **hospital ICRA 2.0 and interim life safety**, working between events at venues, protecting museum collections |
+| `references/turnover-and-closeout.md` | **Planning backward from occupancy** — life-safety acceptance (fire alarm, sprinklers, fire pump, smoke control, emergency power), TCO and final CO, commissioning, rolling punch, closeout documents, phased turnover |
+| `references/mep-coordination.md` | Running MEP coordination as a production process — BIM execution plan, priority rules (gravity first), **clash triage**, area sign-off and release to fabrication, the hard spaces |
+| `references/hospitality-resort.md` | Hotels, resorts and entertainment — brand standards, the model room, **owner-furnished FF&E/OS&E tracking**, island and remote logistics, hurricane and seismic response, wrap-up insurance (OCIP/CCIP) in practice, pools and indoor waterparks, opening |
+| `references/core-shell-tenant.md` | Core and shell vs fit-out — delivery conditions (cold dark shell, warm shell, **white box**), the **work letter** and TI allowance, base building capacity, delivering floors to tenants, tenant contractors, tenant-level COs |
+| `references/cost-control-pay-apps.md` | Money in the field — schedule of values, **AIA G702/G703** pay apps, retainage and stored materials, **US sales tax on construction** (NY, NJ, AZ), change-event exposure, buyout savings and contingency, cost to complete, over/under-billing |
+| `references/superintendent-field-ops.md` | Running the field — **Last Planner** levels, pull planning, the three-week lookahead and **constraint removal**, weekly work plans and PPC, the daily rhythm, foreman meetings, field quality, safety leadership, the daily report as evidence, developing builders |
+| `references/offsite-modular.md` | **Off-site and modular** — volumetric, panelized, pods and MEP prefab; **ICC/MBI 1200-series** and the 2027 codes, state modular programs vs HUD Code, design freeze and factory slots, transport and setting, mate lines, deposits and lenders, manufacturer risk |
+| `references/disruption-and-recovery.md` | When the job stops — the first 72 hours, **notices under the contract** (AIA, FIDIC, NEC), securing the site, cost and time records, damage events, insurance, remobilization and recovery schedules, delay claims, long suspensions |
 | `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
 | `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
@@ -1869,6 +1891,9 @@ design maturity and risk. State currency + date on every number.
   deliverable Matt has produced on live projects.)
 
 
+For the end of the job — life-safety acceptance, certificates of occupancy, commissioning, punch and
+handover, planned backward from the occupancy date — see `turnover-and-closeout.md`.
+
 For reviewing, rebuilding, health-checking, resource-loading or marking up a schedule — especially a PDF
 print with no native file — see `schedule-forensics.md`.
 
@@ -2290,6 +2315,1568 @@ CPM, float, DCMA checks, Monte Carlo and line-of-balance are universal. What is 
 calendar (holidays, weather seasons, permitted work hours and noise rules), what the contract requires
 in a baseline and updates (and who owns float), and the inspections and utility steps that sit on the
 path. Ask for the contract's scheduling specification before grading a schedule against anything.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: high-rise-construction.md -->
+
+# High-Rise Construction — the vertical machine
+
+A tower is a factory that builds one floor at a time and then repeats. Read this for residential,
+office and mixed-use towers (roughly 10 stories and up), especially on tight urban sites where the
+building is its own laydown yard and everything arrives by crane or hoist.
+
+The governing idea: **the floor cycle and the vertical transport decide the schedule.** Once the typical
+floor repeats, the job is a production line — the structure leads, and every trade follows it up the
+building at a fixed spacing. Protect the cycle and the hoist, and the tower builds itself; let either
+slip, and every trade above it stacks up.
+
+## Contents
+1. The tower as a production line
+2. The concrete floor cycle
+3. Steel and hybrid frames
+4. Vertical transport — tower cranes, hoists and the material plan
+5. Following trades and the stacking diagram
+6. The envelope chase
+7. MEP risers, temporary systems and dry-in
+8. The urban site — sheds, streets, neighbors
+9. Topping out to temporary certificate of occupancy
+10. Where towers go wrong
+11. Universal vs local
+
+---
+
+## 1. The tower as a production line
+
+Three phases with different logic:
+
+- **Below grade and podium** — excavation, support of excavation, foundations, transfer levels, the
+  podium. Custom, slow, risky; ground conditions and neighbors dominate.
+- **Typical floors** — the repetitive tower. Plan it as a **location-based schedule**: each trade moves
+  floor by floor at a set rate, a fixed number of floors behind the trade in front.
+- **Top and fit-out** — mechanical penthouse, roof, crown, then finishes, systems start-up and turnover
+  floor by floor.
+
+Most schedule risk sits at the transitions: podium to typical floor, typical floor to roof, and the
+switch from temporary to permanent systems.
+
+---
+
+## 2. The concrete floor cycle
+
+For cast-in-place towers (flat plate post-tensioned or mild-reinforced slabs, concrete core and columns),
+the **floor cycle** — the working days from one slab pour to the next — is the number to defend. On
+repetitive residential floors a few days per floor is achievable with the right formwork and crew; every
+extra day per floor multiplies by the number of floors.
+
+What sets the cycle:
+- **Formwork system.** Flying tables or a deck system for slabs; jump forms or self-climbing forms for
+  the core; reshoring below. More sets of forms and a self-climbing core shorten the cycle.
+- **Reshoring and stripping.** Slabs are reshored through several floors below the pour until they gain
+  strength. The reshore layout and strip times are engineered — get them from the formwork engineer.
+- **Concrete strength gain.** Post-tensioning is stressed only at the specified strength; cylinders or
+  maturity sensors tell you when. Cold weather slows everything; plan heat and blankets in winter.
+- **Core vs slab.** A core that climbs ahead of the slabs takes the core off the critical cycle; a core
+  that follows the slab adds to it.
+- **Pour logistics.** Pump capacity and placing boom reach, truck access to the street, and how many
+  pours the street and the neighbors allow in a day.
+
+Write the cycle as a day-by-day sequence (layout, columns, forms, rebar and PT, embeds and sleeves,
+inspection, pour, stress, strip) and put inspections on it — a missed special inspection costs a day
+every floor it happens.
+
+---
+
+## 3. Steel and hybrid frames
+
+Steel towers erect in **tiers** (often two floors per column tier), with deck and concrete fill following
+erection by several floors. Watch the connection and welding rate, the deck-and-pour lag, sprayed
+fireproofing chasing the frame, and **column shortening and differential movement** between a concrete
+core and steel perimeter — the engineer sets the compensation, the field must follow it.
+
+---
+
+## 4. Vertical transport — tower cranes, hoists and the material plan
+
+On a tight site every piece of material goes up by crane, hoist or the building's own elevators.
+
+- **Tower cranes.** Choose by reach and capacity at the farthest pick, and by how the crane will be
+  **climbed** (internally through the structure or externally tied to it) and **dismantled** at the end —
+  often with a smaller crane on the roof. In cities, cranes need special permits, licensed operators,
+  engineered foundations and wind procedures.
+- **Personnel and material hoists.** One or more rack-and-pinion hoists on the face of the building carry
+  people and most finish material once the crane is busy with structure. **Hoist capacity is the
+  fit-out schedule**: trips per day × load per trip must cover every trade's deliveries and crews at
+  peak. Model it; at peak, hoist slots are allocated by the hour.
+- **The hoist tie-in and removal** leave a vertical strip of facade open until the end. The last hoist
+  comes off only when a permanent elevator can carry construction traffic — so **elevator turnover for
+  construction use** is a critical-path milestone.
+- **Material plan.** Deliveries by floor and by hour, staging on floors (within allowable slab loads),
+  and a crane pick list for the next week.
+
+---
+
+## 5. Following trades and the stacking diagram
+
+Behind the structure, trades climb in a fixed order with a floor spacing between them, for example:
+structure → fireproofing (steel) → envelope → MEP rough → framing and in-wall inspections → board and
+taping → finishes → MEP trim and testing → punch.
+
+Draw a **stacking diagram** (floors up the side, time across, one band per trade). It shows at a glance
+where a trade has caught the one in front, where a floor sits idle, and which floor each trade must be on
+for a given week. Keep at least one clean floor of separation between wet and dirty trades and finishes.
+
+---
+
+## 6. The envelope chase
+
+The facade follows the structure up the building to get floors **dried in** so interior work can start.
+
+- **Unitized curtain wall** — factory panels hung from the floors by crane or monorail, fast and weathertight
+  as installed; long lead for design, testing (a performance mock-up) and fabrication.
+- **Stick-built curtain wall and window wall** — assembled in place; more field labor and weather risk.
+- **Precast, masonry and panelized systems** — similar sequencing logic with different crews.
+
+Envelope procurement (design, mock-up testing, fabrication slots) often starts before the structure. A
+facade that falls behind the structure by too many floors leaves interiors exposed and delays dry-in.
+
+---
+
+## 7. MEP risers, temporary systems and dry-in
+
+- **Risers first.** Vertical shafts (plumbing, electrical, mechanical) set the order of MEP work on every
+  floor; coordinate them early (`mep-coordination.md`).
+- **Temporary systems.** Temporary power, lighting, water, standpipe and enclosures move up with the work;
+  in cold climates, temporary heat to protect finishes. The fire department requires a working standpipe
+  to follow construction height.
+- **Permanent power and systems start-up** come floor by floor or zone by zone. The order of turnover
+  should follow the order systems can be tested, not just the order finishes complete.
+
+---
+
+## 8. The urban site — sheds, streets, neighbors
+
+- **Sidewalk sheds, netting and overhead protection** for the public. In New York City, sidewalk shed
+  permits now run 90 days at a time under the "Get Sheds Down" laws (Local Laws 48 and 51 of 2025), with
+  renewal reports and penalties for sheds that outstay the work; DOB rules took effect in early 2026 and
+  penalties are expected from early 2027.
+- **Street and sidewalk closures**, crane and delivery hours, and noise permits — negotiated with the city
+  and the neighbors.
+- **Adjacent buildings.** Pre-construction condition surveys, monitoring of vibration and movement,
+  underpinning and support of excavation, protection agreements and license-to-access with neighbors.
+  Neighbor claims are a predictable cost; document everything before you start.
+
+---
+
+## 9. Topping out to temporary certificate of occupancy
+
+The last third of a tower is a turnover machine: floors finish, systems are tested, and the building
+opens floor by floor under temporary certificates of occupancy, with life-safety systems fully working
+below any occupied floor. See `turnover-and-closeout.md` for planning backward from occupancy.
+
+---
+
+## 10. Where towers go wrong
+
+- A floor cycle assumed from another job, not built from this job's formwork, crew and inspections.
+- Hoist capacity never modeled; fit-out trades wait in line every morning.
+- Facade procurement started too late; interiors open to weather for months.
+- Elevator turnover for construction use late, so the hoist stays and the last facade strip cannot close.
+- Neighbor surveys skipped; damage claims with no baseline.
+- Life-safety systems not ready to support phased occupancy, so the TCO date slips with finishes complete.
+
+---
+
+## 11. Universal vs local
+
+Floor cycles, stacking and vertical transport are universal. Local: crane permitting and operator
+licensing, sidewalk and street rules, work hours, union jurisdictions on hoists and cranes, fire-service
+requirements for standpipes and phased occupancy, and how the local code treats tall buildings (in New
+York City, the city's own construction codes; elsewhere the IBC high-rise provisions as adopted). Check
+the city's crane, shed and street-closure rules before pricing general conditions.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: occupied-renovation.md -->
+
+# Occupied Renovation — building inside a building that stays open
+
+Hospitals that keep treating patients, arenas that keep hosting events, museums that keep their
+collections on the walls, offices and schools that keep working. Read this whenever construction happens
+in or next to an operating facility.
+
+The governing idea: **the operation is the owner's business; construction is a guest in it.** Every
+plan starts from what must keep running — patients, events, collections, tenants — and fits the work into
+the time and space the operation can give up. The cost of getting this wrong is not a delay; it is an
+infection, a cancelled event, a damaged artwork, or a lost tenant.
+
+## Contents
+1. Start from the operation
+2. Phasing and swing space
+3. Shutdowns and tie-ins
+4. Hospitals — infection control (ICRA) and life safety during construction
+5. Venues — working between events
+6. Museums and collections
+7. Separation, noise, dust and vibration
+8. Existing conditions and discovery
+9. Where these jobs go wrong
+10. Universal vs local
+
+---
+
+## 1. Start from the operation
+
+Before drawing a phase, write down with the owner:
+- What must stay open, at what capacity, on what days and hours.
+- Which spaces, routes, systems and utilities the operation needs every day (patient paths, egress,
+  loading docks, elevators, HVAC zones, medical gases, IT).
+- The calendar: events, seasons, peak periods, blackout dates.
+- Who in the operation can stop the work, and how fast.
+
+That list is the constraint set. The construction plan is what fits inside it.
+
+---
+
+## 2. Phasing and swing space
+
+- **Phases** are drawn as plans showing, for each phase, the work zone, the occupied zone, the barrier
+  line, paths for staff and public, construction routes, and egress. Each phase has entry criteria (the
+  previous phase's spaces handed back) and exit criteria (inspections, cleaning, owner acceptance).
+- **Swing space** — temporary space the operation moves into while its own space is rebuilt — often
+  decides how many phases there are. No swing space usually means more, smaller phases at night.
+- **Capacity ledger.** Track what each phase takes out of service (beds, seats, galleries, offices) and
+  for how long, and agree the peak loss with the operator before pricing.
+- **Compressed seasons.** Some work can only happen in a window — an arena's off-season, a school's summer.
+  The window is fixed; the scope must fit it. Plan each season as its own project with its own
+  pre-fabrication, procurement and contingency, and decide in advance what gets deferred if a season
+  runs short.
+
+---
+
+## 3. Shutdowns and tie-ins
+
+Connecting new systems to live ones (power, water, medical gases, fire alarm, HVAC) requires planned
+outages.
+- Write a **shutdown request** for each: what goes off, when, for how long, what areas are affected, the
+  temporary measures, the back-out plan, and who approves.
+- Do the work at the operation's lowest-risk time, with every material and person staged beforehand.
+- Rehearse complicated tie-ins; test before restoring.
+- A **fire-alarm or sprinkler impairment** needs the owner's impairment procedure, notification of the
+  fire department and insurer, and usually a **fire watch** until restored.
+
+---
+
+## 4. Hospitals — infection control (ICRA) and life safety during construction
+
+Construction dust carries fungal spores (Aspergillus) and water disruption can spread Legionella; both are
+deadly for vulnerable patients.
+
+- **Infection Control Risk Assessment.** The American Society for Health Care Engineering's **ICRA 2.0**
+  (2022) is the common tool: classify the **construction activity type** (A, inspection and minor work,
+  through D, major demolition and new construction) against the **patient risk group** of the areas
+  affected (low, medium, high, highest) to find the **class of precautions** (I through V). Higher classes
+  require an infection-control permit, sealed barriers, negative air pressure with HEPA filtration,
+  anterooms, sticky mats, covered debris transport and documented cleaning. The assessment is done by a
+  multidisciplinary team including the infection preventionist, facilities, clinical leaders and the
+  contractor, and the FGI Guidelines expect a safety risk assessment that includes it.
+- **Interim life safety measures (ILSM).** When construction compromises egress, fire separations or
+  fire protection, the hospital puts in place extra measures (fire watches, extra drills, signage,
+  temporary separations) under its life-safety program; these are inspected by accreditors.
+- **Pre-construction risk assessment** also covers noise, vibration (imaging and surgery are sensitive),
+  utilities, and patient flow.
+- **State approvals.** Hospital work usually needs the state health department's review on top of the
+  building department (in New York, NYS DOH; pharmacy and controlled-substance areas may also need the
+  Board of Pharmacy and the DEA).
+
+---
+
+## 5. Venues — working between events
+
+Arenas, stadiums and theaters run event calendars that are the schedule.
+- Work in the **off-season** and in gaps between events; before every event the building must be safe,
+  clean, inspected and fully operational, with all egress and life safety restored.
+- Plan each work window as a **pull plan backward from the event date**, with a readiness inspection
+  and a go/no-go decision far enough ahead to recover.
+- Big renovations of operating arenas are done over several seasons; each season's scope is bought,
+  prefabricated and staged in advance.
+- Coordinate with the venue's operations, security, broadcast and concessions teams; they have their own
+  equipment and deadlines in the same building.
+
+---
+
+## 6. Museums and collections
+
+- **Collections first.** Agree which objects are moved, protected in place, or stay on view; who moves them
+  (the museum's art handlers, not trades); and environmental limits (temperature, humidity, light, dust,
+  vibration) for every area that holds objects.
+- **Dust and vibration** controls are stricter than in offices; monitor vibration near galleries and
+  storage.
+- **Fire and water risk.** No hot work near collections without a permit and fire watch; protect against
+  leaks from roof and pipe work above galleries.
+- **Visitors and security.** Construction routes and staff stay out of public and secure areas; access
+  control and badging follow the museum's rules.
+
+---
+
+## 7. Separation, noise, dust and vibration
+
+- **Barriers** by risk: from dust curtains to full-height, sealed, rated partitions with negative
+  pressure. Maintain fire ratings and egress through every barrier.
+- **Noise and vibration** windows: schedule demolition, coring and drilling for agreed hours; monitor
+  where the operation is sensitive.
+- **Air.** Protect the building's HVAC from construction dust; seal returns; replace filters after work.
+- **Routes.** Separate construction from public and staff routes, including elevators and loading docks.
+- **Daily housekeeping** standards written into the subcontracts, not left to the site.
+
+---
+
+## 8. Existing conditions and discovery
+
+Renovations always find things the drawings did not show: undocumented utilities, hazardous materials,
+structural surprises. Survey and scan before design (see `adaptive-reuse.md` for hazmat and structure),
+carry an allowance and a decision process for discoveries, and agree how fast the owner will decide
+when one stops work.
+
+---
+
+## 9. Where these jobs go wrong
+
+- Phasing drawn around the construction, not the operation.
+- Shutdowns without a back-out plan, or done without the operation's sign-off.
+- ICRA class set too low, or barriers and negative air not maintained after the first week.
+- Life safety compromised without interim measures or a fire watch.
+- A season's scope bigger than the season.
+- No baseline survey of existing conditions, so damage disputes have no starting point.
+
+---
+
+## 10. Universal vs local
+
+Working inside an operation is universal. Local: health-department and accreditor rules for hospitals,
+fire-department impairment procedures, noise and work-hour ordinances, and the owner's own policies,
+which often exceed code. Get the owner's construction standards and infection-control policy before
+pricing.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: turnover-and-closeout.md -->
+
+# Turnover & Closeout — planning backward from occupancy
+
+A building is finished when someone is allowed to use it, not when the finishes are done. Read this when
+planning or rescuing the last third of any job: inspections, life-safety acceptance, certificates of
+occupancy, punch, commissioning, and handover to the people who will run the building.
+
+The governing method: **start at the occupancy date and plan backward.** The last gate is almost always
+a life-safety sign-off — the fire alarm accepted by the authority, the sprinklers and fire pump tested,
+emergency power proven — followed by a certificate of occupancy. Everything else in the building has to
+be finished, powered and tested in time for those tests. A builder who plans forward from "finishes
+complete" discovers the life-safety chain a month too late.
+
+## Contents
+1. The occupancy chain
+2. Life-safety acceptance — the real critical path
+3. Certificates of occupancy, temporary and final
+4. Commissioning
+5. Punch — before, not after
+6. Closeout documents and handover
+7. Phased turnover
+8. A backward-planning checklist
+9. Where turnover goes wrong
+10. Universal vs local
+
+---
+
+## 1. The occupancy chain
+
+Work backward from the date the owner needs:
+
+1. **Occupancy / opening date** — staff and furniture in, operations start.
+2. **Certificate of occupancy (temporary or final)** from the building department.
+3. **Final inspections** — building, fire, electrical, plumbing, elevator, health (where licensed), and
+   any special inspections closed out.
+4. **Life-safety acceptance** — fire alarm, sprinkler and fire pump, smoke control, emergency and standby
+   power, emergency lighting, fire doors and dampers, elevators recall — each tested and witnessed.
+5. **Systems complete and energized** — permanent power, systems started up, controls programmed.
+6. **Utilities live** — permanent electric, water, gas, telecom.
+7. **Enclosure and the areas the tests need** — rooms with detection devices, ceilings closed where
+   devices mount, doors hung, dampers accessible.
+
+Each step has a duration and an inspector's calendar. Put them on the schedule as activities with logic,
+not as a single "inspections" bar (`schedule-forensics.md` §4).
+
+---
+
+## 2. Life-safety acceptance — the real critical path
+
+- **Fire alarm.** Programming, device-by-device testing by the installer (pre-test), then the acceptance
+  test witnessed by the authority, under NFPA 72 as adopted. The test needs every device installed,
+  ceilings closed, interfaces to elevators, HVAC shutdown, door holders, sprinkler flow and tamper
+  switches, and emergency power working. A fire alarm cannot be accepted ahead of the systems it controls.
+- **Sprinklers, standpipes and fire pumps.** Hydrostatic tests, flushing, flow tests, fire pump acceptance
+  with the pump manufacturer, the fire department connection, and alarm interface (NFPA 13, 14, 20 and
+  25 as adopted).
+- **Smoke control and pressurization.** Tested as a system with the fire alarm and HVAC, often the most
+  complex test in the building.
+- **Emergency and standby power.** Generator load bank and transfer tests, emergency lighting duration
+  tests.
+- **Integrated testing.** Where the code or the owner requires it (NFPA 4), the systems are tested
+  together, end to end, with a written test plan — the same idea as a data center's integrated systems
+  test (`mission-critical.md` §7).
+- **Elevators.** State or city elevator inspection, fire service recall and emergency power operation.
+
+Book the authorities early, give them a test plan, and run a full pre-test the week before. A failed
+witnessed test usually costs days or weeks waiting for the next slot.
+
+---
+
+## 3. Certificates of occupancy, temporary and final
+
+- A **temporary certificate of occupancy (TCO)** lets the owner occupy part or all of a building before
+  everything is complete, provided life safety is complete for the occupied areas. TCOs are often valid
+  for a limited period and must be renewed (in New York City, typically 90 days), so outstanding items
+  must keep moving.
+- A **final certificate of occupancy** needs every permit signed off, every inspection closed, special
+  inspection reports filed, and sometimes items unrelated to the building itself (site work, landscaping,
+  street work, utility sign-offs, other agencies).
+- Know the **list of sign-offs** the jurisdiction requires before the CO and who obtains each one; in large
+  cities it can be dozens.
+- For licensed uses, the **license survey** (health department, licensing agency) is a separate gate after
+  the CO (`healthcare-and-supportive-housing.md`).
+
+---
+
+## 4. Commissioning
+
+Commissioning verifies that systems work as the owner needs, not just that they were installed.
+
+- It starts at design (owner's project requirements, basis of design) and continues through submittals,
+  installation checks, functional performance tests and seasonal testing (ASHRAE Guideline 0 and
+  Standard 202 describe the process; LEED and many energy codes require parts of it).
+- Plan functional testing after start-up and balancing, before turnover, with the operator's staff
+  attending.
+- **Controls** are the usual bottleneck: points programmed, graphics done, sequences tested. Start controls
+  programming and point-to-point checks early.
+
+---
+
+## 5. Punch — before, not after
+
+- Run **rolling quality walks** floor by floor as work finishes, so the final punch list is short. A punch
+  list of thousands of items at the end means quality control did not happen during the work.
+- Each item has a location, a trade, a photo, a due date and a sign-off. Track completion rate by trade.
+- The owner's and architect's punch walks happen after the contractor's own list is closed, not instead
+  of it.
+- Hold **retainage** against punch and closeout documents, released by agreed milestones.
+
+---
+
+## 6. Closeout documents and handover
+
+Collect them as the work proceeds, not in the last month:
+- **As-built drawings and models**, field-verified (this is where LOD 500 legitimately comes from).
+- **Operation and maintenance manuals**, warranties (with start dates), attic stock, spare parts and keys.
+- **Test reports and certificates**, special inspection reports, permits and sign-offs.
+- **Training** for the owner's staff, recorded.
+- **Asset data** for the owner's maintenance system (COBie or the owner's format), keyed to the model.
+- **Lien waivers and final releases** before final payment.
+
+Agree the closeout list and its format at the start of the job and track it like any other submittal.
+
+---
+
+## 7. Phased turnover
+
+Towers, campuses and core-and-shell buildings often turn over floor by floor or building by building.
+- Each phase needs its own life-safety completeness for the occupied area and the egress path to the
+  street, plus separation from ongoing work.
+- Sequence turnover by **how systems can be tested and accepted**, not just by where finishes end.
+- Plan elevator, loading-dock and entrance use for move-in while construction continues above.
+
+---
+
+## 8. A backward-planning checklist
+
+For any target occupancy date, confirm each line has a date, an owner and float:
+- [ ] Authority inspection slots booked (fire alarm, sprinkler, elevator, building, health)
+- [ ] Permanent power energized and tested before fire-alarm pre-test
+- [ ] Ceilings, devices and doors complete in every tested area
+- [ ] Fire pump and generator acceptance tests scheduled with manufacturers
+- [ ] Smoke control and integrated test plan written and reviewed with the authority
+- [ ] Controls programming and point-to-point checks done before functional testing
+- [ ] Special inspection reports filed and accepted
+- [ ] Every sign-off required for the CO listed with who obtains it
+- [ ] Punch walks rolling; closeout documents 80% collected before the final month
+- [ ] Owner training and move-in logistics scheduled
+
+---
+
+## 9. Where turnover goes wrong
+
+- Finishes complete, but the fire alarm cannot be tested because power, ceilings or interfaces are not done.
+- One witnessed test fails and the next slot is weeks away.
+- A sign-off from an agency nobody listed holds up the CO.
+- Controls programming starts at the end.
+- Closeout documents chased for months after occupancy, holding up final payment.
+- Occupying a floor whose egress path still runs through construction.
+
+---
+
+## 10. Universal vs local
+
+Planning backward from occupancy is universal. Local: which NFPA editions are adopted, who witnesses
+which test, the certificate-of-occupancy process and its sign-off list, TCO rules and renewal periods,
+and elevator inspection authorities. In New York City, DOB and FDNY each run their own acceptance and
+sign-off processes; get the current list for the job type early.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: mep-coordination.md -->
+
+# MEP Coordination — making the systems fit before they are built
+
+Mechanical, electrical, plumbing and fire-protection systems are designed as diagrams and built as
+three-dimensional objects that must share the same ceiling, shaft and wall. Read this when running or
+reviewing a coordination process, triaging clashes, setting up a coordination model, or deciding when an
+area is ready to fabricate.
+
+The governing idea: **coordination is a managed production process, not a clash report.** The output is
+not "zero clashes"; it is a signed-off, buildable layout for each area, released to fabrication in the
+order the field needs it.
+
+## Contents
+1. What coordination is for
+2. Who models what, at what detail
+3. The coordination sequence and priority rules
+4. Clash triage — real, soft and noise
+5. Sign-off and release to fabrication
+6. Running the meeting
+7. Shafts, ceilings and the hard spaces
+8. Where coordination goes wrong
+9. Tools
+10. Universal vs local
+
+---
+
+## 1. What coordination is for
+
+- **Fit.** Every duct, pipe, conduit, tray and sprinkler line has a place, with clearance for insulation,
+  hangers, access and maintenance.
+- **Prefabrication.** Coordinated layouts let trades prefabricate racks, risers and assemblies off site.
+- **Schedule.** Areas are released in the order the field installs them; coordination runs ahead of the
+  field by a fixed lead.
+- **Fewer RFIs and change orders.** Conflicts found in the model cost an hour; in the field they cost rework.
+
+---
+
+## 2. Who models what, at what detail
+
+Write it in a **BIM execution plan** at the start:
+- Each trade models its own work at fabrication detail (roughly LOD 350–400 for coordination and
+  fabrication) from the design model or drawings.
+- The design team's model is usually the starting point, not the coordination model.
+- Agree units, origin and coordinates, file formats (native and IFC), naming, update frequency, and the
+  common data environment where models live.
+- Include structure and architecture (slab edges, beams, ceilings, walls, soffits) — coordination fails
+  if the structure in the model is wrong.
+
+---
+
+## 3. The coordination sequence and priority rules
+
+Coordinate area by area, in field order, with fixed priority rules so trades know who moves:
+
+1. **Gravity systems first** — sanitary and storm drainage cannot go uphill.
+2. **Large ductwork** — the biggest and least flexible.
+3. **Sprinkler mains** and other large pipe.
+4. **Cable tray and large conduit.**
+5. **Domestic water, hydronic and smaller pipe.**
+6. **Small conduit and branch work** — most flexible, routes last.
+
+Also agreed up front: clearances (access to valves, dampers, panels; code working space in front of
+electrical equipment), hanger zones, insulation thickness, and ceiling heights that cannot move.
+
+---
+
+## 4. Clash triage — real, soft and noise
+
+Automatic clash detection produces thousands of hits; most are noise. Triage by type:
+
+- **Hard clashes** — two objects in the same space. Real if both are modeled correctly.
+- **Soft clashes / clearance** — access zones, maintenance space, insulation, working clearance.
+- **Workflow clashes** — sequence problems: one system blocks another's installation.
+- **Noise** — duplicate objects, a hanger hitting the thing it hangs, tolerance-level overlaps, objects
+  in the wrong model version.
+
+Group clashes by **location and system pair**, assign each group to a trade, and track resolution by area,
+not by clash count. A falling clash count is not progress if the hard areas are not signed off.
+
+---
+
+## 5. Sign-off and release to fabrication
+
+- An area is **coordinated** when every trade signs that its work fits, clearances are met, and the
+  architect and engineer have accepted any changes to the design intent (ceiling heights, routing,
+  equipment locations).
+- **Release to fabrication** follows sign-off. Freeze the area's model; changes after release go through
+  a controlled process because they now cost fabricated material.
+- Track sign-off by area on a board the field can see: the field should never install in an area that is
+  not signed off.
+
+---
+
+## 6. Running the meeting
+
+- Weekly (or more often at peak) with each trade's modeler and a field representative.
+- Work the next areas in field order, not the area with the most clashes.
+- Decide in the room; record decisions in the model with the date and who decided.
+- Escalate design questions as RFIs with a model snapshot and a proposed solution.
+
+---
+
+## 7. Shafts, ceilings and the hard spaces
+
+The trouble concentrates in: corridors with all systems running together, mechanical and electrical
+rooms, risers and shafts (penetrations and fire-rated firestopping), ceiling spaces under deep beams,
+transfer levels, and places where the architecture tightens ceilings for appearance. Coordinate these
+first and with the most field input.
+
+---
+
+## 8. Where coordination goes wrong
+
+- Trades modeling from different drawing revisions.
+- Structure in the model does not match the steel or concrete as built.
+- Coordination started late, so the field catches up and installs ahead of sign-off.
+- Clash counts reported instead of areas signed off.
+- Design changes after release to fabrication with no controlled process.
+- Firestopping and access space never modeled, so "coordinated" areas fail inspection.
+
+---
+
+## 9. Tools
+
+Navisworks, Revizto, Autodesk Construction Cloud, Solibri and open IFC tools run clash detection and issue
+tracking; laser scans of existing conditions anchor renovation work. See `digital-toolkit.md` for the
+wider BIM and ISO 19650 context and `document-intelligence.md` for checking which disciplines exist
+before modeling.
+
+---
+
+## 10. Universal vs local
+
+The process is universal. Local: electrical working-space rules (NEC in the US), plumbing code slopes and
+cleanouts, fire-protection standards as adopted, union jurisdiction over who installs hangers and
+sleeves, and the owner's maintenance standards for access.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: hospitality-resort.md -->
+
+# Hospitality & Resort Delivery — hotels, resorts and entertainment destinations
+
+Hotels sell an experience that a brand defines down to the towel hook, and resorts are often built where
+nothing is easy to get to. Read this for hotels, resorts, branded residences, indoor waterparks and family
+entertainment centers, and any project with a brand standard, a large owner-furnished package, or a
+remote or island site.
+
+The governing idea: **the opening date and the brand standard are fixed; everything else serves them.**
+Hotels open on a date that has been sold — rooms booked, staff hired, marketing paid. A late opening
+loses revenue that never comes back, and a room that fails brand inspection cannot be sold.
+
+## Contents
+1. The players and the brand standard
+2. The model room
+3. FF&E and OS&E — the owner-furnished package
+4. Procurement and logistics for remote and island sites
+5. Weather, seismic and disaster response
+6. Wrap-up insurance in practice
+7. Wet and corrosive environments — pools and indoor waterparks
+8. Opening — pre-opening and soft opening
+9. Where these projects go wrong
+10. Universal vs local
+
+---
+
+## 1. The players and the brand standard
+
+- **Owner/developer**, **brand** (franchise or management agreement), **operator** (often the brand),
+  design team, contractor, and a **purchasing agent** for furniture and supplies.
+- The **brand standard** sets room sizes, finishes, fixtures, life-safety and accessibility expectations,
+  back-of-house, technology and much more. Brand reviews happen at design milestones and at a pre-opening
+  inspection; the management agreement may tie the owner to an opening date.
+- For branded residences and mixed resort communities, the brand standard and the residential sales
+  contracts both bind the design.
+
+---
+
+## 2. The model room
+
+Build a **full-size model room** (or several room types) early: it proves the design, the brand's
+approval, the trades' sequence and production rate, and the FF&E fit before hundreds of rooms are built
+the same way. Treat it as the prototype for a production line: time every trade, photograph the sequence,
+and write the room's **installation standard** from it.
+
+---
+
+## 3. FF&E and OS&E — the owner-furnished package
+
+**FF&E** (furniture, fixtures and equipment) and **OS&E** (operating supplies and equipment — linens,
+glassware, kitchen smallwares) are usually bought by the owner through a purchasing agent, not the
+contractor. That creates an interface the schedule depends on:
+
+- A single **FF&E tracking log**: item, room types, quantity, vendor, approval, production, shipping,
+  customs, delivery date, receiving location, installer, and the CPM activity it feeds.
+- **Who receives, stores, insures, moves and installs** each category — written into the contract. Damage
+  between delivery and installation is a frequent dispute.
+- **Rough-in coordination**: blocking, power, data and plumbing for owner-furnished items must be in the
+  walls before the items exist — get the cut sheets early.
+- **Warehousing and staging** close to site, delivered by floor and room in installation order.
+
+---
+
+## 4. Procurement and logistics for remote and island sites
+
+- **Everything ships.** Containers, ocean freight, customs and port congestion add weeks; long-lead and
+  oversized items set the schedule. Order earlier than on the mainland and carry buffer stock of
+  consumables and common fittings.
+- **Labor.** Local labor may be limited; housing, transport and work permits for imported crews are real
+  costs and schedule items.
+- **Utilities.** Island and remote sites may need their own water (desalination), wastewater treatment,
+  and power or backup generation — infrastructure projects in their own right (`global-codes.md` on
+  utility gates).
+- **Local jurisdictions.** Island territories and commonwealths often have their own code adoptions,
+  permits, tax regimes and environmental review (coastal zones, protected habitats).
+
+---
+
+## 5. Weather, seismic and disaster response
+
+Resorts are often in hurricane, seismic or flood zones.
+- **Hurricane plan**: when to tie down cranes and materials, secure the site and evacuate; protect
+  installed work (windows, roofs) before the season; carry the season in the schedule.
+- **Earthquake response**: stop work, inspect structures and temporary works with the engineer, document
+  damage before repair, notify insurers.
+- **Builder's risk** coverage terms for named storms and earthquake (deductibles can be a percentage of
+  values) — read them before the season, not after (`risk-insurance.md`).
+- For a full shutdown or long disruption, see `disruption-and-recovery.md`.
+
+---
+
+## 6. Wrap-up insurance in practice
+
+Large resort and hotel jobs often use an **owner- or contractor-controlled insurance program (OCIP/CCIP)**
+covering every enrolled contractor's general liability and workers' compensation on site. In practice:
+- Every subcontractor must **enroll** before mobilizing and **remove insurance costs from its bid**
+  (deduct its own premium) — verify the deduct at bid leveling.
+- Track enrollment, payroll reporting and certificates; un-enrolled firms on site are a coverage gap.
+- Off-site work, vendors and some trades are excluded — they carry their own insurance.
+- Safety performance affects the program's cost, so the program usually funds a site safety manager.
+
+---
+
+## 7. Wet and corrosive environments — pools and indoor waterparks
+
+Indoor waterparks and natatoriums are among the hardest buildings to keep healthy:
+- **Humidity and condensation.** Warm, wet air drives vapor into the envelope; the vapor and air control
+  layers must be continuous and the dehumidification system sized and controlled for the pool load
+  (`climate-building-science.md`).
+- **Corrosion.** Chloramines attack steel, fasteners and equipment; specify coatings, stainless or
+  aluminum where exposed, and keep corrosive air away from structure and mechanical rooms.
+- **Water treatment and health codes** for public pools, slides and features, with their own inspections.
+- **Ride and attraction vendors** behave like equipment vendors on a data center: their interface drawings
+  and commissioning drive the schedule.
+
+---
+
+## 8. Opening — pre-opening and soft opening
+
+- Hotel turnover is room-by-room and floor-by-floor, with FF&E installed, cleaned and inspected to brand
+  standard; back-of-house (kitchens, laundry, IT, security) must open before the first guest.
+- **Pre-opening** staff hiring and training run on the operator's schedule; the building must be
+  available to them weeks before opening.
+- A **soft opening** with part of the inventory lets the operator test service while the rest finishes —
+  only if life safety is complete for the occupied part (`turnover-and-closeout.md`).
+
+---
+
+## 9. Where these projects go wrong
+
+- FF&E late or damaged with nobody clearly responsible between receipt and installation.
+- Rough-in built before owner-furnished cut sheets arrived.
+- Model room skipped or rushed, so the production rate and details are learned on room 1 of 300.
+- Island logistics planned on mainland lead times.
+- Pool environments built with ordinary steel and an interrupted vapor barrier.
+- Subcontractors bidding with their own insurance included under a wrap-up program.
+
+---
+
+## 10. Universal vs local
+
+Brand standards, FF&E tracking and opening discipline are universal. Local: the code and permit regime of
+the territory or country, customs and import duties, labor permits, coastal and environmental review,
+public-pool health codes, and insurance markets for named storms and earthquakes.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: core-shell-tenant.md -->
+
+# Core & Shell and Tenant Turnover — landlord work, tenant work, and the line between them
+
+Most commercial space is built twice: the landlord builds the shell, and each tenant builds its own
+space inside it. Read this for core-and-shell office, retail and mixed-use buildings, tenant fit-outs,
+white-box and vanilla-shell retail, work letters, and floor-by-floor delivery to tenants.
+
+The governing idea: **the work letter is the scope.** Everything a tenant expects to find on the day it
+takes possession is defined in the lease's work letter. Ambiguity there becomes a dispute about who pays
+for the sprinkler drops or the electrical capacity, usually after a tenant's contractor is already on site.
+
+## Contents
+1. Core and shell vs fit-out
+2. Delivery conditions — cold dark shell, warm shell, white box
+3. The work letter and the tenant improvement allowance
+4. Base building capacity — what the tenant can count on
+5. Delivering floors to tenants
+6. Tenant contractors in a landlord's building
+7. Certificates of occupancy for core, shell and tenant
+8. Where these projects go wrong
+9. Universal vs local
+
+---
+
+## 1. Core and shell vs fit-out
+
+- **Core and shell (base building)**: structure, envelope, roof, vertical transportation, core toilets and
+  shafts, main MEP and fire-protection systems, lobbies and common areas.
+- **Fit-out (tenant improvements)**: everything inside the leased space — partitions, ceilings, lighting,
+  finishes, distribution of HVAC, power, data and sprinklers to the tenant's layout.
+- The line between them differs by deal, market and building. Write it down; never assume.
+
+---
+
+## 2. Delivery conditions — cold dark shell, warm shell, white box
+
+Terms vary by market, so define them in the lease. Common meanings:
+
+| Condition | Typically includes |
+|---|---|
+| **Cold dark shell** | Structure, envelope and roof; utilities to the building or the space line; little or nothing inside |
+| **Warm shell** | Adds base HVAC capacity, electrical service to a panel, sprinkler mains, restrooms to code, slab ready |
+| **White box / vanilla shell** | Adds finished, painted perimeter walls, basic ceiling and lighting, HVAC distribution, restrooms, ready for the tenant's finishes and fixtures |
+| **Turnkey** | Landlord builds the tenant's layout to the tenant's design, usually within an allowance |
+
+For retail, also define storefront, signage band and power, grease interceptors and exhaust paths for
+restaurants, and loading and trash.
+
+---
+
+## 3. The work letter and the tenant improvement allowance
+
+The **work letter** (an exhibit to the lease) sets:
+- **Landlord's work** — the delivery condition, with drawings and specifications attached.
+- **Tenant's work** — what the tenant builds, under what approval and building rules.
+- **The TI allowance** — dollars per square foot the landlord contributes, what it may be spent on (hard
+  costs only, or soft costs too), when it is paid and against what documents.
+- **Delivery date** and remedies if the landlord is late (rent abatement, termination rights) — these make
+  the base-building schedule a commercial obligation.
+- **Tenant delay** — when the tenant's late decisions move the dates, and who pays.
+
+A builder reviewing a work letter checks that the landlord's work is actually buildable by the delivery
+date, and that every item a tenant will need is either landlord's or tenant's — never neither.
+
+---
+
+## 4. Base building capacity — what the tenant can count on
+
+Tenants and their designers need hard numbers from the landlord: electrical capacity per square foot,
+HVAC capacity and hours, supplemental condenser water, structural floor loads and reinforced zones,
+shaft space for tenant risers, generator and emergency power availability, telecom entry, and roof space
+for tenant equipment. Put them in a **base building criteria** document; it saves weeks of RFIs in every
+tenant fit-out.
+
+---
+
+## 5. Delivering floors to tenants
+
+- Deliver **floor by floor** in the order leases require, with each floor's landlord work complete,
+  inspected and documented (photos, punch, sign-off) at handover.
+- The **delivery checklist** for each floor: base systems stubbed and capped as promised, fire-alarm and
+  sprinkler base work ready for tenant extension, life-safety status of the egress path, access to
+  freight elevator and loading dock, and temporary utilities for the tenant's contractor.
+- Record the **delivery date** formally; rent commencement and abatement often run from it.
+
+---
+
+## 6. Tenant contractors in a landlord's building
+
+- **Building rules**: approved-contractor lists, insurance, hours, freight elevator booking, noise and
+  shutdown procedures, protection of common areas.
+- **Landlord review** of tenant drawings, especially anything touching base systems: fire alarm (usually
+  the base-building vendor ties tenant devices into the base system), sprinklers, structure, roof and
+  shafts. Some landlords require their own contractor for those tie-ins.
+- **Coordination with ongoing base-building work** — where tenants fit out while the landlord finishes
+  the building above, the site logistics are shared and must be planned together.
+
+---
+
+## 7. Certificates of occupancy for core, shell and tenant
+
+The base building usually obtains its own temporary certificate of occupancy covering the core, shell and
+common areas; each tenant space then needs its own permits, inspections and an amended or tenant-level
+certificate before people work there. Life-safety systems tested for the base building must be extended
+and retested in each tenant space (`turnover-and-closeout.md`).
+
+---
+
+## 8. Where these projects go wrong
+
+- Delivery conditions described in a word ("white box") with no exhibit, then argued over.
+- TI allowance spent on items the lease excludes, or paid against documents the landlord never required.
+- Base building capacity promised in leasing and not designed into the systems.
+- Floors handed over with base systems incomplete, starting rent disputes.
+- Tenant fire-alarm work done by a vendor incompatible with the base system.
+- No formal delivery record, so rent commencement is contested.
+
+---
+
+## 9. Universal vs local
+
+The landlord/tenant split is universal; the vocabulary is not. "Shell", "white box", "Category A" and
+"Category B" (UK and Asia fit-out levels), and "bare shell" mean different things in different markets.
+Local rules decide which work needs separate permits, who may tie into base fire systems, and how
+tenant-level certificates of occupancy work.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: cost-control-pay-apps.md -->
+
+# Cost Control & Pay Applications — the money in the field
+
+A job makes or loses money month by month: what is billed, what is paid, what changes are pending, and
+what the cost to complete really is. Read this for schedules of values, monthly pay applications (AIA
+G702/G703 and equivalents), retainage, stored materials, sales tax on construction, change-event
+exposure, buyout savings and contingency, and the monthly cost report.
+
+The governing idea: **the cost report must tell the truth before the job does.** A forecast that only
+changes when invoices arrive is history, not control. Every pending change, every scope gap and every
+productivity loss belongs in the forecast the month it is known.
+
+## Contents
+1. The schedule of values
+2. The monthly pay application
+3. Retainage and stored materials
+4. Sales tax on construction (US)
+5. Change-event exposure — pending is real
+6. Buyout savings and contingency
+7. The monthly cost report and cost to complete
+8. Over- and under-billing
+9. Where field cost control goes wrong
+10. Universal vs local
+
+---
+
+## 1. The schedule of values
+
+The **schedule of values (SOV)** breaks the contract sum into lines that progress is billed against.
+- Build it to match **how work will be measured** — by trade and by area or phase — so percent complete
+  can be checked in the field.
+- Keep general conditions, fee, insurance and bonds as their own lines; agree how they bill (monthly,
+  by percent complete).
+- Avoid **front-loading** (pricing early activities high to bill cash early). Lenders and owners' reps
+  look for it, and it distorts the cost-to-complete.
+- Subcontract SOVs should roll up to the prime SOV line by line, so one review covers both.
+
+---
+
+## 2. The monthly pay application
+
+The standard US form pair is the **AIA G702** (application and certificate for payment: contract sum,
+change orders, completed to date, retainage, previous payments, amount due) and **G703** (the
+continuation sheet: each SOV line with scheduled value, work completed from previous and this period,
+materials stored, total, percent, balance to finish, retainage). Equivalent forms exist in other
+contract families.
+
+A clean monthly cycle:
+1. **Pencil draft** reviewed with the owner's representative and architect before formal submission.
+2. Percent complete checked against the field (and the schedule), not against invoices.
+3. Subcontractor applications collected first, with their **lien waivers** for the previous payment.
+4. Change orders billed only once executed; pending changes are not billed.
+5. Lender's inspector (on financed projects) reviews percent complete; the title company may require
+   date-down endorsements before funding.
+6. Payment due under the contract and any **prompt-payment** statute that applies.
+
+---
+
+## 3. Retainage and stored materials
+
+- **Retainage** — commonly 5–10%, sometimes reduced at 50% complete; statutes in many states cap it or set
+  release timing. Track retainage held from the owner and held from each subcontractor separately; release
+  to subcontractors that finish early is a negotiated and statutory question.
+- **Stored materials** may be billed before installation if the contract allows, typically with
+  invoices, proof of insurance, title passing to the owner, and storage on site or in a bonded warehouse
+  the owner can inspect. Lenders are strict about off-site stored materials (see `offsite-modular.md`).
+
+---
+
+## 4. Sales tax on construction (US)
+
+Who pays sales tax, and on what, changes by state and by whether the work is a **capital improvement** to
+real property or repair and maintenance.
+- In **New York**, a contractor doing a capital improvement generally pays sales tax on the materials it
+  buys and does not charge tax to the owner, who certifies the work as a capital improvement (Form ST-124);
+  repair and maintenance work is taxable to the customer.
+- In **New Jersey**, contractors generally pay tax on materials for real-property improvements, and the
+  owner certifies capital improvements (Form ST-8).
+- In **Arizona**, there is no conventional sales tax on construction; the contractor owes **transaction
+  privilege tax** on prime contracting on a portion of gross receipts (`jurisdiction-dossiers.md` §7).
+- Tax-exempt owners (governments, some nonprofits) may pass exemptions to contractors for materials, with
+  certificates.
+
+Carry the right tax treatment in the estimate and in each subcontract; a wrong assumption is a few
+percent of material cost on every line.
+
+---
+
+## 5. Change-event exposure — pending is real
+
+Keep a **change-event log** with every potential change from the day it is identified: RFIs with cost
+impact, owner requests, field conditions, design revisions, and buyout gaps. For each:
+- Status (identified, priced, submitted, approved, rejected, in dispute), the **rough order of magnitude**
+  at first sight, then the priced amount, and the schedule impact.
+- Whether it is the owner's cost, the contractor's contingency, or a subcontractor's.
+
+Report **exposure**, not just approved changes: approved + pending (at expected value) + identified but
+unpriced (at ROM). Owners and lenders make better decisions with an honest exposure figure than with a
+surprise at month eight. One record per change, carrying the selected price only
+(`construction-delivery.md`, buyout).
+
+---
+
+## 6. Buyout savings and contingency
+
+- **Buyout savings** — the difference between the estimate line and the awarded subcontract — is tracked
+  by line. Whose savings they are (the owner's, the contractor's, or shared) is set by the contract; in GMP
+  contracts they often return to the owner or move to contingency.
+- **Buyout busts** (awards above the estimate) are recorded just as visibly.
+- **Contingency** — the contractor's (for its own risks) and the owner's (for scope and design changes) —
+  is tracked with a drawdown log: date, amount, reason. Compare the remaining contingency with the
+  remaining risk, not with the remaining time.
+
+---
+
+## 7. The monthly cost report and cost to complete
+
+For each cost code: original budget, approved changes, current budget, committed cost (subcontracts and
+POs), cost to date, **estimated cost to complete**, **estimated cost at completion**, and the projected
+variance. The estimate to complete is a judgment, made by the people who know the work — never "budget
+minus cost to date".
+
+A useful monthly summary for an owner or executive: contract value, cost at completion, projected margin
+or overrun, change exposure, contingency remaining, buyout status, and the three items that moved the
+forecast this month.
+
+---
+
+## 8. Over- and under-billing
+
+Compare what has been billed with what has been earned (cost to date ÷ estimated cost at completion ×
+contract value). **Over-billing** (billed ahead of earned) is a liability and a warning sign if it grows;
+**under-billing** often means unbilled change work or a forecast that has not caught up. Sureties and
+lenders read these numbers on the contractor's work-in-progress schedule.
+
+---
+
+## 9. Where field cost control goes wrong
+
+- Percent complete taken from invoices instead of the field.
+- Pending changes left out of the forecast until approved.
+- Estimate to complete calculated as budget minus cost.
+- Sales tax treatment assumed rather than checked for the state and the type of work.
+- Lien waivers not collected each month, so a sub's unpaid supplier liens the job.
+- Contingency spent early on items that were really scope gaps the owner should carry.
+
+---
+
+## 10. Universal vs local
+
+Measuring progress honestly and forecasting cost to complete are universal. Local: payment forms
+(AIA in the US, interim valuations and payment notices under the UK Construction Act, progress claims in
+Australia under security-of-payment acts), retainage limits, prompt-payment and lien laws, and tax. Check
+the statute and the contract before advising on any payment dispute; this is not legal advice.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: superintendent-field-ops.md -->
+
+# The Superintendent's Operating System — running the field
+
+The superintendent turns a schedule into work: which crews are where tomorrow, what is in their way, and
+whether today's work is right. Read this for daily field management, lookahead planning, pull planning,
+foreman coordination, quality walks, safety leadership on site, and developing the next generation of
+builders.
+
+The governing idea: **the job is won in the next three weeks.** The master schedule says where the job
+must be; the lookahead and the weekly plan decide whether it gets there. A super's main job is to remove
+constraints before the crews arrive, so that the work planned is the work done.
+
+## Contents
+1. The planning levels
+2. Pull planning
+3. The three-week lookahead and constraint removal
+4. The weekly work plan and percent plan complete
+5. The daily rhythm
+6. Foreman meetings and trade coordination
+7. Quality in the field
+8. Safety leadership
+9. The daily report as a record
+10. Developing builders
+11. Where field management goes wrong
+12. Universal vs local
+
+---
+
+## 1. The planning levels
+
+The Last Planner System, developed by the Lean Construction Institute, gives a common structure:
+- **Master schedule** — milestones and the logic of the whole job (CPM).
+- **Phase pull plan** — each phase planned backward from its milestone by the people doing the work.
+- **Lookahead (three to six weeks)** — activities broken into work packages, constraints identified and
+  removed.
+- **Weekly work plan** — commitments made by trade foremen for the coming week.
+- **Learning** — measuring which commitments were kept and why the others failed.
+
+The CPM and the pull plan are not rivals: the CPM holds the logic and dates, the pull plan holds the
+crews' commitments and handoffs within it.
+
+---
+
+## 2. Pull planning
+
+- Start at the milestone (dry-in, a floor turned over, the fire-alarm test, occupancy) and work **backward**:
+  each trade asks "what do I need finished, and by whom, before I can start?"
+- Run it in a room (or on a shared board) with the **foremen who will do the work**, not only the PMs.
+- Write each handoff as a promise between two trades, with what "done" means for the next trade.
+- Put the resulting sequence back into the CPM, with durations the foremen committed to.
+
+---
+
+## 3. The three-week lookahead and constraint removal
+
+For every activity starting in the next three weeks, check the constraints before the crew shows up:
+- **Design** — RFIs answered, drawings current.
+- **Submittals** — approved, and the approved product is what is coming.
+- **Materials** — ordered, delivery date confirmed, staged.
+- **Prior work** — the predecessor trade finished, inspected and accepted.
+- **Space and access** — the area clear, hoist or crane time booked, laydown available.
+- **People and equipment** — crew size confirmed, equipment on site.
+- **Permits and inspections** — in hand or booked.
+- **Owner decisions** — made.
+
+An activity with an open constraint does not go on next week's plan. Track constraints with an owner and a
+date like any other action item.
+
+---
+
+## 4. The weekly work plan and percent plan complete
+
+- Foremen commit only to work that is **ready** (constraints removed) and that they can staff.
+- At the end of the week, measure **percent plan complete (PPC)** — commitments completed ÷ commitments
+  made — and record the **reason** for each miss (materials, prior work, design, crew, weather, owner).
+- The reasons, tracked over weeks, show where the system fails; fix the cause, not the foreman.
+
+---
+
+## 5. The daily rhythm
+
+A common pattern:
+- **Before start** — walk the site; check access, safety and yesterday's work.
+- **Morning huddle** with foremen (short, standing): today's work, conflicts, safety focus, deliveries,
+  inspections.
+- **Mid-day walk** — production, quality, housekeeping.
+- **Afternoon** — tomorrow's deliveries and crane or hoist plan; lookahead constraints; RFIs and
+  submittals that block upcoming work.
+- **End of day** — daily report, photos, and what changed.
+
+---
+
+## 6. Foreman meetings and trade coordination
+
+Weekly, with every trade foreman: the lookahead, the coming week's commitments, area handoffs, safety
+lessons, and the problems only the field sees. Keep it about the work; keep commercial issues for the
+PMs. Settle area ownership — who is in which area when — on a drawing, not by memory.
+
+---
+
+## 7. Quality in the field
+
+- **Pre-installation meetings** for critical work (waterproofing, curtain wall, fire-rated assemblies,
+  roofing): the installer, the manufacturer's rep, the inspector, and the trades on either side.
+- **First-work inspections** — inspect the first installation of each kind before the rest is built.
+- **Rolling quality walks and punch** by area as work finishes (`turnover-and-closeout.md` §5).
+- **Hold points** with inspection before cover-up (`site-logistics-safety.md` §7).
+- Photograph conditions before they are covered: in-wall, above-ceiling, below-slab.
+
+---
+
+## 8. Safety leadership
+
+Rules are necessary; leadership is what makes them work.
+- **Pre-task planning** — each crew identifies the hazards of today's task before starting, and the plan is
+  checked by the foreman.
+- The superintendent **walks the work** and stops unsafe work without blame; the stop is the standard.
+- **Near misses** reported and discussed, not hidden.
+- Watch the high-energy hazards most likely to kill: falls, struck-by (cranes, vehicles), caught-in
+  (trenches), electrocution.
+- Site-specific rules and citations: `site-logistics-safety.md`.
+
+---
+
+## 9. The daily report as a record
+
+The daily report is the job's memory and its evidence in any dispute. Record every day: weather, crews by
+trade and headcount, work performed by area, equipment, deliveries, inspections and results, visitors,
+incidents and near misses, delays and their causes, instructions received, and photos. Write facts, not
+opinions. A delay not recorded on the day it happened is very hard to prove later
+(`construction-delivery.md` §4, delay analysis).
+
+---
+
+## 10. Developing builders
+
+The trade is passed down on site. Good supers teach assistant supers and field engineers by giving them an
+area to run, walking it with them, and explaining the why behind sequence and quality. Structured
+programs — mentoring, apprenticeship pipelines, and school outreach such as the ACE Mentor Program, which
+introduces high-school students to architecture, construction and engineering — bring new people in. A
+super who trains a successor is building capacity the company cannot hire.
+
+---
+
+## 11. Where field management goes wrong
+
+- The lookahead is a copy of the master schedule with no constraint check.
+- Weekly plans full of work that is not ready, so PPC stays low and nobody asks why.
+- Pull planning done by PMs without the foremen.
+- Daily reports that say "worked on level 3" with no crews, delays or causes.
+- Quality found at punch instead of at first installation.
+- Safety rules enforced by memo rather than by presence.
+
+---
+
+## 12. Universal vs local
+
+Field leadership is universal. Local: union work rules and jurisdictions, required site safety staff
+(for example, licensed site safety managers in New York City), working hours and noise limits, required
+inspections, and the language and culture of the crews.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: offsite-modular.md -->
+
+# Off-Site & Modular Construction — building in a factory, finishing on site
+
+Volumetric modules, panelized walls and floors, bathroom pods, MEP racks and other assemblies built in a
+factory and set on site. Read this when evaluating, designing, financing, approving or building any
+project with significant off-site content.
+
+The governing idea: **off-site moves risk earlier, it does not remove it.** Speed on site is bought with
+an early design freeze, a factory slot, transport limits, and a dependence on one manufacturer's balance
+sheet. The projects that succeed decide to go off-site at the start and design for it; the ones that fail
+convert a site-built design late.
+
+## Contents
+1. What gets built off site
+2. The codes and the approval path
+3. Decide early, freeze early
+4. The factory, the site and the schedule
+5. Transport and setting
+6. Mate lines — connections, fire, MEP and tolerances
+7. Money — deposits, stored materials and lenders
+8. Manufacturer risk
+9. Where off-site projects go wrong
+10. Universal vs local
+
+---
+
+## 1. What gets built off site
+
+- **Volumetric modules** — finished room-sized boxes (hotels, student housing, multifamily, healthcare
+  wings), stacked and connected on site.
+- **Panelized systems** — wall, floor and roof panels, from framed panels to precast and mass timber.
+- **Pods** — bathroom and kitchen pods dropped into a site-built frame.
+- **MEP prefabrication** — corridor racks, risers, skids, headwalls — often the easiest win.
+- **Hybrid** — site-built podium or core with modules or panels above.
+
+Each level of off-site content moves more of the decisions earlier.
+
+---
+
+## 2. The codes and the approval path
+
+Off-site construction must still meet the building code, but who inspects what — in the factory and on
+site — has varied state by state.
+- The **ICC/MBI 1200-series standards** set the approach: **ICC/MBI 1200** (planning, design, fabrication
+  and assembly) and **ICC/MBI 1205** (inspection and regulatory compliance), with ICC/MBI 1210 added to the
+  series. The **2027 IBC and IRC incorporate the series**, and jurisdictions can adopt the standards now;
+  about seven states had adopted them by 2026.
+- Many states run **state modular programs**: factory inspection by approved third-party agencies, a
+  label or insignia on each unit, and local inspection limited to site work and connections.
+- **Manufactured homes** built to the federal **HUD Code** are a separate system from modular buildings
+  built to the IBC or IRC; don't mix them up.
+
+Confirm the path with both the state program (if any) and the local building department before design.
+
+---
+
+## 3. Decide early, freeze early
+
+- Decide on off-site during **concept design**, so the module or panel grid, the structure, and the
+  building's dimensions are set by what can be built and shipped.
+- **Design freeze** comes earlier than on a site-built job — factory engineering and shop drawings need
+  final decisions before production starts. Late changes are expensive or impossible.
+- Bring the **manufacturer in at design** (design-assist or design-build); its standard details, sizes and
+  connections should shape the design.
+
+---
+
+## 4. The factory, the site and the schedule
+
+The big schedule gain comes from running the factory and the site at the same time:
+- Site work, foundations and any podium proceed while modules are built.
+- The **factory slot** is a fixed window: miss your design freeze or deposit and the slot goes to someone
+  else.
+- **Factory QA/QC** — the manufacturer's quality program, third-party inspection, and owner's
+  inspections at the plant, with a hold point before shipment.
+- Plan a **set sequence** that matches factory output, transport and crane capacity — modules arriving
+  faster than they can be set need staging; slower ones idle the crane.
+
+---
+
+## 5. Transport and setting
+
+- **Transport limits** — width, height, length and weight on the roads between factory and site set the
+  module size; over-size loads need permits, escorts and restricted travel times. Bridges and overhead
+  lines on the route matter.
+- **Staging** near the site, often required in cities where trucks cannot wait on the street.
+- **Setting** — a large crane, rigging designed for each module type, weather limits for lifting finished
+  boxes, and immediate weather protection of open tops and joints.
+
+---
+
+## 6. Mate lines — connections, fire, MEP and tolerances
+
+Most field problems happen where modules or panels meet:
+- **Structural connections** and load paths between modules, designed and inspected.
+- **Fire separations** — rated assemblies, firestopping and fire-blocking continuous across mate lines;
+  double walls and floors create concealed spaces that need fire-blocking.
+- **MEP connections** — plumbing, ducts and wiring joined across mate lines, tested before closing.
+- **Tolerances** — factory tolerances are tight, site tolerances looser; foundations and podiums must meet
+  the manufacturer's tolerance or the modules will not fit.
+- **Acoustic and weather** seals at joints.
+- **Site finishing** — mate-line finishes, roofing, cladding at joints — is real work; price it.
+
+---
+
+## 7. Money — deposits, stored materials and lenders
+
+- Manufacturers usually require **deposits** and **progress payments** during production — earlier cash
+  than a site-built job.
+- Construction lenders are wary of paying for work that sits in someone else's factory. Typical
+  protections: bills of sale passing title as modules are completed, insurance on stored and in-transit
+  units, factory inspections by the lender's inspector, and sometimes escrow or bonds.
+- Builder's risk must cover modules in the factory, in transit and on site — check where each policy
+  starts and stops.
+
+---
+
+## 8. Manufacturer risk
+
+Some well-funded off-site companies have failed (Katerra's 2021 collapse is the best-known), leaving
+projects with half-built modules and paid deposits. Before signing:
+- Review the manufacturer's **financial strength** and backlog; consider performance bonds or parent
+  guarantees.
+- Get **title to completed units** and access rights to the factory and to your molds, jigs and
+  drawings.
+- Know your fallback: could another factory, or site-built construction, finish the job?
+
+---
+
+## 9. Where off-site projects go wrong
+
+- A site-built design converted to modular after design development.
+- Changes after design freeze.
+- Foundations out of tolerance; modules don't fit.
+- Mate-line fire, MEP and finish work under-scoped.
+- Lender and insurer requirements for off-site materials discovered at the first draw.
+- Single-source manufacturer with no fallback.
+
+---
+
+## 10. Universal vs local
+
+Factory production and mate-line discipline are universal. Local: whether the jurisdiction has adopted
+the ICC/MBI standards or runs its own modular program, transport rules for over-size loads, labor
+agreements (some union jurisdictions have specific rules for factory-built components), and local
+inspectors' practices at the site.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: disruption-and-recovery.md -->
+
+# Disruption & Recovery — when the job stops
+
+Pandemics, earthquakes, hurricanes, owner funding gaps, court orders, utility failures: sometimes the job
+stops. Read this when a project is suspended, damaged, or disrupted for weeks or months, and when planning
+how to restart and recover time and money afterward.
+
+The governing idea: **a stoppage is a project of its own, with its own plan, its own cost codes and its
+own notices.** The contractor who documents from the first hour, protects the work, and gives notice on
+time recovers its time and costs; the one who waits to see how long it lasts usually cannot.
+
+## Contents
+1. The first 72 hours
+2. Notices — the contract decides
+3. Securing and demobilizing the site
+4. Cost and time records during the stop
+5. Damage events — earthquake, storm, fire, flood
+6. Insurance
+7. Remobilizing and the recovery schedule
+8. Claims — time, money, or both
+9. Long suspensions and termination
+10. Where recovery goes wrong
+11. Universal vs local
+
+---
+
+## 1. The first 72 hours
+
+1. **People first** — account for everyone; stop unsafe work; secure hazards.
+2. **Make the site safe** — cranes and hoists to their safe configuration, power and gas to safe state,
+   excavations and openings protected, fire protection working or a fire watch in place.
+3. **Document the condition** — photographs and video of every area, before anything is moved or
+   repaired; date-stamped.
+4. **Tell the owner in writing** what happened, what you are doing, and that you reserve your rights
+   pending the contract notice.
+5. **Open separate cost codes** for the event (protection, standby, demobilization, damage repair) so every
+   dollar is traceable.
+
+---
+
+## 2. Notices — the contract decides
+
+Every contract has its own clauses and deadlines for delays, force majeure, suspension and claims; missed
+notice deadlines can forfeit otherwise valid rights.
+- Find the clauses: delay and extension of time, **force majeure** (or "excusable delay"), owner's right
+  to **suspend** (for cause or for convenience), changes, claims procedures, and **termination**. In the AIA
+  A201 family these sit mainly in Articles 8 (time), 14 (termination or suspension) and 15 (claims); in
+  FIDIC 2017, Clause 8 (including the Employer's suspension) and Clause 18 (Exceptional Events); in NEC4,
+  compensation events and early warnings.
+- **Know the claim-notice clock.** In AIA A201-2017 a claim must be initiated within 21 days of the event
+  or of first recognizing it (§15.1.3); in FIDIC 2017 the notice of claim is due within 28 days of
+  becoming aware (Sub-Clause 20.2.1), and missing it can bar the claim. Other forms and amended contracts
+  differ — read the actual contract, not the standard form.
+- Give **written notice** within the deadline, even if the impact is not yet known — say so and promise
+  updates.
+- Pass notices down to subcontractors and suppliers and require theirs up.
+- Government orders (shutdown orders, curfews) are evidence; keep copies with dates.
+
+---
+
+## 3. Securing and demobilizing the site
+
+A demobilization checklist:
+- Protect installed work from weather (temporary roofing, enclosures, heat or dehumidification).
+- Keep **builder's risk** conditions met — many policies have vacancy or unoccupancy conditions and require
+  fire protection, security and periodic inspection.
+- Secure the site: fencing, lighting, cameras, a security patrol.
+- Preserve stored materials, and decide what returns to suppliers.
+- Keep long-lead items in production where cancellation costs more than storage.
+- Rental equipment: return, or keep on standby by agreement — standby rates are a claim item.
+- Keep permits and inspections alive; some expire if work stops.
+
+---
+
+## 4. Cost and time records during the stop
+
+Track, by cost code: protection and security, standby labor and equipment, extended general conditions
+(staff, site office, insurance, bonds), demobilization and remobilization, material escalation caused by
+the delay, and lost productivity on restart. Keep the **as-planned schedule frozen** as the baseline and
+update an **as-impacted** schedule showing the stop. These records are the claim (§8).
+
+---
+
+## 5. Damage events — earthquake, storm, fire, flood
+
+- **Stop and inspect** with the structural engineer before anyone re-enters damaged areas; check temporary
+  works (shoring, bracing, scaffolds, cranes) first.
+- **Document before repairing** — insurers and owners need the condition as found.
+- Separate **damage repair** (an insured loss) from **delay** (a time and cost claim) — they follow
+  different paths.
+- Revisit **design assumptions** if the event exceeded them; the engineer may require changes before work
+  resumes.
+
+---
+
+## 6. Insurance
+
+- **Builder's risk** covers physical loss to the work (subject to terms, deductibles and exclusions —
+  earthquake, flood and named storm often have their own deductibles or sublimits); **delay in start-up**
+  (soft-cost) coverage, if bought, can cover the owner's lost income and extra interest.
+- Pandemics and government shutdowns are usually not physical loss and are commonly excluded.
+- Give insurers notice promptly; follow the policy's mitigation and documentation requirements
+  (`risk-insurance.md`).
+
+---
+
+## 7. Remobilizing and the recovery schedule
+
+- Restart is a phase: re-hire and re-mobilize crews (some will have left), re-confirm supplier dates and
+  prices, re-validate permits, re-inspect protected work, re-run safety orientation.
+- Build a **recovery schedule**: what can be resequenced, overlapped, or accelerated (more crews, shifts,
+  prefabrication), and what it costs. Separate **recovery the owner pays for** (acceleration of an
+  excusable delay, by agreement) from recovery the contractor owes.
+- Expect lower productivity at restart; plan for it rather than discover it.
+
+---
+
+## 8. Claims — time, money, or both
+
+Delays are usually classified as:
+- **Excusable and compensable** — caused by the owner or its risk (more time and money).
+- **Excusable, non-compensable** — neither party's fault, such as many force majeure events (time, no
+  money, unless the contract says otherwise).
+- **Non-excusable** — the contractor's risk (neither).
+
+Prove the claim with the contemporaneous records (§4), a schedule analysis on the critical path
+(`construction-delivery.md` §4), and costs traced to the event. Concurrent delays, mitigation duties and
+notice compliance decide most disputes. This is not legal advice; involve counsel early on large claims.
+
+---
+
+## 9. Long suspensions and termination
+
+Contracts often let a party terminate after a long suspension (for example, after a stated number of
+consecutive days of stoppage not caused by the terminating party), and let owners terminate for
+convenience with payment for work done and demobilization. Before a suspension runs long, agree in writing
+how costs are paid during the stop and what restart looks like — or how the parties will part.
+
+---
+
+## 10. Where recovery goes wrong
+
+- Waiting to see how long it lasts before giving notice.
+- No photographs of conditions before restart or repair.
+- Disruption costs mixed into normal cost codes.
+- Builder's risk conditions breached during the shutdown.
+- Restart planned as if crews, suppliers and prices were unchanged.
+- Acceleration done without agreement on who pays.
+
+---
+
+## 11. Universal vs local
+
+The discipline is universal. Local: the contract form and its clauses, how courts treat force majeure and
+notice requirements, government emergency orders, and insurance markets. Read the contract first; then
+the law of the jurisdiction that governs it.
 
 ----------------------------------------------------------------------------------------------------
 
@@ -4360,4 +5947,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v1.0.1 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v1.3.1 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*

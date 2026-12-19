@@ -2,6 +2,94 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.3.1] — 2026-12-19
+### Added
+- **`evals/results/2026-12-19-v1.3-ab.md`** (+ answers) — blinded A/B on the 14 behaviour cases added in
+  1.1–1.3: **no skill 8/14 PASS, with skill 14/14**. Ties on general practice a strong model knows; wins on
+  practitioner detail (floor-cycle multiplier, signed ICRA permit, FF&E responsibility matrix, wrap-up
+  enrollment, cost-to-complete discipline, modular design freeze).
+
+### Fixed
+- **`disruption-and-recovery.md` §2** — the skill arm cited the wrong A201 section for claim notices.
+  The reference now states the clocks: A201-2017 §15.1.3 (21 days) and FIDIC 2017 Sub-Clause 20.2.1
+  (28 days), and warns that amended contracts differ.
+- Retrieval case `delay-claim` now also accepts `disruption-and-recovery.md`, whose claims section (§8)
+  is a legitimate home for testing an extension-of-time claim alongside `construction-delivery.md` §4.
+
+## [1.3.0] — 2026-12-19
+Money in the field, the superintendent's system, off-site construction, and what to do when the job stops.
+
+### Added
+- **`references/cost-control-pay-apps.md`** — the schedule of values (and front-loading), the monthly
+  **G702/G703** cycle, retainage and stored materials, **US sales tax on construction** (New York capital
+  improvements and ST-124, New Jersey ST-8, Arizona prime-contracting TPT), change-event **exposure** (not
+  just approved changes), buyout savings and contingency, cost to complete as judgment, over- and
+  under-billing.
+- **`references/superintendent-field-ops.md`** — the Last Planner levels, pull planning with the foremen,
+  the three-week lookahead and **constraint removal**, weekly work plans and percent plan complete with
+  reasons, the daily rhythm, foreman meetings, field quality (pre-installation meetings, first-work
+  inspections), safety leadership, the daily report as evidence, developing builders (including ACE).
+- **`references/offsite-modular.md`** — volumetric, panelized, pods and MEP prefab; the **ICC/MBI 1200,
+  1205 and 1210** standards now in the 2027 IBC/IRC; state modular programs vs the HUD Code; early design
+  freeze and factory slots; transport and setting; mate lines (structure, fire, MEP, tolerances);
+  deposits, lenders and insurance; manufacturer risk.
+- **`references/disruption-and-recovery.md`** — the first 72 hours, notices under AIA, FIDIC and NEC,
+  securing and demobilizing, cost and time records, damage events, insurance, remobilization and recovery
+  schedules, delay classification and claims, long suspensions.
+- SKILL.md routing rows; `hospitality-resort.md` links to disruption and recovery.
+- Eval cases: 5 retrieval (**66/66**), 5 behaviour (**50 cases**).
+
+### Not included
+Worked examples from specific past jobs (an arena renovation, a resort, a museum) were planned but not
+written: the details needed to make them true are in project files, not in this repository. They can be
+added from those files rather than reconstructed from memory.
+
+## [1.2.0] — 2026-12-19
+Coordination, hospitality, and the landlord–tenant line.
+
+### Added
+- **`references/mep-coordination.md`** — coordination as a production process: the BIM execution plan,
+  who models what, priority rules (gravity first, then large duct, sprinkler mains, tray, small pipe,
+  small conduit), **clash triage** (hard, soft, workflow, noise), area sign-off and release to
+  fabrication, running the meeting, the hard spaces.
+- **`references/hospitality-resort.md`** — brands and the brand standard, the model room as prototype,
+  **owner-furnished FF&E/OS&E tracking** and the receive-store-insure-install interface, island and
+  remote logistics, hurricane and earthquake response, **OCIP/CCIP in practice** (enrollment, the bid
+  deduct, exclusions), pools and indoor waterparks (humidity, chloramine corrosion, ride vendors),
+  pre-opening and soft opening.
+- **`references/core-shell-tenant.md`** — base building vs fit-out; cold dark shell, warm shell, white
+  box, turnkey; the **work letter** and TI allowance; base building criteria; delivering floors to
+  tenants; tenant contractors in a landlord's building; tenant-level certificates of occupancy.
+- SKILL.md routing rows; `high-rise-construction.md` now links to MEP coordination.
+- Eval cases: 4 retrieval (**61/61**), 4 behaviour (**45 cases**).
+
+### Fixed
+- Retrieval case `spec-vs-drawings` used the generic term `coordination`, which now (correctly) belongs to
+  `mep-coordination.md`; replaced with the distinctive `spec book` and `DRAWING-ONLY`.
+
+## [1.1.0] — 2026-12-19
+The work most of a New York builder's career is spent on, and the skill had almost nothing about: towers,
+renovating buildings that stay open, and getting a building occupied.
+
+### Added
+- **`references/high-rise-construction.md`** — the tower as a production line; the **concrete floor
+  cycle** (formwork systems, reshoring, PT stressing, inspections — and why every extra day multiplies by
+  the floor count); steel tiers and column shortening; **tower cranes and hoists**, where hoist capacity is
+  the fit-out schedule and elevator turnover for construction use is a critical milestone; the stacking
+  diagram; the envelope chase; risers and temporary systems; NYC sidewalk sheds under Local Laws 48 and 51
+  of 2025 (90-day permits); neighbors and adjacent buildings.
+- **`references/occupied-renovation.md`** — start from the operation; phasing, swing space and the
+  capacity ledger; compressed seasons; shutdowns, tie-ins and impairments with fire watch; hospitals —
+  **ASHE ICRA 2.0** (activity type × patient risk group → class of precautions), interim life safety,
+  state health approvals; venues between events; museums and collections; separation, noise, dust and
+  vibration.
+- **`references/turnover-and-closeout.md`** — **plan backward from occupancy**: the occupancy chain,
+  life-safety acceptance as the real critical path (fire alarm, sprinklers and fire pumps, smoke control,
+  emergency power, integrated testing, elevators), TCO vs final CO, commissioning, rolling punch,
+  closeout documents collected during the job, phased turnover, a backward-planning checklist.
+- **SKILL.md** routing rows and protocol pointers; `construction-delivery.md` links to closeout.
+- Eval cases: 6 retrieval (**57/57**), 5 behaviour (**41 cases**).
+
 ## [1.0.1] — 2026-12-19
 First model run of the 15 behaviour cases added in 0.18–1.0, and the fixes it found.
 
