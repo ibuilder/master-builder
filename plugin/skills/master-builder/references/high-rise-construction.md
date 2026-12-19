@@ -123,7 +123,7 @@ facade that falls behind the structure by too many floors leaves interiors expos
 ## 7. MEP risers, temporary systems and dry-in
 
 - **Risers first.** Vertical shafts (plumbing, electrical, mechanical) set the order of MEP work on every
-  floor; coordinate them early (see MEP coordination in the toolkit).
+  floor; coordinate them early (`mep-coordination.md`).
 - **Temporary systems.** Temporary power, lighting, water, standpipe and enclosures move up with the work;
   in cold climates, temporary heat to protect finishes. The fire department requires a working standpipe
   to follow construction height.

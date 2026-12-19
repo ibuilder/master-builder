@@ -4,7 +4,7 @@
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 1.1.0** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 1.2.0** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -33,16 +33,19 @@ The one behavior you lose versus the native Claude skill is *progressive disclos
 10. **high-rise-construction.md** — Towers — the **concrete floor cycle**, reshoring, steel tiers, **tower cranes and hoists** as the fit-out schedule, the stacking diagram, the envelope chase, risers and temporary systems, sidewalk sheds and neighbors
 11. **occupied-renovation.md** — Building inside an **operating** facility — phasing and swing space, shutdowns and tie-ins, **hospital ICRA 2.0 and interim life safety**, working between events at venues, protecting museum collections
 12. **turnover-and-closeout.md** — **Planning backward from occupancy** — life-safety acceptance (fire alarm, sprinklers, fire pump, smoke control, emergency power), TCO and final CO, commissioning, rolling punch, closeout documents, phased turnover
-13. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
-14. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
-15. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
-16. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
-17. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
-18. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
-19. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
-20. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
-21. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
-22. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
+13. **mep-coordination.md** — Running MEP coordination as a production process — BIM execution plan, priority rules (gravity first), **clash triage**, area sign-off and release to fabrication, the hard spaces
+14. **hospitality-resort.md** — Hotels, resorts and entertainment — brand standards, the model room, **owner-furnished FF&E/OS&E tracking**, island and remote logistics, hurricane and seismic response, wrap-up insurance (OCIP/CCIP) in practice, pools and indoor waterparks, opening
+15. **core-shell-tenant.md** — Core and shell vs fit-out — delivery conditions (cold dark shell, warm shell, **white box**), the **work letter** and TI allowance, base building capacity, delivering floors to tenants, tenant contractors, tenant-level COs
+16. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
+17. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
+18. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
+19. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
+20. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
+21. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
+22. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
+23. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
+24. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
+25. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
 
 ====================================================================================================
 
@@ -175,6 +178,9 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | `references/high-rise-construction.md` | Towers — the **concrete floor cycle**, reshoring, steel tiers, **tower cranes and hoists** as the fit-out schedule, the stacking diagram, the envelope chase, risers and temporary systems, sidewalk sheds and neighbors |
 | `references/occupied-renovation.md` | Building inside an **operating** facility — phasing and swing space, shutdowns and tie-ins, **hospital ICRA 2.0 and interim life safety**, working between events at venues, protecting museum collections |
 | `references/turnover-and-closeout.md` | **Planning backward from occupancy** — life-safety acceptance (fire alarm, sprinklers, fire pump, smoke control, emergency power), TCO and final CO, commissioning, rolling punch, closeout documents, phased turnover |
+| `references/mep-coordination.md` | Running MEP coordination as a production process — BIM execution plan, priority rules (gravity first), **clash triage**, area sign-off and release to fabrication, the hard spaces |
+| `references/hospitality-resort.md` | Hotels, resorts and entertainment — brand standards, the model room, **owner-furnished FF&E/OS&E tracking**, island and remote logistics, hurricane and seismic response, wrap-up insurance (OCIP/CCIP) in practice, pools and indoor waterparks, opening |
+| `references/core-shell-tenant.md` | Core and shell vs fit-out — delivery conditions (cold dark shell, warm shell, **white box**), the **work letter** and TI allowance, base building capacity, delivering floors to tenants, tenant contractors, tenant-level COs |
 | `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
 | `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
@@ -2431,7 +2437,7 @@ facade that falls behind the structure by too many floors leaves interiors expos
 ## 7. MEP risers, temporary systems and dry-in
 
 - **Risers first.** Vertical shafts (plumbing, electrical, mechanical) set the order of MEP work on every
-  floor; coordinate them early (see MEP coordination in the toolkit).
+  floor; coordinate them early (`mep-coordination.md`).
 - **Temporary systems.** Temporary power, lighting, water, standpipe and enclosures move up with the work;
   in cold climates, temporary heat to protect finishes. The fire department requires a working standpipe
   to follow construction height.
@@ -2814,6 +2820,423 @@ Planning backward from occupancy is universal. Local: which NFPA editions are ad
 which test, the certificate-of-occupancy process and its sign-off list, TCO rules and renewal periods,
 and elevator inspection authorities. In New York City, DOB and FDNY each run their own acceptance and
 sign-off processes; get the current list for the job type early.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: mep-coordination.md -->
+
+# MEP Coordination — making the systems fit before they are built
+
+Mechanical, electrical, plumbing and fire-protection systems are designed as diagrams and built as
+three-dimensional objects that must share the same ceiling, shaft and wall. Read this when running or
+reviewing a coordination process, triaging clashes, setting up a coordination model, or deciding when an
+area is ready to fabricate.
+
+The governing idea: **coordination is a managed production process, not a clash report.** The output is
+not "zero clashes"; it is a signed-off, buildable layout for each area, released to fabrication in the
+order the field needs it.
+
+## Contents
+1. What coordination is for
+2. Who models what, at what detail
+3. The coordination sequence and priority rules
+4. Clash triage — real, soft and noise
+5. Sign-off and release to fabrication
+6. Running the meeting
+7. Shafts, ceilings and the hard spaces
+8. Where coordination goes wrong
+9. Tools
+10. Universal vs local
+
+---
+
+## 1. What coordination is for
+
+- **Fit.** Every duct, pipe, conduit, tray and sprinkler line has a place, with clearance for insulation,
+  hangers, access and maintenance.
+- **Prefabrication.** Coordinated layouts let trades prefabricate racks, risers and assemblies off site.
+- **Schedule.** Areas are released in the order the field installs them; coordination runs ahead of the
+  field by a fixed lead.
+- **Fewer RFIs and change orders.** Conflicts found in the model cost an hour; in the field they cost rework.
+
+---
+
+## 2. Who models what, at what detail
+
+Write it in a **BIM execution plan** at the start:
+- Each trade models its own work at fabrication detail (roughly LOD 350–400 for coordination and
+  fabrication) from the design model or drawings.
+- The design team's model is usually the starting point, not the coordination model.
+- Agree units, origin and coordinates, file formats (native and IFC), naming, update frequency, and the
+  common data environment where models live.
+- Include structure and architecture (slab edges, beams, ceilings, walls, soffits) — coordination fails
+  if the structure in the model is wrong.
+
+---
+
+## 3. The coordination sequence and priority rules
+
+Coordinate area by area, in field order, with fixed priority rules so trades know who moves:
+
+1. **Gravity systems first** — sanitary and storm drainage cannot go uphill.
+2. **Large ductwork** — the biggest and least flexible.
+3. **Sprinkler mains** and other large pipe.
+4. **Cable tray and large conduit.**
+5. **Domestic water, hydronic and smaller pipe.**
+6. **Small conduit and branch work** — most flexible, routes last.
+
+Also agreed up front: clearances (access to valves, dampers, panels; code working space in front of
+electrical equipment), hanger zones, insulation thickness, and ceiling heights that cannot move.
+
+---
+
+## 4. Clash triage — real, soft and noise
+
+Automatic clash detection produces thousands of hits; most are noise. Triage by type:
+
+- **Hard clashes** — two objects in the same space. Real if both are modeled correctly.
+- **Soft clashes / clearance** — access zones, maintenance space, insulation, working clearance.
+- **Workflow clashes** — sequence problems: one system blocks another's installation.
+- **Noise** — duplicate objects, a hanger hitting the thing it hangs, tolerance-level overlaps, objects
+  in the wrong model version.
+
+Group clashes by **location and system pair**, assign each group to a trade, and track resolution by area,
+not by clash count. A falling clash count is not progress if the hard areas are not signed off.
+
+---
+
+## 5. Sign-off and release to fabrication
+
+- An area is **coordinated** when every trade signs that its work fits, clearances are met, and the
+  architect and engineer have accepted any changes to the design intent (ceiling heights, routing,
+  equipment locations).
+- **Release to fabrication** follows sign-off. Freeze the area's model; changes after release go through
+  a controlled process because they now cost fabricated material.
+- Track sign-off by area on a board the field can see: the field should never install in an area that is
+  not signed off.
+
+---
+
+## 6. Running the meeting
+
+- Weekly (or more often at peak) with each trade's modeler and a field representative.
+- Work the next areas in field order, not the area with the most clashes.
+- Decide in the room; record decisions in the model with the date and who decided.
+- Escalate design questions as RFIs with a model snapshot and a proposed solution.
+
+---
+
+## 7. Shafts, ceilings and the hard spaces
+
+The trouble concentrates in: corridors with all systems running together, mechanical and electrical
+rooms, risers and shafts (penetrations and fire-rated firestopping), ceiling spaces under deep beams,
+transfer levels, and places where the architecture tightens ceilings for appearance. Coordinate these
+first and with the most field input.
+
+---
+
+## 8. Where coordination goes wrong
+
+- Trades modeling from different drawing revisions.
+- Structure in the model does not match the steel or concrete as built.
+- Coordination started late, so the field catches up and installs ahead of sign-off.
+- Clash counts reported instead of areas signed off.
+- Design changes after release to fabrication with no controlled process.
+- Firestopping and access space never modeled, so "coordinated" areas fail inspection.
+
+---
+
+## 9. Tools
+
+Navisworks, Revizto, Autodesk Construction Cloud, Solibri and open IFC tools run clash detection and issue
+tracking; laser scans of existing conditions anchor renovation work. See `digital-toolkit.md` for the
+wider BIM and ISO 19650 context and `document-intelligence.md` for checking which disciplines exist
+before modeling.
+
+---
+
+## 10. Universal vs local
+
+The process is universal. Local: electrical working-space rules (NEC in the US), plumbing code slopes and
+cleanouts, fire-protection standards as adopted, union jurisdiction over who installs hangers and
+sleeves, and the owner's maintenance standards for access.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: hospitality-resort.md -->
+
+# Hospitality & Resort Delivery — hotels, resorts and entertainment destinations
+
+Hotels sell an experience that a brand defines down to the towel hook, and resorts are often built where
+nothing is easy to get to. Read this for hotels, resorts, branded residences, indoor waterparks and family
+entertainment centers, and any project with a brand standard, a large owner-furnished package, or a
+remote or island site.
+
+The governing idea: **the opening date and the brand standard are fixed; everything else serves them.**
+Hotels open on a date that has been sold — rooms booked, staff hired, marketing paid. A late opening
+loses revenue that never comes back, and a room that fails brand inspection cannot be sold.
+
+## Contents
+1. The players and the brand standard
+2. The model room
+3. FF&E and OS&E — the owner-furnished package
+4. Procurement and logistics for remote and island sites
+5. Weather, seismic and disaster response
+6. Wrap-up insurance in practice
+7. Wet and corrosive environments — pools and indoor waterparks
+8. Opening — pre-opening and soft opening
+9. Where these projects go wrong
+10. Universal vs local
+
+---
+
+## 1. The players and the brand standard
+
+- **Owner/developer**, **brand** (franchise or management agreement), **operator** (often the brand),
+  design team, contractor, and a **purchasing agent** for furniture and supplies.
+- The **brand standard** sets room sizes, finishes, fixtures, life-safety and accessibility expectations,
+  back-of-house, technology and much more. Brand reviews happen at design milestones and at a pre-opening
+  inspection; the management agreement may tie the owner to an opening date.
+- For branded residences and mixed resort communities, the brand standard and the residential sales
+  contracts both bind the design.
+
+---
+
+## 2. The model room
+
+Build a **full-size model room** (or several room types) early: it proves the design, the brand's
+approval, the trades' sequence and production rate, and the FF&E fit before hundreds of rooms are built
+the same way. Treat it as the prototype for a production line: time every trade, photograph the sequence,
+and write the room's **installation standard** from it.
+
+---
+
+## 3. FF&E and OS&E — the owner-furnished package
+
+**FF&E** (furniture, fixtures and equipment) and **OS&E** (operating supplies and equipment — linens,
+glassware, kitchen smallwares) are usually bought by the owner through a purchasing agent, not the
+contractor. That creates an interface the schedule depends on:
+
+- A single **FF&E tracking log**: item, room types, quantity, vendor, approval, production, shipping,
+  customs, delivery date, receiving location, installer, and the CPM activity it feeds.
+- **Who receives, stores, insures, moves and installs** each category — written into the contract. Damage
+  between delivery and installation is a frequent dispute.
+- **Rough-in coordination**: blocking, power, data and plumbing for owner-furnished items must be in the
+  walls before the items exist — get the cut sheets early.
+- **Warehousing and staging** close to site, delivered by floor and room in installation order.
+
+---
+
+## 4. Procurement and logistics for remote and island sites
+
+- **Everything ships.** Containers, ocean freight, customs and port congestion add weeks; long-lead and
+  oversized items set the schedule. Order earlier than on the mainland and carry buffer stock of
+  consumables and common fittings.
+- **Labor.** Local labor may be limited; housing, transport and work permits for imported crews are real
+  costs and schedule items.
+- **Utilities.** Island and remote sites may need their own water (desalination), wastewater treatment,
+  and power or backup generation — infrastructure projects in their own right (`global-codes.md` on
+  utility gates).
+- **Local jurisdictions.** Island territories and commonwealths often have their own code adoptions,
+  permits, tax regimes and environmental review (coastal zones, protected habitats).
+
+---
+
+## 5. Weather, seismic and disaster response
+
+Resorts are often in hurricane, seismic or flood zones.
+- **Hurricane plan**: when to tie down cranes and materials, secure the site and evacuate; protect
+  installed work (windows, roofs) before the season; carry the season in the schedule.
+- **Earthquake response**: stop work, inspect structures and temporary works with the engineer, document
+  damage before repair, notify insurers.
+- **Builder's risk** coverage terms for named storms and earthquake (deductibles can be a percentage of
+  values) — read them before the season, not after (`risk-insurance.md`).
+- For a full shutdown or long disruption, plan suspension and restart as their own project.
+
+---
+
+## 6. Wrap-up insurance in practice
+
+Large resort and hotel jobs often use an **owner- or contractor-controlled insurance program (OCIP/CCIP)**
+covering every enrolled contractor's general liability and workers' compensation on site. In practice:
+- Every subcontractor must **enroll** before mobilizing and **remove insurance costs from its bid**
+  (deduct its own premium) — verify the deduct at bid leveling.
+- Track enrollment, payroll reporting and certificates; un-enrolled firms on site are a coverage gap.
+- Off-site work, vendors and some trades are excluded — they carry their own insurance.
+- Safety performance affects the program's cost, so the program usually funds a site safety manager.
+
+---
+
+## 7. Wet and corrosive environments — pools and indoor waterparks
+
+Indoor waterparks and natatoriums are among the hardest buildings to keep healthy:
+- **Humidity and condensation.** Warm, wet air drives vapor into the envelope; the vapor and air control
+  layers must be continuous and the dehumidification system sized and controlled for the pool load
+  (`climate-building-science.md`).
+- **Corrosion.** Chloramines attack steel, fasteners and equipment; specify coatings, stainless or
+  aluminum where exposed, and keep corrosive air away from structure and mechanical rooms.
+- **Water treatment and health codes** for public pools, slides and features, with their own inspections.
+- **Ride and attraction vendors** behave like equipment vendors on a data center: their interface drawings
+  and commissioning drive the schedule.
+
+---
+
+## 8. Opening — pre-opening and soft opening
+
+- Hotel turnover is room-by-room and floor-by-floor, with FF&E installed, cleaned and inspected to brand
+  standard; back-of-house (kitchens, laundry, IT, security) must open before the first guest.
+- **Pre-opening** staff hiring and training run on the operator's schedule; the building must be
+  available to them weeks before opening.
+- A **soft opening** with part of the inventory lets the operator test service while the rest finishes —
+  only if life safety is complete for the occupied part (`turnover-and-closeout.md`).
+
+---
+
+## 9. Where these projects go wrong
+
+- FF&E late or damaged with nobody clearly responsible between receipt and installation.
+- Rough-in built before owner-furnished cut sheets arrived.
+- Model room skipped or rushed, so the production rate and details are learned on room 1 of 300.
+- Island logistics planned on mainland lead times.
+- Pool environments built with ordinary steel and an interrupted vapor barrier.
+- Subcontractors bidding with their own insurance included under a wrap-up program.
+
+---
+
+## 10. Universal vs local
+
+Brand standards, FF&E tracking and opening discipline are universal. Local: the code and permit regime of
+the territory or country, customs and import duties, labor permits, coastal and environmental review,
+public-pool health codes, and insurance markets for named storms and earthquakes.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: core-shell-tenant.md -->
+
+# Core & Shell and Tenant Turnover — landlord work, tenant work, and the line between them
+
+Most commercial space is built twice: the landlord builds the shell, and each tenant builds its own
+space inside it. Read this for core-and-shell office, retail and mixed-use buildings, tenant fit-outs,
+white-box and vanilla-shell retail, work letters, and floor-by-floor delivery to tenants.
+
+The governing idea: **the work letter is the scope.** Everything a tenant expects to find on the day it
+takes possession is defined in the lease's work letter. Ambiguity there becomes a dispute about who pays
+for the sprinkler drops or the electrical capacity, usually after a tenant's contractor is already on site.
+
+## Contents
+1. Core and shell vs fit-out
+2. Delivery conditions — cold dark shell, warm shell, white box
+3. The work letter and the tenant improvement allowance
+4. Base building capacity — what the tenant can count on
+5. Delivering floors to tenants
+6. Tenant contractors in a landlord's building
+7. Certificates of occupancy for core, shell and tenant
+8. Where these projects go wrong
+9. Universal vs local
+
+---
+
+## 1. Core and shell vs fit-out
+
+- **Core and shell (base building)**: structure, envelope, roof, vertical transportation, core toilets and
+  shafts, main MEP and fire-protection systems, lobbies and common areas.
+- **Fit-out (tenant improvements)**: everything inside the leased space — partitions, ceilings, lighting,
+  finishes, distribution of HVAC, power, data and sprinklers to the tenant's layout.
+- The line between them differs by deal, market and building. Write it down; never assume.
+
+---
+
+## 2. Delivery conditions — cold dark shell, warm shell, white box
+
+Terms vary by market, so define them in the lease. Common meanings:
+
+| Condition | Typically includes |
+|---|---|
+| **Cold dark shell** | Structure, envelope and roof; utilities to the building or the space line; little or nothing inside |
+| **Warm shell** | Adds base HVAC capacity, electrical service to a panel, sprinkler mains, restrooms to code, slab ready |
+| **White box / vanilla shell** | Adds finished, painted perimeter walls, basic ceiling and lighting, HVAC distribution, restrooms, ready for the tenant's finishes and fixtures |
+| **Turnkey** | Landlord builds the tenant's layout to the tenant's design, usually within an allowance |
+
+For retail, also define storefront, signage band and power, grease interceptors and exhaust paths for
+restaurants, and loading and trash.
+
+---
+
+## 3. The work letter and the tenant improvement allowance
+
+The **work letter** (an exhibit to the lease) sets:
+- **Landlord's work** — the delivery condition, with drawings and specifications attached.
+- **Tenant's work** — what the tenant builds, under what approval and building rules.
+- **The TI allowance** — dollars per square foot the landlord contributes, what it may be spent on (hard
+  costs only, or soft costs too), when it is paid and against what documents.
+- **Delivery date** and remedies if the landlord is late (rent abatement, termination rights) — these make
+  the base-building schedule a commercial obligation.
+- **Tenant delay** — when the tenant's late decisions move the dates, and who pays.
+
+A builder reviewing a work letter checks that the landlord's work is actually buildable by the delivery
+date, and that every item a tenant will need is either landlord's or tenant's — never neither.
+
+---
+
+## 4. Base building capacity — what the tenant can count on
+
+Tenants and their designers need hard numbers from the landlord: electrical capacity per square foot,
+HVAC capacity and hours, supplemental condenser water, structural floor loads and reinforced zones,
+shaft space for tenant risers, generator and emergency power availability, telecom entry, and roof space
+for tenant equipment. Put them in a **base building criteria** document; it saves weeks of RFIs in every
+tenant fit-out.
+
+---
+
+## 5. Delivering floors to tenants
+
+- Deliver **floor by floor** in the order leases require, with each floor's landlord work complete,
+  inspected and documented (photos, punch, sign-off) at handover.
+- The **delivery checklist** for each floor: base systems stubbed and capped as promised, fire-alarm and
+  sprinkler base work ready for tenant extension, life-safety status of the egress path, access to
+  freight elevator and loading dock, and temporary utilities for the tenant's contractor.
+- Record the **delivery date** formally; rent commencement and abatement often run from it.
+
+---
+
+## 6. Tenant contractors in a landlord's building
+
+- **Building rules**: approved-contractor lists, insurance, hours, freight elevator booking, noise and
+  shutdown procedures, protection of common areas.
+- **Landlord review** of tenant drawings, especially anything touching base systems: fire alarm (usually
+  the base-building vendor ties tenant devices into the base system), sprinklers, structure, roof and
+  shafts. Some landlords require their own contractor for those tie-ins.
+- **Coordination with ongoing base-building work** — where tenants fit out while the landlord finishes
+  the building above, the site logistics are shared and must be planned together.
+
+---
+
+## 7. Certificates of occupancy for core, shell and tenant
+
+The base building usually obtains its own temporary certificate of occupancy covering the core, shell and
+common areas; each tenant space then needs its own permits, inspections and an amended or tenant-level
+certificate before people work there. Life-safety systems tested for the base building must be extended
+and retested in each tenant space (`turnover-and-closeout.md`).
+
+---
+
+## 8. Where these projects go wrong
+
+- Delivery conditions described in a word ("white box") with no exhibit, then argued over.
+- TI allowance spent on items the lease excludes, or paid against documents the landlord never required.
+- Base building capacity promised in leasing and not designed into the systems.
+- Floors handed over with base systems incomplete, starting rent disputes.
+- Tenant fire-alarm work done by a vendor incompatible with the base system.
+- No formal delivery record, so rent commencement is contested.
+
+---
+
+## 9. Universal vs local
+
+The landlord/tenant split is universal; the vocabulary is not. "Shell", "white box", "Category A" and
+"Category B" (UK and Asia fit-out levels), and "bare shell" mean different things in different markets.
+Local rules decide which work needs separate permits, who may tie into base fire systems, and how
+tenant-level certificates of occupancy work.
 
 ----------------------------------------------------------------------------------------------------
 
@@ -4884,4 +5307,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v1.1.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v1.2.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*

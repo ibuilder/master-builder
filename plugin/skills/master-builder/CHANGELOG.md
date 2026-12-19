@@ -2,6 +2,29 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.2.0] — 2026-12-19
+Coordination, hospitality, and the landlord–tenant line.
+
+### Added
+- **`references/mep-coordination.md`** — coordination as a production process: the BIM execution plan,
+  who models what, priority rules (gravity first, then large duct, sprinkler mains, tray, small pipe,
+  small conduit), **clash triage** (hard, soft, workflow, noise), area sign-off and release to
+  fabrication, running the meeting, the hard spaces.
+- **`references/hospitality-resort.md`** — brands and the brand standard, the model room as prototype,
+  **owner-furnished FF&E/OS&E tracking** and the receive-store-insure-install interface, island and
+  remote logistics, hurricane and earthquake response, **OCIP/CCIP in practice** (enrollment, the bid
+  deduct, exclusions), pools and indoor waterparks (humidity, chloramine corrosion, ride vendors),
+  pre-opening and soft opening.
+- **`references/core-shell-tenant.md`** — base building vs fit-out; cold dark shell, warm shell, white
+  box, turnkey; the **work letter** and TI allowance; base building criteria; delivering floors to
+  tenants; tenant contractors in a landlord's building; tenant-level certificates of occupancy.
+- SKILL.md routing rows; `high-rise-construction.md` now links to MEP coordination.
+- Eval cases: 4 retrieval (**61/61**), 4 behaviour (**45 cases**).
+
+### Fixed
+- Retrieval case `spec-vs-drawings` used the generic term `coordination`, which now (correctly) belongs to
+  `mep-coordination.md`; replaced with the distinctive `spec book` and `DRAWING-ONLY`.
+
 ## [1.1.0] — 2026-12-19
 The work most of a New York builder's career is spent on, and the skill had almost nothing about: towers,
 renovating buildings that stay open, and getting a building occupied.
