@@ -2,6 +2,41 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.0.0] — 2026-12-19
+The platform release, closing the four-release upgrade (0.18 → 1.0) that brought five months of live
+project work and the industry's changes into the skill. Eighteen references, seven worked dossiers, three
+worked examples, 51 retrieval and 36 behaviour cases.
+
+### Added
+- **MCP server: two deterministic calculators.** `master_builder_cpm` runs a forward/backward pass
+  (FS and SS with lags) and returns early/late dates, total float, the critical path and duration, and
+  rejects loops; `master_builder_break_even` returns the rate per occupied bed/key/unit-day with the units
+  shown and the annual gap against an assumed rate. Both read-only, both in the self-test and the CI
+  stdio contract. The skill keeps the judgment; the arithmetic moves to code (`build-doctrine.md`).
+- **`digital-toolkit.md` §8 — connected platforms.** Procore AI's MCP connection to enterprise Claude,
+  Autodesk's MCP integrations, Constructable's GraphQL and MCP, CMiC as the cost record; the rule
+  *read from the system of record first, fill the gaps around it, write back only through the platform*.
+  The software map now names the working tools (Massing's schedule engine, massingplan, ScopeMaker, Bid
+  Desk). IFC 4.3.2 named as current and IFC5 placed honestly as alpha.
+- **SKILL.md** — an output convention to read from the system of record first.
+- Eval cases: 2 retrieval (**51/51**), 1 behaviour (**36 cases**).
+
+### Fixed
+- **The skill's description was 1,370 characters; the Agent Skills open specification allows 1,024.**
+  Clients that follow the spec may truncate or reject it. Rewritten to 1,019 characters (now also naming
+  tilt-up, data centers, licensed uses, schedule review and buyout), and `validate.py` now enforces the
+  limit so it cannot regrow unnoticed.
+
+### Not done, stated plainly
+- **No blinded behaviour rerun for this release.** The 0.17 runs (two models, blinded) remain the latest
+  graded evidence; the 15 new behaviour cases are well-formed and CI-checked but have not yet been graded
+  against a model. Run `python scripts/eval_behavior.py` and grade before quoting lift numbers for 1.0.
+- **The MCP skills-delivery extension is not implemented.** The server already serves the protocol and
+  references on demand; formal support for the extension waits until its specification has been read
+  rather than guessed at.
+- **Worked examples are anonymized from real work** and carry no client names or contract values; their
+  numbers are conceptual and should not be reused as benchmarks.
+
 ## [0.20.0] — 2026-12-19
 Places and asset types. The skill's dossiers covered four countries and no US state, while every live
 project it was used on was in the US; and two asset types it kept being asked about — data centers and

@@ -47,3 +47,5 @@
 {"id": "liquid-cooling", "question": "Do we still need air handling in a liquid-cooled AI data hall?", "terms": ["liquid cool", "CDU", "direct-to-chip", "immersion", "data hall"], "expect": ["mission-critical.md"]}
 {"id": "asam-detox-level", "question": "What level of care is a 32-bed medically managed detox, and how does it change the building?", "terms": ["ASAM", "3.7", "withdrawal management", "OASAS"], "expect": ["healthcare-and-supportive-housing.md"]}
 {"id": "supportive-housing-stack", "question": "How do we finance a supportive housing building with on-site services?", "terms": ["supportive housing", "operating subsidy", "ESSHI", "Continuum of Care"], "expect": ["healthcare-and-supportive-housing.md"]}
+{"id": "platform-mcp", "question": "Our GC runs Procore and Constructable. How should an AI assistant plug into them?", "terms": ["system of record", "MCP", "Constructable", "Procore AI"], "expect": ["digital-toolkit.md"]}
+{"id": "ifc5-status", "question": "Should we specify IFC5 for model delivery on our new project?", "terms": ["IFC5", "4.3.2", "alpha", "Universal Scene Description"], "expect": ["digital-toolkit.md"]}

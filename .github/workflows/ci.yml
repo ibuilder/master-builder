@@ -81,6 +81,8 @@ jobs:
               'master_builder_read_reference',
               'master_builder_search',
               'master_builder_localize',
+              'master_builder_cpm',
+              'master_builder_break_even',
           }
           missing = required - names
           assert not missing, f"missing tools: {sorted(missing)}"

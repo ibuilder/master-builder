@@ -80,6 +80,10 @@ def main() -> int:
     ) if "description:" in fm else ""
     check("description is substantive (>120 chars, drives auto-triggering)",
           len(desc) > 120, f"{len(desc)} chars")
+    # Agent Skills open specification (agentskills.io): description is 1-1024 characters.
+    # Clients that follow the spec may truncate or reject a longer one.
+    check("description fits the Agent Skills spec limit (<= 1024 chars)",
+          len(desc) <= 1024, f"{len(desc)} chars")
 
     # --- leanness / progressive disclosure ----------------------------------------
     check(f"SKILL.md stays lean (<= {MAX_SKILL_LINES} lines)",

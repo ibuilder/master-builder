@@ -201,9 +201,10 @@ TOOLS: list[dict[str, Any]] = [
         "description": (
             "List the available Master Builder reference documents and what each one covers — "
             "jurisdictions and codes, localization, climate/building science, the development "
-            "lifecycle, real-estate finance, pro-forma review, construction delivery, risk and "
-            "insurance, adaptive reuse, the digital/BIM toolkit, document intelligence, "
-            "sustainability and carbon, and build doctrine. Descriptions are read live from the "
+            "lifecycle, real-estate finance, pro-forma review, construction delivery, schedule "
+            "forensics, industrial tilt-up, site logistics and safety, mission-critical facilities, "
+            "licensed-use and supportive housing, risk and insurance, adaptive reuse, the digital/BIM "
+            "toolkit, document intelligence, sustainability and carbon, and build doctrine. Descriptions are read live from the "
             "skill, so this list is always current. Use it to decide which reference to read."
         ),
         "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
@@ -290,7 +291,137 @@ TOOLS: list[dict[str, Any]] = [
             "idempotentHint": True, "openWorldHint": False,
         },
     },
+    {
+        "name": "master_builder_cpm",
+        "description": (
+            "Run a deterministic critical-path calculation (forward and backward pass) on a small "
+            "schedule network: activities with durations in working days and predecessors (FS or SS, "
+            "with optional lags). Returns early/late starts and finishes, total float, the critical "
+            "path and the project duration. Use it for the arithmetic when reviewing or rebuilding a "
+            "schedule (see schedule-forensics.md); keep the judgment for the findings. Working-day "
+            "integers only — it does not apply calendars or constraints."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "activities": {
+                    "type": "array",
+                    "description": "Each item: {id, duration, predecessors?: [{id, type?: 'FS'|'SS', lag?: int}]}",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "id": {"type": "string"},
+                            "duration": {"type": "integer", "minimum": 0},
+                            "predecessors": {"type": "array", "items": {"type": "object"}},
+                        },
+                        "required": ["id", "duration"],
+                    },
+                    "minItems": 1, "maxItems": 2000,
+                }
+            },
+            "required": ["activities"],
+            "additionalProperties": False,
+        },
+        "annotations": {
+            "title": "Critical-path calculation",
+            "readOnlyHint": True, "destructiveHint": False,
+            "idempotentHint": True, "openWorldHint": False,
+        },
+    },
+    {
+        "name": "master_builder_break_even",
+        "description": (
+            "Compute the break-even rate per occupied unit-day for a building that only earns if an "
+            "operation runs inside it (beds in treatment or care, keys in a hotel, units in housing): "
+            "annual cost / (units x 365 x occupancy). Optionally compares with an assumed rate and "
+            "returns the annual gap. Units are carried through so the arithmetic can be checked "
+            "(see real-estate-finance.md section 11)."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "annual_cost": {"type": "number", "exclusiveMinimum": 0,
+                                "description": "Total annual cost: staff + operations + debt service + reserves."},
+                "units": {"type": "integer", "minimum": 1, "description": "Beds, keys or units."},
+                "occupancy": {"type": "number", "exclusiveMinimum": 0, "maximum": 1,
+                              "description": "Stabilized occupancy as a fraction, e.g. 0.85."},
+                "assumed_rate": {"type": "number", "minimum": 0,
+                                 "description": "Optional: the rate per unit-day you expect to be paid."},
+            },
+            "required": ["annual_cost", "units", "occupancy"],
+            "additionalProperties": False,
+        },
+        "annotations": {
+            "title": "Operating break-even per unit-day",
+            "readOnlyHint": True, "destructiveHint": False,
+            "idempotentHint": True, "openWorldHint": False,
+        },
+    },
 ]
+
+
+def cpm(activities: list[dict[str, Any]]) -> dict[str, Any]:
+    """Forward/backward pass on integer working days. FS: succ.ES >= pred.EF + lag;
+    SS: succ.ES >= pred.ES + lag. Raises ValueError on bad input or a cycle."""
+    acts: dict[str, dict[str, Any]] = {}
+    for a in activities:
+        if not isinstance(a, dict) or not isinstance(a.get("id"), str) or not a["id"]:
+            raise ValueError("Every activity needs a non-empty string 'id'.")
+        d = a.get("duration")
+        if not isinstance(d, int) or isinstance(d, bool) or d < 0:
+            raise ValueError(f"Activity {a['id']!r} needs a non-negative integer 'duration'.")
+        if a["id"] in acts:
+            raise ValueError(f"Duplicate activity id {a['id']!r}.")
+        preds = []
+        for p in a.get("predecessors") or []:
+            pid = p.get("id") if isinstance(p, dict) else None
+            typ = (p.get("type") or "FS").upper() if isinstance(p, dict) else "FS"
+            lag = p.get("lag", 0) if isinstance(p, dict) else 0
+            if not isinstance(pid, str) or typ not in ("FS", "SS") or not isinstance(lag, int):
+                raise ValueError(f"Bad predecessor on {a['id']!r}: {p!r} (need id, type FS|SS, integer lag).")
+            preds.append((pid, typ, lag))
+        acts[a["id"]] = {"dur": d, "preds": preds}
+    for aid, a in acts.items():
+        for pid, _, _ in a["preds"]:
+            if pid not in acts:
+                raise ValueError(f"Activity {aid!r} names unknown predecessor {pid!r}.")
+    succs: dict[str, list[tuple[str, str, int]]] = {k: [] for k in acts}
+    indeg = {k: len(v["preds"]) for k, v in acts.items()}
+    for aid, a in acts.items():
+        for pid, typ, lag in a["preds"]:
+            succs[pid].append((aid, typ, lag))
+    order, queue = [], [k for k, n in indeg.items() if n == 0]
+    while queue:
+        k = queue.pop()
+        order.append(k)
+        for s, _, _ in succs[k]:
+            indeg[s] -= 1
+            if indeg[s] == 0:
+                queue.append(s)
+    if len(order) != len(acts):
+        raise ValueError("The network has a loop; remove the circular dependency.")
+    es: dict[str, int] = {}
+    ef: dict[str, int] = {}
+    for k in order:
+        start = 0
+        for pid, typ, lag in acts[k]["preds"]:
+            start = max(start, (ef[pid] if typ == "FS" else es[pid]) + lag)
+        es[k], ef[k] = start, start + acts[k]["dur"]
+    finish = max(ef.values())
+    lf: dict[str, int] = {}
+    ls: dict[str, int] = {}
+    for k in reversed(order):
+        late_finish = finish
+        for s, typ, lag in succs[k]:
+            if typ == "FS":
+                late_finish = min(late_finish, ls[s] - lag)
+            else:  # SS: pred.LS <= succ.LS - lag  ->  pred.LF <= succ.LS - lag + dur
+                late_finish = min(late_finish, ls[s] - lag + acts[k]["dur"])
+        lf[k], ls[k] = late_finish, late_finish - acts[k]["dur"]
+    rows = [{"id": k, "duration": acts[k]["dur"], "ES": es[k], "EF": ef[k], "LS": ls[k],
+             "LF": lf[k], "total_float": ls[k] - es[k]} for k in order]
+    critical = [r["id"] for r in sorted(rows, key=lambda r: (r["ES"], r["EF"])) if r["total_float"] == 0]
+    return {"project_duration": finish, "critical_path": critical, "activities": rows}
 
 
 def call_tool(name: str, args: dict[str, Any]) -> str:
@@ -361,6 +492,39 @@ def call_tool(name: str, args: dict[str, Any]) -> str:
             loc = f"{h['source']}:{h['line']}"
             sect = f" — *{h['section']}*" if h["section"] else ""
             out.append(f"- `{loc}`{sect}\n  {h['text']}")
+        return "\n".join(out)
+
+    if name == "master_builder_cpm":
+        res = cpm(args.get("activities") or [])
+        out = [f"Project duration: {res['project_duration']} working days",
+               f"Critical path: {' -> '.join(res['critical_path'])}", "",
+               "| id | dur | ES | EF | LS | LF | TF |", "|---|---|---|---|---|---|---|"]
+        for r in res["activities"]:
+            out.append(f"| {r['id']} | {r['duration']} | {r['ES']} | {r['EF']} | {r['LS']} | {r['LF']} | {r['total_float']} |")
+        out.append("")
+        out.append("Working-day integers from day 0; no calendar, constraints or resources applied. "
+                   "Total float from a reconstructed network is an estimate until checked against the native schedule.")
+        return "\n".join(out)
+
+    if name == "master_builder_break_even":
+        cost, units, occ = args.get("annual_cost"), args.get("units"), args.get("occupancy")
+        if not (isinstance(cost, (int, float)) and cost > 0):
+            raise ValueError("'annual_cost' must be a positive number.")
+        if not (isinstance(units, int) and not isinstance(units, bool) and units >= 1):
+            raise ValueError("'units' must be a positive integer.")
+        if not (isinstance(occ, (int, float)) and 0 < occ <= 1):
+            raise ValueError("'occupancy' must be a fraction between 0 and 1, e.g. 0.85.")
+        unit_days = units * 365 * occ
+        rate = cost / unit_days
+        out = [f"Occupied unit-days per year = {units} units x 365 days x {occ:.2f} = {unit_days:,.0f}",
+               f"Break-even rate = {cost:,.0f} per year / {unit_days:,.0f} unit-days = {rate:,.2f} per unit-day"]
+        assumed = args.get("assumed_rate")
+        if isinstance(assumed, (int, float)) and not isinstance(assumed, bool):
+            gap = (rate - assumed) * unit_days
+            word = "shortfall" if gap > 0 else "surplus"
+            out.append(f"At an assumed {assumed:,.2f} per unit-day, the annual {word} is {abs(gap):,.0f} "
+                       f"({abs(rate - assumed):,.2f} x {unit_days:,.0f}).")
+        out.append("Currency is whatever annual_cost is in. Check the result against what payers or the market actually pay.")
         return "\n".join(out)
 
     raise KeyError(f"Unknown tool {name!r}. Available: {', '.join(t['name'] for t in TOOLS)}.")
@@ -549,7 +713,7 @@ def selftest() -> int:
           handle({"jsonrpc": "2.0", "method": "notifications/initialized"}) is None)
 
     tools = handle({"jsonrpc": "2.0", "id": 3, "method": "tools/list"})["result"]["tools"]
-    check("tools/list returns all 5 tools", len(tools) == 5, f"got {len(tools)}")
+    check("tools/list returns all 7 tools", len(tools) == 7, f"got {len(tools)}")
     check("every tool is annotated read-only",
           all(t["annotations"]["readOnlyHint"] and not t["annotations"]["destructiveHint"] for t in tools))
     check("every tool has a schema and a description",
@@ -604,6 +768,30 @@ def selftest() -> int:
           "to verify" in loc_text.lower() and "never invent" in loc_text.lower())
     check("localize requires a place", handle({"jsonrpc": "2.0", "id": 17, "method": "tools/call",
           "params": {"name": "master_builder_localize", "arguments": {}}})["result"]["isError"])
+
+    net = [{"id": "A", "duration": 3}, {"id": "B", "duration": 2, "predecessors": [{"id": "A"}]},
+           {"id": "C", "duration": 5, "predecessors": [{"id": "A"}]},
+           {"id": "D", "duration": 1, "predecessors": [{"id": "B"}, {"id": "C", "lag": 1}]}]
+    res = cpm(net)
+    check("cpm finds the duration and critical path",
+          res["project_duration"] == 10 and res["critical_path"] == ["A", "C", "D"], str(res["critical_path"]))
+    check("cpm reports float on the non-critical branch",
+          {r["id"]: r["total_float"] for r in res["activities"]}["B"] == 4)
+    ss = cpm([{"id": "P", "duration": 10}, {"id": "Q", "duration": 4, "predecessors": [{"id": "P", "type": "SS", "lag": 2}]}])
+    check("cpm handles start-to-start with lag", ss["project_duration"] == 10
+          and {r["id"]: r["total_float"] for r in ss["activities"]}["Q"] == 4)
+    loop = handle({"jsonrpc": "2.0", "id": 18, "method": "tools/call",
+                   "params": {"name": "master_builder_cpm", "arguments": {"activities": [
+                       {"id": "X", "duration": 1, "predecessors": [{"id": "Y"}]},
+                       {"id": "Y", "duration": 1, "predecessors": [{"id": "X"}]}]}}})["result"]
+    check("cpm rejects a loop", loop["isError"])
+    be = handle({"jsonrpc": "2.0", "id": 19, "method": "tools/call",
+                 "params": {"name": "master_builder_break_even",
+                            "arguments": {"annual_cost": 4100000, "units": 32, "occupancy": 0.85,
+                                          "assumed_rate": 400}}})["result"]
+    check("break_even computes the rate with units shown",
+          not be["isError"] and "412.97 per unit-day" in be["content"][0]["text"]
+          and "shortfall" in be["content"][0]["text"])
 
     badtool = handle({"jsonrpc": "2.0", "id": 10, "method": "tools/call",
                       "params": {"name": "nope", "arguments": {}}})["result"]

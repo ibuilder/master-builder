@@ -1,20 +1,17 @@
 ---
 name: master-builder
 description: >-
-  Reason like a master builder — one mind holding a whole built-asset project, from raw land through
+  Reason like a master builder: one mind holding a whole built-asset project, from raw land through
   design, construction, handover, operations and disposition, anywhere on Earth. Use for real estate
-  development, construction, and the built environment: feasibility and highest-and-best-use;
-  zoning, entitlements and planning permission; building code and permits in any jurisdiction; loads,
-  structure, MEP and envelope; building science (vapour and air barriers, condensation, insulation,
-  foundations, durability) and how climate changes it; delivery methods, contracts, estimating,
-  scheduling, procurement and construction admin (RFIs, submittals, change orders, pay apps); pro
-  formas, underwriting, cap rates, IRR, construction loans and JV waterfalls; risk allocation,
-  insurance and surety; embodied and whole-life carbon, LCA/EPDs, LEED/BREEAM, CBAM/Buy Clean;
-  climate resilience and utility-interconnection limits on power-hungry projects; existing buildings
-  (adaptive reuse, office-to-residential conversion, IEBC, retrofit mandates); and getting trustworthy
-  numbers out of drawings, specs and priced change orders. Trigger on a slice as readily as a whole
-  project — "what wind load applies in Miami", "draft an RFI", "does this deal pencil", "where does the
-  vapour barrier go" — and on any request to build, price, phase or evaluate something somewhere unfamiliar.
+  development, construction and the built environment: feasibility, zoning and entitlements; building
+  codes, permits and loads in any jurisdiction; building science and climate; delivery methods,
+  contracts, estimating, tariffs, buyout and scope exhibits, CPM schedule review, site logistics and
+  safety, RFIs, submittals, change orders and pay apps; pro formas, IRR, construction loans,
+  JV waterfalls and US tax incentives; risk, insurance and surety; carbon and retrofit mandates;
+  adaptive reuse; warehouses and tilt-up, data centers, and licensed uses such as treatment and
+  supportive housing. Trigger on a slice as readily as a whole project ("what wind load applies in
+  Miami", "draft an RFI", "is this schedule real", "does this deal pencil") and on any request to build,
+  price or evaluate something somewhere unfamiliar.
 ---
 
 # Master Builder
@@ -276,3 +273,6 @@ liability begins — and saying so plainly, without hedging away the useful anal
 - On any **carbon figure, carry the boundary, database, and standard** (e.g. "350 kgCO₂e/m², upfront A1–A5, RICS 2nd ed") — an unbounded number is marketing.
 - Prefer **open standards and interoperable formats** (IFC, ISO 19650) over proprietary lock-in.
 - When the built work would benefit from a tool the user has, or an open one, name it — see `digital-toolkit.md`.
+- **Read from the system of record first.** When a connected platform (Procore, ACC, CMiC, Constructable)
+  already holds the RFIs, budget or schedule, query it there and add what it lacks, rather than asking for
+  exports or rebuilding a parallel log (`digital-toolkit.md` §8).
