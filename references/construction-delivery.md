@@ -12,6 +12,7 @@ selection, contracts, estimating, scheduling, procurement, and construction admi
 6. Construction administration & controls
 7. Quality, safety, and non-conformance
 8. Tooling
+9. Dated facts
 
 ---
 
@@ -84,24 +85,36 @@ MEP intensity, finishes level, schedule (acceleration costs money; so does carry
 design maturity and risk. State currency + date on every number.
 
 > **The 2025–26 escalation environment is a live driver, not a background assumption.** US **Section 232
-> tariffs of ~50% on steel, aluminium, and copper** (derivatives ~25%) pushed steel mill products up
-> ~20% and aluminium ~33% year-over-year into early 2026, with pressure sustained by data-centre,
-> electrification and advanced-manufacturing demand.
+> tariffs of 50% on steel and aluminium (June 2025) and on the copper content of many products (August
+> 2025)** remain in force with only limited exceptions; a February 2026 Supreme Court ruling struck down
+> other tariffs but did not reach these. The BLS producer price index for **inputs to new nonresidential
+> construction rose 11.9% from September 2025 to September 2026** — the largest 12-month rise in four
+> years — led by metals, diesel and freight, and AGC members report steel *availability*, not just price,
+> as a problem. Products with embedded steel move too: precast concrete rose 10.5% over the same year.
 >
-> **Name the index, and check it yourself — the published indices disagree, materially.** As of
-> **Q1 2026**, Mortenson's nonresidential index ran **+1.69% on the quarter and +6.77% year-over-year**
-> (materials +7.0%, trade-partner work +6.6%), while Turner's was **+1.3% on the quarter and +3.1%
-> against the 2025 average** — a spread wide enough to change a go/no-go on a long programme. They
-> differ by basket, geography, and whether they track bid prices or input costs. So **"construction
-> escalation is X%" is not a fact until you say whose index, which quarter, and which market**; pick the
-> index that matches your project type and location, quote it with its date, and re-check it at estimate
-> time rather than carrying a number forward. Treat metals, and anything
-> imported, as volatile: get **firm quotes with expiry dates**, negotiate **price-escalation / material-cost
-> clauses** (who carries the tariff and commodity risk — the allocation question, and the clauses that
-> settle it, are in `risk-insurance.md` §3), buy out and lock long-leads early, and carry
-> escalation explicitly rather than burying it. In the EU, **CBAM** now adds a carbon cost to imported
-> steel/cement/aluminium (see `sustainability-carbon.md`). Confirm current tariff and commodity levels at
-> estimate time — they move on policy, not on cycles.
+> **Name the index, and check it yourself — the published indices disagree, materially.** Bid-price
+> indices (what owners pay) run well below input-cost indices (what contractors pay), because
+> contractors have been absorbing part of the rise outside the data-centre market. In **Q3 2026**
+> Mortenson's nonresidential index rose **+1.58% on the quarter and +5.60% year over year**, against the
+> 11.9% input-cost figure above. In Q1 2026 Mortenson (+6.77% y/y) and Turner (+3.1% against the 2025
+> average) differed by more than 2× — different baskets, geographies, and bid-price-vs-input-cost bases.
+> So **"construction escalation is X%" is not a fact until you say whose index, which quarter, and which
+> market**; pick the index that matches your project type and location, quote it with its date, and
+> re-check it at estimate time rather than carrying a number forward.
+>
+> **Tariff-exposure check (run it on every estimate).** List the scopes whose cost is mostly metal —
+> structural steel, joists and deck, rebar and embeds, metal panels, curtain wall, electrical gear,
+> conductors and busway, ductwork, precast — and for each one: (1) its share of hard cost, (2) whether the
+> price is firm, and until when, (3) who carries an increase under the contract, and (4) whether a
+> **procurement-only early release** (buy the material now, erect later) is worth its carrying cost. On
+> a tilt-up warehouse the joists, deck and columns alone can be a third of the shell cost, which is why
+> an early material lock-in letter to the steel supplier is a normal preconstruction move (see
+> "Buyout and scope exhibits" below). Treat metals, and anything imported, as volatile: get **firm quotes
+> with expiry dates**, negotiate **price-escalation / material-cost clauses** (who carries the tariff and
+> commodity risk — the allocation question, and the clauses that settle it, are in `risk-insurance.md`
+> §3), buy out and lock long-leads early, and carry escalation explicitly rather than burying it. In the
+> EU, **CBAM** now adds a carbon cost to imported steel/cement/aluminium (see `sustainability-carbon.md`).
+> Confirm current tariff and commodity levels at estimate time — they move on policy, not on cycles.
 
 ---
 
@@ -175,13 +188,73 @@ updated CPM throughout, not a baseline you stopped maintaining at month three.
 ## 5. Procurement, supply chain, and prefab/DfMA
 
 - **Buy-out** — converting the estimate into awarded subcontracts and POs; scope-gap analysis is
-  where budgets are won or lost.
+  where budgets are won or lost. The method is below.
+- **Equipment-driven projects** — where the building houses a machine (automated storage and
+  retrieval, a vehicle-vending tower, sortation, process equipment), the **equipment vendor's
+  selection, design and commissioning** usually drive the critical path, not the structure or the
+  envelope. Select the vendor first and let its interface drawings set the structure.
+- **Phasing on a live operating site** — expansions and reconditioning work on a site that must keep
+  running (an auction lot, a distribution yard, a hospital campus) are planned around **displaced
+  capacity**: how many spaces, doors or beds each phase takes out of service and for how long. Model the
+  phases on a drawing with a capacity ledger, and agree the peak displacement with the operator before
+  pricing.
 - **Prefabrication / modular / DfMA (Design for Manufacture and Assembly)** — move work off the
   critical path and into a controlled factory: volumetric modules, panelized façades, MEP racks,
   bathroom pods. Trades speed, quality, and site-labor risk for early design lock and transport/
   logistics constraints. Increasingly essential where site labor is scarce or expensive.
 - **Global supply chain** — lead times, tariffs, currency, and logistics belong in the schedule and
   the estimate, not as an afterthought — especially for cross-border projects.
+
+### Buyout and scope exhibits — where the budget is actually won
+
+A subcontract is only as good as its **scope exhibit**: the attachment that says what the price
+includes. Most change orders on a well-run job trace back to a gap or an overlap between two exhibits,
+not to the drawings. Build every exhibit from the same skeleton so gaps show up as empty sections:
+
+1. **Intent and scope summary** — one paragraph a superintendent can read in the field.
+2. **General requirements** — the project-wide clauses every trade carries (site rules, safety, dust and
+   stormwater, hours, cleanup, coordination, as-builts). Write them **once** and attach to every package.
+3. **Inclusions**, by spec section and drawing sheet.
+4. **Over-and-above items** — work the sub prices separately because quantity is unknown.
+5. **Exclusions** — every one of them is someone else's inclusion. Track it to the package that picks it up.
+6. **Clarifications, allowances, unit prices, alternates.**
+7. **Schedule** — the activities and durations the sub is held to, taken from the CPM, not invented.
+8. **Safety, closeout, attachments, and a price recap** that ties to the bid tab.
+
+**The scope-gap matrix.** Lay every package's inclusions and exclusions against the CSI divisions and
+the drawing list in one grid. A cell nobody owns is a future change order; a cell two packages own is a
+duplicate you are paying for. Classic orphans: firestopping at another trade's penetrations,
+dowel baskets and slab leave-outs, dock-leveller pits, retention-basin excavation, temporary power and
+water, and the hand-off between site utilities and building utilities at the 5-ft line. When the gap is
+the **design's** fault (the scope is not on any drawing), it becomes a **buyout-gap RFI**, not a
+buyout negotiation.
+
+**Early-release mechanics (LNTP and procurement-only packages).** When the owner issues a **limited
+notice to proceed** before the GMP, release only what protects the schedule or the price: survey and
+layout, mass grading and site prep, SWPPP, and **procurement-only** packages for long-lead or
+tariff-exposed material (joists, deck, columns, electrical gear) that **explicitly exclude erection**.
+A procurement-only exhibit says what is bought (and stored, insured, delivered) and what is not
+(installation, miscellaneous steel, field work). Follow it with a short **price lock-in letter** to the
+supplier on the day the release is signed. Every early release is capped by the LNTP amount, so tie
+each one to the LNTP line it draws against.
+
+**Partial awards.** When the owner buys only part of a bidder's scope, rewrite the exhibit to the awarded
+items alone and remove the allowances and contingency references that belonged to the withdrawn
+portion. A partial award that still carries the full exhibit invites the sub to claim the rest later.
+
+**Bid leveling.** Normalize every bid to the same scope before comparing numbers: add the exclusions back
+at your own estimate, strip the extras, and only then rank. The low number on the bid tab is often not
+the low bid.
+
+**Carry one price on a change item.** When several subs price a change, the cost record (PCI / PCO /
+change event) carries the **selected** bidder's number only; the others go in a reference folder as
+backup. Two numbers on one record will be read as the higher one.
+
+**Owner- and design-furnished register.** Before buyout closes, list everything the owner, the design
+team or a utility must deliver for the work to proceed — utility designs and service letters, owner-
+furnished equipment, special inspections, geotechnical confirmations, permits held by the owner — each
+with its contract reference, a **need-by date tied to the CPM activity it feeds**, and the impact if
+late. This register is the contractor's best evidence in a later delay claim (§4).
 
 ---
 
@@ -252,3 +325,14 @@ already built:
   their APIs.
 
 Match the tool to the control it serves, and keep the data in open formats so it survives the project.
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| Section 232 tariffs: 50% steel, aluminium, copper content | 2026-10-15 | 2027-03-31 |
+| PPI inputs to new nonresidential construction +11.9% y/y (Sep 2026) | 2026-10-15 | 2027-03-31 |
+| Mortenson nonresidential index Q3 2026: +1.58% q/q, +5.60% y/y | 2026-12-19 | 2027-03-31 |
+| Large power transformers 2–4 year lead times | 2026-07-31 | 2027-06-30 |

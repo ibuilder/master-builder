@@ -50,6 +50,9 @@ jobs:
       - name: Retrieval eval — every question routes to the right reference
         run: python scripts/eval_retrieval.py
 
+      - name: Dated facts are well-formed (stale rows warn, never fail CI)
+        run: python scripts/stale_check.py
+
       - name: Behaviour eval set is well-formed
         run: python scripts/eval_behavior.py --check
 

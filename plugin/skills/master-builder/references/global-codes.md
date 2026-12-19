@@ -11,6 +11,7 @@ Read this for any question touching codes, permits, loads, or "how is this done 
 5. Prescriptive vs performance compliance
 6. Method for an unfamiliar jurisdiction
 7. Editions change — verify
+8. Dated facts
 
 ---
 
@@ -87,10 +88,18 @@ know the *structure* of the rules even before you read them.
 The International Code Council publishes the I-Codes on a 3-year cycle. Current: **IBC 2024**
 (International Building Code), with companions IRC (residential), IFC (fire), IMC (mechanical), IPC
 (plumbing), IECC (energy), IEBC (existing buildings). The IBC references **ASCE/SEI 7-22** for loads
-and **ACI 318** (concrete), **AISC 360** (steel). The **2027 editions are in development** (Group B
-consensus votes in 2026), with the cycle weighted toward **carbon reduction and climate-resilient
-structural design** — expect embodied/operational carbon to move from voluntary toward code. ~48 US
-states adopt I-Codes with amendments; each state/city is its own AHJ. Also influential across parts of
+and **ACI 318** (concrete), **AISC 360** (steel). The **2024–2026 cycle is closed and the 2027
+I-Codes are finalized**; ICC published its key-updates summary in late 2026. Headline changes:
+**off-site and modular construction** brought into the IBC and IRC through the ICC/MBI 1200-series
+standards (which jurisdictions can adopt now, ahead of the 2027 books); **four-story apartment
+buildings with a single stair** under defined conditions; flood and wildfire resilience; provisions for
+**data centers and energy storage systems**; building water-management programs against Legionella in
+the IPC; and a seismic-retrofit mechanism in the IEBC/IRC. The IECC moved to continuous maintenance
+toward its own 2027 edition. **Publication is not adoption**: most states will run 2021 or 2024 editions
+for years (New Jersey adopted the 2024 I-Codes only in August 2026, New York State its 2024-based 2025
+Uniform Code in December 2025). **ASCE 7-28** is still in committee — **ASCE/SEI 7-22** remains the
+current loading standard, with 7-28 expected to add hazard data that accounts for future climate
+conditions. ~48 US states adopt I-Codes with amendments; each state/city is its own AHJ. Also influential across parts of
 the Middle East, Latin America, the Caribbean, and the Pacific.
 
 **Eurocodes (EU/EFTA/UK and adopters).**
@@ -208,9 +217,21 @@ performance case is the only way to make the project work.
 
 ## 7. Editions change — verify
 
-Codes move on cycles (I-Codes 3-yearly with the **2027 editions in development**; **NCC 2025** current;
+Codes move on cycles (I-Codes 3-yearly — the **2027 editions are finalized but barely adopted**;
+**ASCE 7-28** in committee; **NCC 2025** current;
 **second-generation Eurocodes** publishing 2027 / first generation withdrawn 2028; IS/GB periodically).
 Any value you recall may be a cycle out of date. For authoritative current figures — a specific load,
 an allowable area, an energy or **carbon** target, a setback — **web-search the exact edition and AHJ**
 rather than relying on memory, and tell the user the value must be confirmed against the adopted local
 code. For the fast-moving carbon and embodied-carbon layer, see `sustainability-carbon.md`.
+
+---
+
+## 8. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| 2027 I-Codes finalized; key changes listed in §3 | 2026-11-30 | 2027-06-30 |
+| ASCE 7-28 still in committee; 7-22 current | 2026-12-19 | 2027-06-30 |
+| NJ on 2024 I-Codes (adopted 2026-08-17, grace to 2027-02-17) | 2026-11-09 | 2027-03-01 |
+| NY State on 2025 Uniform Code (effective 2025-12-31) | 2026-12-19 | 2027-12-31 |

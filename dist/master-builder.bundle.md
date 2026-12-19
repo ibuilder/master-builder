@@ -4,7 +4,7 @@
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 0.17.0** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 0.18.0** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -311,6 +311,7 @@ Read this for any question touching codes, permits, loads, or "how is this done 
 5. Prescriptive vs performance compliance
 6. Method for an unfamiliar jurisdiction
 7. Editions change — verify
+8. Dated facts
 
 ---
 
@@ -387,10 +388,18 @@ know the *structure* of the rules even before you read them.
 The International Code Council publishes the I-Codes on a 3-year cycle. Current: **IBC 2024**
 (International Building Code), with companions IRC (residential), IFC (fire), IMC (mechanical), IPC
 (plumbing), IECC (energy), IEBC (existing buildings). The IBC references **ASCE/SEI 7-22** for loads
-and **ACI 318** (concrete), **AISC 360** (steel). The **2027 editions are in development** (Group B
-consensus votes in 2026), with the cycle weighted toward **carbon reduction and climate-resilient
-structural design** — expect embodied/operational carbon to move from voluntary toward code. ~48 US
-states adopt I-Codes with amendments; each state/city is its own AHJ. Also influential across parts of
+and **ACI 318** (concrete), **AISC 360** (steel). The **2024–2026 cycle is closed and the 2027
+I-Codes are finalized**; ICC published its key-updates summary in late 2026. Headline changes:
+**off-site and modular construction** brought into the IBC and IRC through the ICC/MBI 1200-series
+standards (which jurisdictions can adopt now, ahead of the 2027 books); **four-story apartment
+buildings with a single stair** under defined conditions; flood and wildfire resilience; provisions for
+**data centers and energy storage systems**; building water-management programs against Legionella in
+the IPC; and a seismic-retrofit mechanism in the IEBC/IRC. The IECC moved to continuous maintenance
+toward its own 2027 edition. **Publication is not adoption**: most states will run 2021 or 2024 editions
+for years (New Jersey adopted the 2024 I-Codes only in August 2026, New York State its 2024-based 2025
+Uniform Code in December 2025). **ASCE 7-28** is still in committee — **ASCE/SEI 7-22** remains the
+current loading standard, with 7-28 expected to add hazard data that accounts for future climate
+conditions. ~48 US states adopt I-Codes with amendments; each state/city is its own AHJ. Also influential across parts of
 the Middle East, Latin America, the Caribbean, and the Pacific.
 
 **Eurocodes (EU/EFTA/UK and adopters).**
@@ -508,12 +517,24 @@ performance case is the only way to make the project work.
 
 ## 7. Editions change — verify
 
-Codes move on cycles (I-Codes 3-yearly with the **2027 editions in development**; **NCC 2025** current;
+Codes move on cycles (I-Codes 3-yearly — the **2027 editions are finalized but barely adopted**;
+**ASCE 7-28** in committee; **NCC 2025** current;
 **second-generation Eurocodes** publishing 2027 / first generation withdrawn 2028; IS/GB periodically).
 Any value you recall may be a cycle out of date. For authoritative current figures — a specific load,
 an allowable area, an energy or **carbon** target, a setback — **web-search the exact edition and AHJ**
 rather than relying on memory, and tell the user the value must be confirmed against the adopted local
 code. For the fast-moving carbon and embodied-carbon layer, see `sustainability-carbon.md`.
+
+---
+
+## 8. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| 2027 I-Codes finalized; key changes listed in §3 | 2026-11-30 | 2027-06-30 |
+| ASCE 7-28 still in committee; 7-22 current | 2026-12-19 | 2027-06-30 |
+| NJ on 2024 I-Codes (adopted 2026-08-17, grace to 2027-02-17) | 2026-11-09 | 2027-03-01 |
+| NY State on 2025 Uniform Code (effective 2025-12-31) | 2026-12-19 | 2027-12-31 |
 
 ----------------------------------------------------------------------------------------------------
 
@@ -1181,6 +1202,10 @@ underwriting, return metrics, the capital stack, construction-loan mechanics, an
 7. Sensitivity, scenario, and the exit
 8. Common traps
 9. Tooling & the tokenization frontier
+10. US tax and incentive overlay (2026)
+11. Operating businesses inside buildings — per-bed and per-unit break-even
+12. Assumable mortgages — buying the debt with the house
+13. Dated facts
 
 Physics and money are the universal parts of building. The pro forma logic below travels to every
 country; only the tax treatment, currency, and market conventions change.
@@ -1347,6 +1372,88 @@ register (SPV/PPM obligations, broker-dealer exposure, token-layer sequencing) �
 securities, KYC/AML, and cross-border questions to qualified counsel. The technology does not change
 the securities law; it only changes the plumbing.
 
+---
+
+## 10. US tax and incentive overlay (2026)
+
+Tax law changes the after-tax return, and therefore what a buyer pays. The **One Big Beautiful Bill Act**
+(P.L. 119-21, signed 4 July 2025) reset the US overlay. Model these explicitly in any US deal, then route
+the specifics to a CPA — eligibility turns on dates, property classes and elections.
+
+- **100% bonus depreciation is back and permanent** for qualifying property acquired and placed in
+  service after 19 January 2025. A **cost segregation** study moves building components into 5-, 7- and
+  15-year classes so they qualify. Compare it against a 1031 exchange on short holds or low-basis assets:
+  immediate expensing can beat deferral.
+- **Qualified production property** — a new, temporary election lets manufacturers expense qualifying
+  *nonresidential real property* used in production. It changes the build-vs-lease math for industrial
+  users; confirm placed-in-service windows before relying on it.
+- **Opportunity Zones are permanent ("OZ 2.0").** States designate a new round of zones every ten years,
+  starting 1 July 2026, with a rolling five-year deferral, a 10% basis step-up (30% in rural zones), and
+  the 10-year exclusion retained. Check whether a site sits in a *current* tract, not a 2018 one.
+- **LIHTC expanded** — a larger 9% allocation and a lower bond-financing test for the 4% credit, which
+  brings more 4%/bond deals into feasibility. Pair it with operating subsidy for supportive housing
+  (supportive-housing stacks are covered in their own reference).
+- **Green incentives curtailed.** **179D** (commercial efficiency deduction) ends for construction
+  beginning after 30 June 2026 and **45L** (new energy-efficient homes) for homes acquired after that
+  date; 48E solar and wind credits phase down on placed-in-service deadlines. Do not carry them in a pro
+  forma for a project that has not started.
+- **QBI deduction (199A) made permanent**, and the business-interest limit returns to an EBITDA basis,
+  which helps leveraged developers.
+
+The lesson for the model: put tax in its own block, dated, with each assumption tagged to the statute
+and its sunset. A tax benefit that depends on a start date is a schedule risk.
+
+---
+
+## 11. Operating businesses inside buildings — per-bed and per-unit break-even
+
+Some real estate earns nothing unless a licensed or staffed business runs inside it: hotels, senior
+living, behavioral health, detox and residential treatment, child care, data centers. Underwrite the
+**operation**, then the building, because the operation decides whether rent gets paid.
+
+- **Find the break-even unit rate.** Total annual cost (staff + operations + debt service + reserves) ÷
+  (beds or units × 365 × stabilized occupancy) = the rate per bed-day (or key-night) needed to break
+  even. Compare it with what payers actually pay. A plan whose break-even sits above the assumed rate has
+  an **operating gap** that must be funded by grants, philanthropy or a sponsor, every year.
+- **Staffing is the cost.** In care settings, labor is often 60–70% of operating cost and is set by
+  regulation (ratios per bed or per shift). Model staff from the licensing ratios, not from a $/bed
+  rule of thumb.
+- **Local cost inverts rankings.** The same 32-bed program can earn more than a million dollars a year in
+  a low-rent, low-wage market and almost nothing in New York City. Rank candidate cities on margin after
+  local rent and wages, not on need alone.
+- **Ramp-up is a real period.** Occupancy climbs over months while full staff is on payroll. Carry an
+  operating reserve for the ramp and pre-opening costs (hiring, training, licensing surveys).
+- **The license gates the asset.** No license, no revenue; and a license is often tied to the operator
+  and the specific building.
+
+---
+
+## 12. Assumable mortgages — buying the debt with the house
+
+In a high-rate market, an **assumable** FHA, VA or USDA loan at a 2–3% rate is worth real money: the
+buyer takes over the seller's loan balance and rate and pays the rest in cash or a second loan.
+
+- **Value it as a rate spread.** Compare the payment on the assumed balance with the payment on a new
+  loan at today's rate; that monthly saving over the remaining term, discounted, is what the assumption
+  is worth.
+- **The equity gap is the catch.** Price minus loan balance is cash to close (or a second lien), often
+  $150k–$250k on a mid-priced house. A low rate on a small balance can be worth less than it looks.
+- **FHA** assumptions need full credit qualification and owner-occupancy. **VA** assumptions are open to
+  non-veterans, but the seller's VA entitlement stays tied up unless a veteran buyer substitutes theirs —
+  many sellers will not agree without substitution.
+- **Servicers are slow.** Plan on 60–90 days to close and build that into the contract.
+- **Check the HOA and the listing claims** against county parcel records; a rate quoted in a listing
+  and in a calculator can differ.
+
+---
+
+## 13. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| OBBBA provisions (bonus depreciation, OZ 2.0, LIHTC, 179D/45L sunset) | 2026-12-19 | 2027-06-30 |
+| Assumable-loan servicing times (60–90 days) | 2026-08-31 | 2027-06-30 |
+
 ----------------------------------------------------------------------------------------------------
 
 <!-- reference: pro-forma-review.md -->
@@ -1487,6 +1594,7 @@ selection, contracts, estimating, scheduling, procurement, and construction admi
 6. Construction administration & controls
 7. Quality, safety, and non-conformance
 8. Tooling
+9. Dated facts
 
 ---
 
@@ -1559,24 +1667,36 @@ MEP intensity, finishes level, schedule (acceleration costs money; so does carry
 design maturity and risk. State currency + date on every number.
 
 > **The 2025–26 escalation environment is a live driver, not a background assumption.** US **Section 232
-> tariffs of ~50% on steel, aluminium, and copper** (derivatives ~25%) pushed steel mill products up
-> ~20% and aluminium ~33% year-over-year into early 2026, with pressure sustained by data-centre,
-> electrification and advanced-manufacturing demand.
+> tariffs of 50% on steel and aluminium (June 2025) and on the copper content of many products (August
+> 2025)** remain in force with only limited exceptions; a February 2026 Supreme Court ruling struck down
+> other tariffs but did not reach these. The BLS producer price index for **inputs to new nonresidential
+> construction rose 11.9% from September 2025 to September 2026** — the largest 12-month rise in four
+> years — led by metals, diesel and freight, and AGC members report steel *availability*, not just price,
+> as a problem. Products with embedded steel move too: precast concrete rose 10.5% over the same year.
 >
-> **Name the index, and check it yourself — the published indices disagree, materially.** As of
-> **Q1 2026**, Mortenson's nonresidential index ran **+1.69% on the quarter and +6.77% year-over-year**
-> (materials +7.0%, trade-partner work +6.6%), while Turner's was **+1.3% on the quarter and +3.1%
-> against the 2025 average** — a spread wide enough to change a go/no-go on a long programme. They
-> differ by basket, geography, and whether they track bid prices or input costs. So **"construction
-> escalation is X%" is not a fact until you say whose index, which quarter, and which market**; pick the
-> index that matches your project type and location, quote it with its date, and re-check it at estimate
-> time rather than carrying a number forward. Treat metals, and anything
-> imported, as volatile: get **firm quotes with expiry dates**, negotiate **price-escalation / material-cost
-> clauses** (who carries the tariff and commodity risk — the allocation question, and the clauses that
-> settle it, are in `risk-insurance.md` §3), buy out and lock long-leads early, and carry
-> escalation explicitly rather than burying it. In the EU, **CBAM** now adds a carbon cost to imported
-> steel/cement/aluminium (see `sustainability-carbon.md`). Confirm current tariff and commodity levels at
-> estimate time — they move on policy, not on cycles.
+> **Name the index, and check it yourself — the published indices disagree, materially.** Bid-price
+> indices (what owners pay) run well below input-cost indices (what contractors pay), because
+> contractors have been absorbing part of the rise outside the data-centre market. In **Q3 2026**
+> Mortenson's nonresidential index rose **+1.58% on the quarter and +5.60% year over year**, against the
+> 11.9% input-cost figure above. In Q1 2026 Mortenson (+6.77% y/y) and Turner (+3.1% against the 2025
+> average) differed by more than 2× — different baskets, geographies, and bid-price-vs-input-cost bases.
+> So **"construction escalation is X%" is not a fact until you say whose index, which quarter, and which
+> market**; pick the index that matches your project type and location, quote it with its date, and
+> re-check it at estimate time rather than carrying a number forward.
+>
+> **Tariff-exposure check (run it on every estimate).** List the scopes whose cost is mostly metal —
+> structural steel, joists and deck, rebar and embeds, metal panels, curtain wall, electrical gear,
+> conductors and busway, ductwork, precast — and for each one: (1) its share of hard cost, (2) whether the
+> price is firm, and until when, (3) who carries an increase under the contract, and (4) whether a
+> **procurement-only early release** (buy the material now, erect later) is worth its carrying cost. On
+> a tilt-up warehouse the joists, deck and columns alone can be a third of the shell cost, which is why
+> an early material lock-in letter to the steel supplier is a normal preconstruction move (see
+> "Buyout and scope exhibits" below). Treat metals, and anything imported, as volatile: get **firm quotes
+> with expiry dates**, negotiate **price-escalation / material-cost clauses** (who carries the tariff and
+> commodity risk — the allocation question, and the clauses that settle it, are in `risk-insurance.md`
+> §3), buy out and lock long-leads early, and carry escalation explicitly rather than burying it. In the
+> EU, **CBAM** now adds a carbon cost to imported steel/cement/aluminium (see `sustainability-carbon.md`).
+> Confirm current tariff and commodity levels at estimate time — they move on policy, not on cycles.
 
 ---
 
@@ -1650,13 +1770,73 @@ updated CPM throughout, not a baseline you stopped maintaining at month three.
 ## 5. Procurement, supply chain, and prefab/DfMA
 
 - **Buy-out** — converting the estimate into awarded subcontracts and POs; scope-gap analysis is
-  where budgets are won or lost.
+  where budgets are won or lost. The method is below.
+- **Equipment-driven projects** — where the building houses a machine (automated storage and
+  retrieval, a vehicle-vending tower, sortation, process equipment), the **equipment vendor's
+  selection, design and commissioning** usually drive the critical path, not the structure or the
+  envelope. Select the vendor first and let its interface drawings set the structure.
+- **Phasing on a live operating site** — expansions and reconditioning work on a site that must keep
+  running (an auction lot, a distribution yard, a hospital campus) are planned around **displaced
+  capacity**: how many spaces, doors or beds each phase takes out of service and for how long. Model the
+  phases on a drawing with a capacity ledger, and agree the peak displacement with the operator before
+  pricing.
 - **Prefabrication / modular / DfMA (Design for Manufacture and Assembly)** — move work off the
   critical path and into a controlled factory: volumetric modules, panelized façades, MEP racks,
   bathroom pods. Trades speed, quality, and site-labor risk for early design lock and transport/
   logistics constraints. Increasingly essential where site labor is scarce or expensive.
 - **Global supply chain** — lead times, tariffs, currency, and logistics belong in the schedule and
   the estimate, not as an afterthought — especially for cross-border projects.
+
+### Buyout and scope exhibits — where the budget is actually won
+
+A subcontract is only as good as its **scope exhibit**: the attachment that says what the price
+includes. Most change orders on a well-run job trace back to a gap or an overlap between two exhibits,
+not to the drawings. Build every exhibit from the same skeleton so gaps show up as empty sections:
+
+1. **Intent and scope summary** — one paragraph a superintendent can read in the field.
+2. **General requirements** — the project-wide clauses every trade carries (site rules, safety, dust and
+   stormwater, hours, cleanup, coordination, as-builts). Write them **once** and attach to every package.
+3. **Inclusions**, by spec section and drawing sheet.
+4. **Over-and-above items** — work the sub prices separately because quantity is unknown.
+5. **Exclusions** — every one of them is someone else's inclusion. Track it to the package that picks it up.
+6. **Clarifications, allowances, unit prices, alternates.**
+7. **Schedule** — the activities and durations the sub is held to, taken from the CPM, not invented.
+8. **Safety, closeout, attachments, and a price recap** that ties to the bid tab.
+
+**The scope-gap matrix.** Lay every package's inclusions and exclusions against the CSI divisions and
+the drawing list in one grid. A cell nobody owns is a future change order; a cell two packages own is a
+duplicate you are paying for. Classic orphans: firestopping at another trade's penetrations,
+dowel baskets and slab leave-outs, dock-leveller pits, retention-basin excavation, temporary power and
+water, and the hand-off between site utilities and building utilities at the 5-ft line. When the gap is
+the **design's** fault (the scope is not on any drawing), it becomes a **buyout-gap RFI**, not a
+buyout negotiation.
+
+**Early-release mechanics (LNTP and procurement-only packages).** When the owner issues a **limited
+notice to proceed** before the GMP, release only what protects the schedule or the price: survey and
+layout, mass grading and site prep, SWPPP, and **procurement-only** packages for long-lead or
+tariff-exposed material (joists, deck, columns, electrical gear) that **explicitly exclude erection**.
+A procurement-only exhibit says what is bought (and stored, insured, delivered) and what is not
+(installation, miscellaneous steel, field work). Follow it with a short **price lock-in letter** to the
+supplier on the day the release is signed. Every early release is capped by the LNTP amount, so tie
+each one to the LNTP line it draws against.
+
+**Partial awards.** When the owner buys only part of a bidder's scope, rewrite the exhibit to the awarded
+items alone and remove the allowances and contingency references that belonged to the withdrawn
+portion. A partial award that still carries the full exhibit invites the sub to claim the rest later.
+
+**Bid leveling.** Normalize every bid to the same scope before comparing numbers: add the exclusions back
+at your own estimate, strip the extras, and only then rank. The low number on the bid tab is often not
+the low bid.
+
+**Carry one price on a change item.** When several subs price a change, the cost record (PCI / PCO /
+change event) carries the **selected** bidder's number only; the others go in a reference folder as
+backup. Two numbers on one record will be read as the higher one.
+
+**Owner- and design-furnished register.** Before buyout closes, list everything the owner, the design
+team or a utility must deliver for the work to proceed — utility designs and service letters, owner-
+furnished equipment, special inspections, geotechnical confirmations, permits held by the owner — each
+with its contract reference, a **need-by date tied to the CPM activity it feeds**, and the impact if
+late. This register is the contractor's best evidence in a later delay claim (§4).
 
 ---
 
@@ -1727,6 +1907,17 @@ already built:
   their APIs.
 
 Match the tool to the control it serves, and keep the data in open formats so it survives the project.
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| Section 232 tariffs: 50% steel, aluminium, copper content | 2026-10-15 | 2027-03-31 |
+| PPI inputs to new nonresidential construction +11.9% y/y (Sep 2026) | 2026-10-15 | 2027-03-31 |
+| Mortenson nonresidential index Q3 2026: +1.58% q/q, +5.60% y/y | 2026-12-19 | 2027-03-31 |
+| Large power transformers 2–4 year lead times | 2026-07-31 | 2027-06-30 |
 
 ----------------------------------------------------------------------------------------------------
 
@@ -1973,6 +2164,7 @@ actually accept, and what does the code make me touch?"**
 6. Building performance standards — the retrofit mandate
 7. Underwriting a reuse deal
 8. Universal vs local
+9. Dated facts
 
 ---
 
@@ -2125,6 +2317,13 @@ on an existing building or pay. Underwrite these as scheduled capital events wit
   archetype is **NYC Local Law 97**: emissions caps for most buildings over 25,000 sf, tightening in
   **2030**, with penalties of **$268 per metric ton CO₂e over the cap, annually**, plus late-filing
   penalties (~$0.50/sf/month) and severe penalties for false statements. Reporting is engineer-certified.
+  **Where it stands (late 2026):** the first reports (calendar 2024, due 31 Dec 2025) came back with
+  about 95% of filing buildings meeting the first-period limits, but only about **43% already meet the
+  2030 limits** on 2024 energy data (Urban Green Council), and the City expects roughly 15,000
+  buildings to need major capital work. Owners can also buy offset certificates through the City's
+  Affordable Housing Reinvestment Fund at the same $268/ton as the penalty. Deep retrofits take **two to
+  four years** to design, finance and build, so for a building over its 2030 limit **the decision
+  date is now**, not 2030 — and equipment at end of life is the cheapest moment to switch.
   Similar regimes run in Boston (BERDO), Washington DC, Denver, St. Louis, Colorado, Maryland, and
   Washington State.
 - **EU — EPBD recast and MEPS.** Member-state transposition landed around **May 2026**. **Minimum energy
@@ -2175,6 +2374,15 @@ accessibility obligations on alteration, heritage designation and consent, hazma
 specific building-performance standard and its caps, penalties and dates, and every incentive program.
 All of these move on short cycles — **web-search the current rule for the jurisdiction** before quoting
 a threshold, a penalty, or a credit.
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| LL97: ~95% met first-period limits; ~43% meet 2030 limits | 2026-09-25 | 2027-09-30 |
+| LL97 penalty and offset price $268/tCO2e | 2026-04-22 | 2027-12-31 |
 
 ----------------------------------------------------------------------------------------------------
 
@@ -2686,6 +2894,7 @@ value-engineered, not hand-waved.
 6. Method for a master builder
 7. Adaptation — the other half of climate
 8. Universal vs local
+9. Dated facts
 
 ---
 
@@ -2764,6 +2973,13 @@ Fold carbon into the finance reference's spine; it now shows up in every column:
 - **Value at exit** — a measurable **green premium / brown discount**: certified, low-carbon, all-electric assets
   transact at tighter caps and lease faster to corporate tenants with net-zero commitments; high-carbon assets face a
   shrinking buyer pool.
+- **US federal incentives are shrinking — date them.** The 2025 tax law ends the **179D** efficiency
+  deduction for buildings whose construction begins after 30 June 2026 and the **45L** home credit for homes
+  acquired after that date, and phases down 48E solar and wind credits. State and city programs (NYSERDA,
+  utility rebates, NYC's J-51 for co-ops and condos facing LL97) now carry more of the load. See
+  `real-estate-finance.md` §10. Where a **building performance standard** applies — NYC LL97's 2030 limits
+  are the big one — the penalty, not the incentive, is usually the number that moves the decision
+  (`adaptive-reuse.md` §6).
 - **Cost of capital** — green-finance and EU-taxonomy-aligned debt, sustainability-linked loans, and some public
   incentives are gated on carbon performance. A poor carbon story can price or foreclose the cheapest capital.
 - **Transition & stranded-asset risk** — underwrite the *future*: carbon pricing, tightening disclosure, and retrofit
@@ -2836,6 +3052,14 @@ limits, EPD baselines, certificate prices, and disclosure thresholds are intense
 Reason confidently about *where the carbon is and how to cut it*; **web-search the jurisdiction's current mandate,
 baseline, and CBAM/EPD rules** before quoting a limit or a compliance cost, and say which is method and which is a value
 to verify. (See `global-codes.md` for the code layer and `real-estate-finance.md` for the money it feeds.)
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| 179D / 45L sunset for projects starting after 2026-06-30 | 2026-12-19 | 2027-06-30 |
 
 ----------------------------------------------------------------------------------------------------
 
@@ -2988,4 +3212,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v0.17.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v0.18.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
