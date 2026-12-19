@@ -2,6 +2,34 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.3.0] — 2026-12-19
+Money in the field, the superintendent's system, off-site construction, and what to do when the job stops.
+
+### Added
+- **`references/cost-control-pay-apps.md`** — the schedule of values (and front-loading), the monthly
+  **G702/G703** cycle, retainage and stored materials, **US sales tax on construction** (New York capital
+  improvements and ST-124, New Jersey ST-8, Arizona prime-contracting TPT), change-event **exposure** (not
+  just approved changes), buyout savings and contingency, cost to complete as judgment, over- and
+  under-billing.
+- **`references/superintendent-field-ops.md`** — the Last Planner levels, pull planning with the foremen,
+  the three-week lookahead and **constraint removal**, weekly work plans and percent plan complete with
+  reasons, the daily rhythm, foreman meetings, field quality (pre-installation meetings, first-work
+  inspections), safety leadership, the daily report as evidence, developing builders (including ACE).
+- **`references/offsite-modular.md`** — volumetric, panelized, pods and MEP prefab; the **ICC/MBI 1200,
+  1205 and 1210** standards now in the 2027 IBC/IRC; state modular programs vs the HUD Code; early design
+  freeze and factory slots; transport and setting; mate lines (structure, fire, MEP, tolerances);
+  deposits, lenders and insurance; manufacturer risk.
+- **`references/disruption-and-recovery.md`** — the first 72 hours, notices under AIA, FIDIC and NEC,
+  securing and demobilizing, cost and time records, damage events, insurance, remobilization and recovery
+  schedules, delay classification and claims, long suspensions.
+- SKILL.md routing rows; `hospitality-resort.md` links to disruption and recovery.
+- Eval cases: 5 retrieval (**66/66**), 5 behaviour (**50 cases**).
+
+### Not included
+Worked examples from specific past jobs (an arena renovation, a resort, a museum) were planned but not
+written: the details needed to make them true are in project files, not in this repository. They can be
+added from those files rather than reconstructed from memory.
+
 ## [1.2.0] — 2026-12-19
 Coordination, hospitality, and the landlord–tenant line.
 

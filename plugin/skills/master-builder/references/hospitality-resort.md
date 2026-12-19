@@ -84,7 +84,7 @@ Resorts are often in hurricane, seismic or flood zones.
   damage before repair, notify insurers.
 - **Builder's risk** coverage terms for named storms and earthquake (deductibles can be a percentage of
   values) — read them before the season, not after (`risk-insurance.md`).
-- For a full shutdown or long disruption, plan suspension and restart as their own project.
+- For a full shutdown or long disruption, see `disruption-and-recovery.md`.
 
 ---
 

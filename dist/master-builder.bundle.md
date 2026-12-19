@@ -4,7 +4,7 @@
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 1.2.0** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 1.3.0** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -36,16 +36,20 @@ The one behavior you lose versus the native Claude skill is *progressive disclos
 13. **mep-coordination.md** — Running MEP coordination as a production process — BIM execution plan, priority rules (gravity first), **clash triage**, area sign-off and release to fabrication, the hard spaces
 14. **hospitality-resort.md** — Hotels, resorts and entertainment — brand standards, the model room, **owner-furnished FF&E/OS&E tracking**, island and remote logistics, hurricane and seismic response, wrap-up insurance (OCIP/CCIP) in practice, pools and indoor waterparks, opening
 15. **core-shell-tenant.md** — Core and shell vs fit-out — delivery conditions (cold dark shell, warm shell, **white box**), the **work letter** and TI allowance, base building capacity, delivering floors to tenants, tenant contractors, tenant-level COs
-16. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
-17. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
-18. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
-19. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
-20. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
-21. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
-22. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
-23. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
-24. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
-25. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
+16. **cost-control-pay-apps.md** — Money in the field — schedule of values, **AIA G702/G703** pay apps, retainage and stored materials, **US sales tax on construction** (NY, NJ, AZ), change-event exposure, buyout savings and contingency, cost to complete, over/under-billing
+17. **superintendent-field-ops.md** — Running the field — **Last Planner** levels, pull planning, the three-week lookahead and **constraint removal**, weekly work plans and PPC, the daily rhythm, foreman meetings, field quality, safety leadership, the daily report as evidence, developing builders
+18. **offsite-modular.md** — **Off-site and modular** — volumetric, panelized, pods and MEP prefab; **ICC/MBI 1200-series** and the 2027 codes, state modular programs vs HUD Code, design freeze and factory slots, transport and setting, mate lines, deposits and lenders, manufacturer risk
+19. **disruption-and-recovery.md** — When the job stops — the first 72 hours, **notices under the contract** (AIA, FIDIC, NEC), securing the site, cost and time records, damage events, insurance, remobilization and recovery schedules, delay claims, long suspensions
+20. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
+21. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
+22. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
+23. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
+24. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
+25. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
+26. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
+27. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
+28. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
+29. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
 
 ====================================================================================================
 
@@ -181,6 +185,10 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | `references/mep-coordination.md` | Running MEP coordination as a production process — BIM execution plan, priority rules (gravity first), **clash triage**, area sign-off and release to fabrication, the hard spaces |
 | `references/hospitality-resort.md` | Hotels, resorts and entertainment — brand standards, the model room, **owner-furnished FF&E/OS&E tracking**, island and remote logistics, hurricane and seismic response, wrap-up insurance (OCIP/CCIP) in practice, pools and indoor waterparks, opening |
 | `references/core-shell-tenant.md` | Core and shell vs fit-out — delivery conditions (cold dark shell, warm shell, **white box**), the **work letter** and TI allowance, base building capacity, delivering floors to tenants, tenant contractors, tenant-level COs |
+| `references/cost-control-pay-apps.md` | Money in the field — schedule of values, **AIA G702/G703** pay apps, retainage and stored materials, **US sales tax on construction** (NY, NJ, AZ), change-event exposure, buyout savings and contingency, cost to complete, over/under-billing |
+| `references/superintendent-field-ops.md` | Running the field — **Last Planner** levels, pull planning, the three-week lookahead and **constraint removal**, weekly work plans and PPC, the daily rhythm, foreman meetings, field quality, safety leadership, the daily report as evidence, developing builders |
+| `references/offsite-modular.md` | **Off-site and modular** — volumetric, panelized, pods and MEP prefab; **ICC/MBI 1200-series** and the 2027 codes, state modular programs vs HUD Code, design freeze and factory slots, transport and setting, mate lines, deposits and lenders, manufacturer risk |
+| `references/disruption-and-recovery.md` | When the job stops — the first 72 hours, **notices under the contract** (AIA, FIDIC, NEC), securing the site, cost and time records, damage events, insurance, remobilization and recovery schedules, delay claims, long suspensions |
 | `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
 | `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
@@ -3051,7 +3059,7 @@ Resorts are often in hurricane, seismic or flood zones.
   damage before repair, notify insurers.
 - **Builder's risk** coverage terms for named storms and earthquake (deductibles can be a percentage of
   values) — read them before the season, not after (`risk-insurance.md`).
-- For a full shutdown or long disruption, plan suspension and restart as their own project.
+- For a full shutdown or long disruption, see `disruption-and-recovery.md`.
 
 ---
 
@@ -3237,6 +3245,634 @@ The landlord/tenant split is universal; the vocabulary is not. "Shell", "white b
 "Category B" (UK and Asia fit-out levels), and "bare shell" mean different things in different markets.
 Local rules decide which work needs separate permits, who may tie into base fire systems, and how
 tenant-level certificates of occupancy work.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: cost-control-pay-apps.md -->
+
+# Cost Control & Pay Applications — the money in the field
+
+A job makes or loses money month by month: what is billed, what is paid, what changes are pending, and
+what the cost to complete really is. Read this for schedules of values, monthly pay applications (AIA
+G702/G703 and equivalents), retainage, stored materials, sales tax on construction, change-event
+exposure, buyout savings and contingency, and the monthly cost report.
+
+The governing idea: **the cost report must tell the truth before the job does.** A forecast that only
+changes when invoices arrive is history, not control. Every pending change, every scope gap and every
+productivity loss belongs in the forecast the month it is known.
+
+## Contents
+1. The schedule of values
+2. The monthly pay application
+3. Retainage and stored materials
+4. Sales tax on construction (US)
+5. Change-event exposure — pending is real
+6. Buyout savings and contingency
+7. The monthly cost report and cost to complete
+8. Over- and under-billing
+9. Where field cost control goes wrong
+10. Universal vs local
+
+---
+
+## 1. The schedule of values
+
+The **schedule of values (SOV)** breaks the contract sum into lines that progress is billed against.
+- Build it to match **how work will be measured** — by trade and by area or phase — so percent complete
+  can be checked in the field.
+- Keep general conditions, fee, insurance and bonds as their own lines; agree how they bill (monthly,
+  by percent complete).
+- Avoid **front-loading** (pricing early activities high to bill cash early). Lenders and owners' reps
+  look for it, and it distorts the cost-to-complete.
+- Subcontract SOVs should roll up to the prime SOV line by line, so one review covers both.
+
+---
+
+## 2. The monthly pay application
+
+The standard US form pair is the **AIA G702** (application and certificate for payment: contract sum,
+change orders, completed to date, retainage, previous payments, amount due) and **G703** (the
+continuation sheet: each SOV line with scheduled value, work completed from previous and this period,
+materials stored, total, percent, balance to finish, retainage). Equivalent forms exist in other
+contract families.
+
+A clean monthly cycle:
+1. **Pencil draft** reviewed with the owner's representative and architect before formal submission.
+2. Percent complete checked against the field (and the schedule), not against invoices.
+3. Subcontractor applications collected first, with their **lien waivers** for the previous payment.
+4. Change orders billed only once executed; pending changes are not billed.
+5. Lender's inspector (on financed projects) reviews percent complete; the title company may require
+   date-down endorsements before funding.
+6. Payment due under the contract and any **prompt-payment** statute that applies.
+
+---
+
+## 3. Retainage and stored materials
+
+- **Retainage** — commonly 5–10%, sometimes reduced at 50% complete; statutes in many states cap it or set
+  release timing. Track retainage held from the owner and held from each subcontractor separately; release
+  to subcontractors that finish early is a negotiated and statutory question.
+- **Stored materials** may be billed before installation if the contract allows, typically with
+  invoices, proof of insurance, title passing to the owner, and storage on site or in a bonded warehouse
+  the owner can inspect. Lenders are strict about off-site stored materials (see `offsite-modular.md`).
+
+---
+
+## 4. Sales tax on construction (US)
+
+Who pays sales tax, and on what, changes by state and by whether the work is a **capital improvement** to
+real property or repair and maintenance.
+- In **New York**, a contractor doing a capital improvement generally pays sales tax on the materials it
+  buys and does not charge tax to the owner, who certifies the work as a capital improvement (Form ST-124);
+  repair and maintenance work is taxable to the customer.
+- In **New Jersey**, contractors generally pay tax on materials for real-property improvements, and the
+  owner certifies capital improvements (Form ST-8).
+- In **Arizona**, there is no conventional sales tax on construction; the contractor owes **transaction
+  privilege tax** on prime contracting on a portion of gross receipts (`jurisdiction-dossiers.md` §7).
+- Tax-exempt owners (governments, some nonprofits) may pass exemptions to contractors for materials, with
+  certificates.
+
+Carry the right tax treatment in the estimate and in each subcontract; a wrong assumption is a few
+percent of material cost on every line.
+
+---
+
+## 5. Change-event exposure — pending is real
+
+Keep a **change-event log** with every potential change from the day it is identified: RFIs with cost
+impact, owner requests, field conditions, design revisions, and buyout gaps. For each:
+- Status (identified, priced, submitted, approved, rejected, in dispute), the **rough order of magnitude**
+  at first sight, then the priced amount, and the schedule impact.
+- Whether it is the owner's cost, the contractor's contingency, or a subcontractor's.
+
+Report **exposure**, not just approved changes: approved + pending (at expected value) + identified but
+unpriced (at ROM). Owners and lenders make better decisions with an honest exposure figure than with a
+surprise at month eight. One record per change, carrying the selected price only
+(`construction-delivery.md`, buyout).
+
+---
+
+## 6. Buyout savings and contingency
+
+- **Buyout savings** — the difference between the estimate line and the awarded subcontract — is tracked
+  by line. Whose savings they are (the owner's, the contractor's, or shared) is set by the contract; in GMP
+  contracts they often return to the owner or move to contingency.
+- **Buyout busts** (awards above the estimate) are recorded just as visibly.
+- **Contingency** — the contractor's (for its own risks) and the owner's (for scope and design changes) —
+  is tracked with a drawdown log: date, amount, reason. Compare the remaining contingency with the
+  remaining risk, not with the remaining time.
+
+---
+
+## 7. The monthly cost report and cost to complete
+
+For each cost code: original budget, approved changes, current budget, committed cost (subcontracts and
+POs), cost to date, **estimated cost to complete**, **estimated cost at completion**, and the projected
+variance. The estimate to complete is a judgment, made by the people who know the work — never "budget
+minus cost to date".
+
+A useful monthly summary for an owner or executive: contract value, cost at completion, projected margin
+or overrun, change exposure, contingency remaining, buyout status, and the three items that moved the
+forecast this month.
+
+---
+
+## 8. Over- and under-billing
+
+Compare what has been billed with what has been earned (cost to date ÷ estimated cost at completion ×
+contract value). **Over-billing** (billed ahead of earned) is a liability and a warning sign if it grows;
+**under-billing** often means unbilled change work or a forecast that has not caught up. Sureties and
+lenders read these numbers on the contractor's work-in-progress schedule.
+
+---
+
+## 9. Where field cost control goes wrong
+
+- Percent complete taken from invoices instead of the field.
+- Pending changes left out of the forecast until approved.
+- Estimate to complete calculated as budget minus cost.
+- Sales tax treatment assumed rather than checked for the state and the type of work.
+- Lien waivers not collected each month, so a sub's unpaid supplier liens the job.
+- Contingency spent early on items that were really scope gaps the owner should carry.
+
+---
+
+## 10. Universal vs local
+
+Measuring progress honestly and forecasting cost to complete are universal. Local: payment forms
+(AIA in the US, interim valuations and payment notices under the UK Construction Act, progress claims in
+Australia under security-of-payment acts), retainage limits, prompt-payment and lien laws, and tax. Check
+the statute and the contract before advising on any payment dispute; this is not legal advice.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: superintendent-field-ops.md -->
+
+# The Superintendent's Operating System — running the field
+
+The superintendent turns a schedule into work: which crews are where tomorrow, what is in their way, and
+whether today's work is right. Read this for daily field management, lookahead planning, pull planning,
+foreman coordination, quality walks, safety leadership on site, and developing the next generation of
+builders.
+
+The governing idea: **the job is won in the next three weeks.** The master schedule says where the job
+must be; the lookahead and the weekly plan decide whether it gets there. A super's main job is to remove
+constraints before the crews arrive, so that the work planned is the work done.
+
+## Contents
+1. The planning levels
+2. Pull planning
+3. The three-week lookahead and constraint removal
+4. The weekly work plan and percent plan complete
+5. The daily rhythm
+6. Foreman meetings and trade coordination
+7. Quality in the field
+8. Safety leadership
+9. The daily report as a record
+10. Developing builders
+11. Where field management goes wrong
+12. Universal vs local
+
+---
+
+## 1. The planning levels
+
+The Last Planner System, developed by the Lean Construction Institute, gives a common structure:
+- **Master schedule** — milestones and the logic of the whole job (CPM).
+- **Phase pull plan** — each phase planned backward from its milestone by the people doing the work.
+- **Lookahead (three to six weeks)** — activities broken into work packages, constraints identified and
+  removed.
+- **Weekly work plan** — commitments made by trade foremen for the coming week.
+- **Learning** — measuring which commitments were kept and why the others failed.
+
+The CPM and the pull plan are not rivals: the CPM holds the logic and dates, the pull plan holds the
+crews' commitments and handoffs within it.
+
+---
+
+## 2. Pull planning
+
+- Start at the milestone (dry-in, a floor turned over, the fire-alarm test, occupancy) and work **backward**:
+  each trade asks "what do I need finished, and by whom, before I can start?"
+- Run it in a room (or on a shared board) with the **foremen who will do the work**, not only the PMs.
+- Write each handoff as a promise between two trades, with what "done" means for the next trade.
+- Put the resulting sequence back into the CPM, with durations the foremen committed to.
+
+---
+
+## 3. The three-week lookahead and constraint removal
+
+For every activity starting in the next three weeks, check the constraints before the crew shows up:
+- **Design** — RFIs answered, drawings current.
+- **Submittals** — approved, and the approved product is what is coming.
+- **Materials** — ordered, delivery date confirmed, staged.
+- **Prior work** — the predecessor trade finished, inspected and accepted.
+- **Space and access** — the area clear, hoist or crane time booked, laydown available.
+- **People and equipment** — crew size confirmed, equipment on site.
+- **Permits and inspections** — in hand or booked.
+- **Owner decisions** — made.
+
+An activity with an open constraint does not go on next week's plan. Track constraints with an owner and a
+date like any other action item.
+
+---
+
+## 4. The weekly work plan and percent plan complete
+
+- Foremen commit only to work that is **ready** (constraints removed) and that they can staff.
+- At the end of the week, measure **percent plan complete (PPC)** — commitments completed ÷ commitments
+  made — and record the **reason** for each miss (materials, prior work, design, crew, weather, owner).
+- The reasons, tracked over weeks, show where the system fails; fix the cause, not the foreman.
+
+---
+
+## 5. The daily rhythm
+
+A common pattern:
+- **Before start** — walk the site; check access, safety and yesterday's work.
+- **Morning huddle** with foremen (short, standing): today's work, conflicts, safety focus, deliveries,
+  inspections.
+- **Mid-day walk** — production, quality, housekeeping.
+- **Afternoon** — tomorrow's deliveries and crane or hoist plan; lookahead constraints; RFIs and
+  submittals that block upcoming work.
+- **End of day** — daily report, photos, and what changed.
+
+---
+
+## 6. Foreman meetings and trade coordination
+
+Weekly, with every trade foreman: the lookahead, the coming week's commitments, area handoffs, safety
+lessons, and the problems only the field sees. Keep it about the work; keep commercial issues for the
+PMs. Settle area ownership — who is in which area when — on a drawing, not by memory.
+
+---
+
+## 7. Quality in the field
+
+- **Pre-installation meetings** for critical work (waterproofing, curtain wall, fire-rated assemblies,
+  roofing): the installer, the manufacturer's rep, the inspector, and the trades on either side.
+- **First-work inspections** — inspect the first installation of each kind before the rest is built.
+- **Rolling quality walks and punch** by area as work finishes (`turnover-and-closeout.md` §5).
+- **Hold points** with inspection before cover-up (`site-logistics-safety.md` §7).
+- Photograph conditions before they are covered: in-wall, above-ceiling, below-slab.
+
+---
+
+## 8. Safety leadership
+
+Rules are necessary; leadership is what makes them work.
+- **Pre-task planning** — each crew identifies the hazards of today's task before starting, and the plan is
+  checked by the foreman.
+- The superintendent **walks the work** and stops unsafe work without blame; the stop is the standard.
+- **Near misses** reported and discussed, not hidden.
+- Watch the high-energy hazards most likely to kill: falls, struck-by (cranes, vehicles), caught-in
+  (trenches), electrocution.
+- Site-specific rules and citations: `site-logistics-safety.md`.
+
+---
+
+## 9. The daily report as a record
+
+The daily report is the job's memory and its evidence in any dispute. Record every day: weather, crews by
+trade and headcount, work performed by area, equipment, deliveries, inspections and results, visitors,
+incidents and near misses, delays and their causes, instructions received, and photos. Write facts, not
+opinions. A delay not recorded on the day it happened is very hard to prove later
+(`construction-delivery.md` §4, delay analysis).
+
+---
+
+## 10. Developing builders
+
+The trade is passed down on site. Good supers teach assistant supers and field engineers by giving them an
+area to run, walking it with them, and explaining the why behind sequence and quality. Structured
+programs — mentoring, apprenticeship pipelines, and school outreach such as the ACE Mentor Program, which
+introduces high-school students to architecture, construction and engineering — bring new people in. A
+super who trains a successor is building capacity the company cannot hire.
+
+---
+
+## 11. Where field management goes wrong
+
+- The lookahead is a copy of the master schedule with no constraint check.
+- Weekly plans full of work that is not ready, so PPC stays low and nobody asks why.
+- Pull planning done by PMs without the foremen.
+- Daily reports that say "worked on level 3" with no crews, delays or causes.
+- Quality found at punch instead of at first installation.
+- Safety rules enforced by memo rather than by presence.
+
+---
+
+## 12. Universal vs local
+
+Field leadership is universal. Local: union work rules and jurisdictions, required site safety staff
+(for example, licensed site safety managers in New York City), working hours and noise limits, required
+inspections, and the language and culture of the crews.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: offsite-modular.md -->
+
+# Off-Site & Modular Construction — building in a factory, finishing on site
+
+Volumetric modules, panelized walls and floors, bathroom pods, MEP racks and other assemblies built in a
+factory and set on site. Read this when evaluating, designing, financing, approving or building any
+project with significant off-site content.
+
+The governing idea: **off-site moves risk earlier, it does not remove it.** Speed on site is bought with
+an early design freeze, a factory slot, transport limits, and a dependence on one manufacturer's balance
+sheet. The projects that succeed decide to go off-site at the start and design for it; the ones that fail
+convert a site-built design late.
+
+## Contents
+1. What gets built off site
+2. The codes and the approval path
+3. Decide early, freeze early
+4. The factory, the site and the schedule
+5. Transport and setting
+6. Mate lines — connections, fire, MEP and tolerances
+7. Money — deposits, stored materials and lenders
+8. Manufacturer risk
+9. Where off-site projects go wrong
+10. Universal vs local
+
+---
+
+## 1. What gets built off site
+
+- **Volumetric modules** — finished room-sized boxes (hotels, student housing, multifamily, healthcare
+  wings), stacked and connected on site.
+- **Panelized systems** — wall, floor and roof panels, from framed panels to precast and mass timber.
+- **Pods** — bathroom and kitchen pods dropped into a site-built frame.
+- **MEP prefabrication** — corridor racks, risers, skids, headwalls — often the easiest win.
+- **Hybrid** — site-built podium or core with modules or panels above.
+
+Each level of off-site content moves more of the decisions earlier.
+
+---
+
+## 2. The codes and the approval path
+
+Off-site construction must still meet the building code, but who inspects what — in the factory and on
+site — has varied state by state.
+- The **ICC/MBI 1200-series standards** set the approach: **ICC/MBI 1200** (planning, design, fabrication
+  and assembly) and **ICC/MBI 1205** (inspection and regulatory compliance), with ICC/MBI 1210 added to the
+  series. The **2027 IBC and IRC incorporate the series**, and jurisdictions can adopt the standards now;
+  about seven states had adopted them by 2026.
+- Many states run **state modular programs**: factory inspection by approved third-party agencies, a
+  label or insignia on each unit, and local inspection limited to site work and connections.
+- **Manufactured homes** built to the federal **HUD Code** are a separate system from modular buildings
+  built to the IBC or IRC; don't mix them up.
+
+Confirm the path with both the state program (if any) and the local building department before design.
+
+---
+
+## 3. Decide early, freeze early
+
+- Decide on off-site during **concept design**, so the module or panel grid, the structure, and the
+  building's dimensions are set by what can be built and shipped.
+- **Design freeze** comes earlier than on a site-built job — factory engineering and shop drawings need
+  final decisions before production starts. Late changes are expensive or impossible.
+- Bring the **manufacturer in at design** (design-assist or design-build); its standard details, sizes and
+  connections should shape the design.
+
+---
+
+## 4. The factory, the site and the schedule
+
+The big schedule gain comes from running the factory and the site at the same time:
+- Site work, foundations and any podium proceed while modules are built.
+- The **factory slot** is a fixed window: miss your design freeze or deposit and the slot goes to someone
+  else.
+- **Factory QA/QC** — the manufacturer's quality program, third-party inspection, and owner's
+  inspections at the plant, with a hold point before shipment.
+- Plan a **set sequence** that matches factory output, transport and crane capacity — modules arriving
+  faster than they can be set need staging; slower ones idle the crane.
+
+---
+
+## 5. Transport and setting
+
+- **Transport limits** — width, height, length and weight on the roads between factory and site set the
+  module size; over-size loads need permits, escorts and restricted travel times. Bridges and overhead
+  lines on the route matter.
+- **Staging** near the site, often required in cities where trucks cannot wait on the street.
+- **Setting** — a large crane, rigging designed for each module type, weather limits for lifting finished
+  boxes, and immediate weather protection of open tops and joints.
+
+---
+
+## 6. Mate lines — connections, fire, MEP and tolerances
+
+Most field problems happen where modules or panels meet:
+- **Structural connections** and load paths between modules, designed and inspected.
+- **Fire separations** — rated assemblies, firestopping and fire-blocking continuous across mate lines;
+  double walls and floors create concealed spaces that need fire-blocking.
+- **MEP connections** — plumbing, ducts and wiring joined across mate lines, tested before closing.
+- **Tolerances** — factory tolerances are tight, site tolerances looser; foundations and podiums must meet
+  the manufacturer's tolerance or the modules will not fit.
+- **Acoustic and weather** seals at joints.
+- **Site finishing** — mate-line finishes, roofing, cladding at joints — is real work; price it.
+
+---
+
+## 7. Money — deposits, stored materials and lenders
+
+- Manufacturers usually require **deposits** and **progress payments** during production — earlier cash
+  than a site-built job.
+- Construction lenders are wary of paying for work that sits in someone else's factory. Typical
+  protections: bills of sale passing title as modules are completed, insurance on stored and in-transit
+  units, factory inspections by the lender's inspector, and sometimes escrow or bonds.
+- Builder's risk must cover modules in the factory, in transit and on site — check where each policy
+  starts and stops.
+
+---
+
+## 8. Manufacturer risk
+
+Some well-funded off-site companies have failed (Katerra's 2021 collapse is the best-known), leaving
+projects with half-built modules and paid deposits. Before signing:
+- Review the manufacturer's **financial strength** and backlog; consider performance bonds or parent
+  guarantees.
+- Get **title to completed units** and access rights to the factory and to your molds, jigs and
+  drawings.
+- Know your fallback: could another factory, or site-built construction, finish the job?
+
+---
+
+## 9. Where off-site projects go wrong
+
+- A site-built design converted to modular after design development.
+- Changes after design freeze.
+- Foundations out of tolerance; modules don't fit.
+- Mate-line fire, MEP and finish work under-scoped.
+- Lender and insurer requirements for off-site materials discovered at the first draw.
+- Single-source manufacturer with no fallback.
+
+---
+
+## 10. Universal vs local
+
+Factory production and mate-line discipline are universal. Local: whether the jurisdiction has adopted
+the ICC/MBI standards or runs its own modular program, transport rules for over-size loads, labor
+agreements (some union jurisdictions have specific rules for factory-built components), and local
+inspectors' practices at the site.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: disruption-and-recovery.md -->
+
+# Disruption & Recovery — when the job stops
+
+Pandemics, earthquakes, hurricanes, owner funding gaps, court orders, utility failures: sometimes the job
+stops. Read this when a project is suspended, damaged, or disrupted for weeks or months, and when planning
+how to restart and recover time and money afterward.
+
+The governing idea: **a stoppage is a project of its own, with its own plan, its own cost codes and its
+own notices.** The contractor who documents from the first hour, protects the work, and gives notice on
+time recovers its time and costs; the one who waits to see how long it lasts usually cannot.
+
+## Contents
+1. The first 72 hours
+2. Notices — the contract decides
+3. Securing and demobilizing the site
+4. Cost and time records during the stop
+5. Damage events — earthquake, storm, fire, flood
+6. Insurance
+7. Remobilizing and the recovery schedule
+8. Claims — time, money, or both
+9. Long suspensions and termination
+10. Where recovery goes wrong
+11. Universal vs local
+
+---
+
+## 1. The first 72 hours
+
+1. **People first** — account for everyone; stop unsafe work; secure hazards.
+2. **Make the site safe** — cranes and hoists to their safe configuration, power and gas to safe state,
+   excavations and openings protected, fire protection working or a fire watch in place.
+3. **Document the condition** — photographs and video of every area, before anything is moved or
+   repaired; date-stamped.
+4. **Tell the owner in writing** what happened, what you are doing, and that you reserve your rights
+   pending the contract notice.
+5. **Open separate cost codes** for the event (protection, standby, demobilization, damage repair) so every
+   dollar is traceable.
+
+---
+
+## 2. Notices — the contract decides
+
+Every contract has its own clauses and deadlines for delays, force majeure, suspension and claims; missed
+notice deadlines can forfeit otherwise valid rights.
+- Find the clauses: delay and extension of time, **force majeure** (or "excusable delay"), owner's right
+  to **suspend** (for cause or for convenience), changes, claims procedures, and **termination**. In the AIA
+  A201 family these sit mainly in Articles 8 (time), 14 (termination or suspension) and 15 (claims); in
+  FIDIC 2017, Clause 8 (including the Employer's suspension) and Clause 18 (Exceptional Events); in NEC4,
+  compensation events and early warnings.
+- Give **written notice** within the deadline, even if the impact is not yet known — say so and promise
+  updates.
+- Pass notices down to subcontractors and suppliers and require theirs up.
+- Government orders (shutdown orders, curfews) are evidence; keep copies with dates.
+
+---
+
+## 3. Securing and demobilizing the site
+
+A demobilization checklist:
+- Protect installed work from weather (temporary roofing, enclosures, heat or dehumidification).
+- Keep **builder's risk** conditions met — many policies have vacancy or unoccupancy conditions and require
+  fire protection, security and periodic inspection.
+- Secure the site: fencing, lighting, cameras, a security patrol.
+- Preserve stored materials, and decide what returns to suppliers.
+- Keep long-lead items in production where cancellation costs more than storage.
+- Rental equipment: return, or keep on standby by agreement — standby rates are a claim item.
+- Keep permits and inspections alive; some expire if work stops.
+
+---
+
+## 4. Cost and time records during the stop
+
+Track, by cost code: protection and security, standby labor and equipment, extended general conditions
+(staff, site office, insurance, bonds), demobilization and remobilization, material escalation caused by
+the delay, and lost productivity on restart. Keep the **as-planned schedule frozen** as the baseline and
+update an **as-impacted** schedule showing the stop. These records are the claim (§8).
+
+---
+
+## 5. Damage events — earthquake, storm, fire, flood
+
+- **Stop and inspect** with the structural engineer before anyone re-enters damaged areas; check temporary
+  works (shoring, bracing, scaffolds, cranes) first.
+- **Document before repairing** — insurers and owners need the condition as found.
+- Separate **damage repair** (an insured loss) from **delay** (a time and cost claim) — they follow
+  different paths.
+- Revisit **design assumptions** if the event exceeded them; the engineer may require changes before work
+  resumes.
+
+---
+
+## 6. Insurance
+
+- **Builder's risk** covers physical loss to the work (subject to terms, deductibles and exclusions —
+  earthquake, flood and named storm often have their own deductibles or sublimits); **delay in start-up**
+  (soft-cost) coverage, if bought, can cover the owner's lost income and extra interest.
+- Pandemics and government shutdowns are usually not physical loss and are commonly excluded.
+- Give insurers notice promptly; follow the policy's mitigation and documentation requirements
+  (`risk-insurance.md`).
+
+---
+
+## 7. Remobilizing and the recovery schedule
+
+- Restart is a phase: re-hire and re-mobilize crews (some will have left), re-confirm supplier dates and
+  prices, re-validate permits, re-inspect protected work, re-run safety orientation.
+- Build a **recovery schedule**: what can be resequenced, overlapped, or accelerated (more crews, shifts,
+  prefabrication), and what it costs. Separate **recovery the owner pays for** (acceleration of an
+  excusable delay, by agreement) from recovery the contractor owes.
+- Expect lower productivity at restart; plan for it rather than discover it.
+
+---
+
+## 8. Claims — time, money, or both
+
+Delays are usually classified as:
+- **Excusable and compensable** — caused by the owner or its risk (more time and money).
+- **Excusable, non-compensable** — neither party's fault, such as many force majeure events (time, no
+  money, unless the contract says otherwise).
+- **Non-excusable** — the contractor's risk (neither).
+
+Prove the claim with the contemporaneous records (§4), a schedule analysis on the critical path
+(`construction-delivery.md` §4), and costs traced to the event. Concurrent delays, mitigation duties and
+notice compliance decide most disputes. This is not legal advice; involve counsel early on large claims.
+
+---
+
+## 9. Long suspensions and termination
+
+Contracts often let a party terminate after a long suspension (for example, after a stated number of
+consecutive days of stoppage not caused by the terminating party), and let owners terminate for
+convenience with payment for work done and demobilization. Before a suspension runs long, agree in writing
+how costs are paid during the stop and what restart looks like — or how the parties will part.
+
+---
+
+## 10. Where recovery goes wrong
+
+- Waiting to see how long it lasts before giving notice.
+- No photographs of conditions before restart or repair.
+- Disruption costs mixed into normal cost codes.
+- Builder's risk conditions breached during the shutdown.
+- Restart planned as if crews, suppliers and prices were unchanged.
+- Acceleration done without agreement on who pays.
+
+---
+
+## 11. Universal vs local
+
+The discipline is universal. Local: the contract form and its clauses, how courts treat force majeure and
+notice requirements, government emergency orders, and insurance markets. Read the contract first; then
+the law of the jurisdiction that governs it.
 
 ----------------------------------------------------------------------------------------------------
 
@@ -5307,4 +5943,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v1.2.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v1.3.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
