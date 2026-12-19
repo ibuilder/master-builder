@@ -68,8 +68,12 @@ from groundbreaking.
   load. **Fault tolerant** — any single failure is tolerated without dropping the load.
 - **Uptime Institute Tiers I–IV** describe these levels (Tier III is concurrently maintainable, Tier IV
   fault tolerant), and certification of design and constructed facility is a separate, paid process.
-  **TIA-942** and **EN 50600** are other frameworks. Do not call a building "Tier III" unless it is
-  certified, or say "designed to Tier III principles".
+  **TIA-942** and **EN 50600** are other frameworks. **Do not use "Tier" for a building Uptime has not
+  certified** — not "Tier III", and not hedged forms like "designed to Tier III principles" either: Uptime
+  treats self-assessed Tier claims as misuse of its program, and for service providers it has tied design
+  certification to certification of the constructed facility. For an uncertified building, describe what
+  it does instead: "concurrently maintainable power and cooling, N+1 UPS and generators, dual utility
+  feeds".
 
 Redundancy is a cost decision the owner makes against the cost of downtime; make it explicit early.
 

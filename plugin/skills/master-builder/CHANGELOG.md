@@ -2,6 +2,27 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.0.1] — 2026-12-19
+First model run of the 15 behaviour cases added in 0.18–1.0, and the fixes it found.
+
+### Added
+- **`evals/results/2026-12-19-v1.0-ab.md`** (+ answers) — blinded A/B on the new cases, Opus 5.5 both
+  arms: **no skill 6/15 PASS, with skill 14/15** (13/15 after correcting one criterion). Gains concentrate
+  where the skill carries content the model lacks: 2026 code adoption, New York's suspended all-electric
+  rule, partial awards, print-vs-native schedule limits, LOD provenance, license-first underwriting,
+  exact OSHA citations, platform-first.
+
+### Fixed
+- **`mission-critical.md` taught unsafe wording.** It suggested "designed to Tier III principles" for an
+  uncertified building; Uptime treats self-assessed Tier claims as misuse. Now: describe the attributes,
+  don't use "Tier". The `tier-claim` case had the same wording as a *must* and passed it — corrected so
+  that answer now fails.
+- **`healthcare-and-supportive-housing.md` §5** — "compare with payers" became "look up the state fee
+  schedule and say which side of break-even it falls", after the skill arm lost the one case where the
+  control did that unprompted.
+- **`adaptive-reuse.md`** — LL97 offsets: the 10% cap and NYCEEC as administrator.
+  **`site-logistics-safety.md`** — the heat NEP's 10 April 2026 renewal runs five years.
+
 ## [1.0.0] — 2026-12-19
 The platform release, closing the four-release upgrade (0.18 → 1.0) that brought five months of live
 project work and the industry's changes into the skill. Eighteen references, seven worked dossiers, three

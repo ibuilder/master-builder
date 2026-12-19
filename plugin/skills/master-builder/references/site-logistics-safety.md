@@ -112,7 +112,8 @@ hours and noise. Put the local layer in the plan, not just the federal one.
 There is **no final federal OSHA heat standard**. A proposed rule ("Heat Injury and Illness Prevention in
 Outdoor and Indoor Work Settings", 2024) uses heat-index triggers around 80°F and 90°F and remains
 unfinished. Meanwhile federal OSHA enforces heat hazards under the **General Duty Clause** and a heat
-**National Emphasis Program** it renewed in April 2026, and several states (California, Washington,
+**National Emphasis Program** it renewed on 10 April 2026 for five years (inspections on heat-advisory
+days, program reviews when the heat index reaches 80°F), and several states (California, Washington,
 Oregon, Maryland, Nevada among them) have their own heat rules. A heat plan should still cover water,
 shade, rest, acclimatization for new and returning workers, monitoring, and emergency response — and
 should not claim to satisfy a federal standard that does not exist.

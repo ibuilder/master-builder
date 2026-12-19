@@ -4,7 +4,7 @@
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 1.0.0** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 1.0.1** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -2601,7 +2601,8 @@ hours and noise. Put the local layer in the plan, not just the federal one.
 There is **no final federal OSHA heat standard**. A proposed rule ("Heat Injury and Illness Prevention in
 Outdoor and Indoor Work Settings", 2024) uses heat-index triggers around 80°F and 90°F and remains
 unfinished. Meanwhile federal OSHA enforces heat hazards under the **General Duty Clause** and a heat
-**National Emphasis Program** it renewed in April 2026, and several states (California, Washington,
+**National Emphasis Program** it renewed on 10 April 2026 for five years (inspections on heat-advisory
+days, program reviews when the heat index reaches 80°F), and several states (California, Washington,
 Oregon, Maryland, Nevada among them) have their own heat rules. A heat plan should still cover water,
 shade, rest, acclimatization for new and returning workers, monitoring, and emergency response — and
 should not claim to satisfy a federal standard that does not exist.
@@ -2940,8 +2941,12 @@ from groundbreaking.
   load. **Fault tolerant** — any single failure is tolerated without dropping the load.
 - **Uptime Institute Tiers I–IV** describe these levels (Tier III is concurrently maintainable, Tier IV
   fault tolerant), and certification of design and constructed facility is a separate, paid process.
-  **TIA-942** and **EN 50600** are other frameworks. Do not call a building "Tier III" unless it is
-  certified, or say "designed to Tier III principles".
+  **TIA-942** and **EN 50600** are other frameworks. **Do not use "Tier" for a building Uptime has not
+  certified** — not "Tier III", and not hedged forms like "designed to Tier III principles" either: Uptime
+  treats self-assessed Tier claims as misuse of its program, and for service providers it has tied design
+  certification to certification of the constructed facility. For an uncertified building, describe what
+  it does instead: "concurrently maintainable power and cooling, N+1 UPS and generators, dual utility
+  feeds".
 
 Redundancy is a cost decision the owner makes against the cost of downtime; make it explicit early.
 
@@ -3148,6 +3153,11 @@ Underwrite the operation first (`real-estate-finance.md` §11):
   state, dated.
 - **Break-even per bed-day.** Annual cost ÷ (beds × 365 × occupancy). Compare with the blended payer rate.
   If break-even is higher, the gap must be funded every year, by grants, philanthropy, or a sponsor.
+  **Don't stop at "compare with payers" — look up the actual numbers**: the state Medicaid fee schedule
+  for that level of care (in New York, the OASAS rate tables), what managed-care plans pay against it,
+  and commercial rates net of utilization review and denials. Then say plainly whether the break-even
+  sits above or below them; withdrawal-management rates in many states sit below a high-cost program's
+  break-even.
 - **Staffing is set by the license.** Model it from the required ratios and shifts; it is most of the cost.
 - **Ramp-up and pre-opening.** Occupancy builds over months; licensing surveys, hiring and training
   happen before revenue. Carry a reserve.
@@ -3402,7 +3412,8 @@ on an existing building or pay. Underwrite these as scheduled capital events wit
   about 95% of filing buildings meeting the first-period limits, but only about **43% already meet the
   2030 limits** on 2024 energy data (Urban Green Council), and the City expects roughly 15,000
   buildings to need major capital work. Owners can also buy offset certificates through the City's
-  Affordable Housing Reinvestment Fund at the same $268/ton as the penalty. Deep retrofits take **two to
+  Affordable Housing Reinvestment Fund (administered by NYCEEC) at the same $268/ton as the penalty, for
+  up to 10% of the building's annual limit — the only offsets LL97 accepts. Deep retrofits take **two to
   four years** to design, finance and build, so for a building over its 2030 limit **the decision
   date is now**, not 2030 — and equipment at end of life is the cheapest moment to switch.
   Similar regimes run in Boston (BERDO), Washington DC, Denver, St. Louis, Colorado, Maryland, and
@@ -4349,4 +4360,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v1.0.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v1.0.1 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*

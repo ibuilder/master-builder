@@ -175,7 +175,8 @@ on an existing building or pay. Underwrite these as scheduled capital events wit
   about 95% of filing buildings meeting the first-period limits, but only about **43% already meet the
   2030 limits** on 2024 energy data (Urban Green Council), and the City expects roughly 15,000
   buildings to need major capital work. Owners can also buy offset certificates through the City's
-  Affordable Housing Reinvestment Fund at the same $268/ton as the penalty. Deep retrofits take **two to
+  Affordable Housing Reinvestment Fund (administered by NYCEEC) at the same $268/ton as the penalty, for
+  up to 10% of the building's annual limit — the only offsets LL97 accepts. Deep retrofits take **two to
   four years** to design, finance and build, so for a building over its 2030 limit **the decision
   date is now**, not 2030 — and equipment at end of life is the cheapest moment to switch.
   Similar regimes run in Boston (BERDO), Washington DC, Denver, St. Louis, Colorado, Maryland, and

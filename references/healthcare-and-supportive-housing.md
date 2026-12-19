@@ -97,6 +97,11 @@ Underwrite the operation first (`real-estate-finance.md` §11):
   state, dated.
 - **Break-even per bed-day.** Annual cost ÷ (beds × 365 × occupancy). Compare with the blended payer rate.
   If break-even is higher, the gap must be funded every year, by grants, philanthropy, or a sponsor.
+  **Don't stop at "compare with payers" — look up the actual numbers**: the state Medicaid fee schedule
+  for that level of care (in New York, the OASAS rate tables), what managed-care plans pay against it,
+  and commercial rates net of utilization review and denials. Then say plainly whether the break-even
+  sits above or below them; withdrawal-management rates in many states sit below a high-cost program's
+  break-even.
 - **Staffing is set by the license.** Model it from the required ratios and shifts; it is most of the cost.
 - **Ramp-up and pre-opening.** Occupancy builds over months; licensing surveys, hiring and training
   happen before revenue. Carry a reserve.
