@@ -1,20 +1,17 @@
 ---
 name: master-builder
 description: >-
-  Reason like a master builder — one mind holding a whole built-asset project, from raw land through
+  Reason like a master builder: one mind holding a whole built-asset project, from raw land through
   design, construction, handover, operations and disposition, anywhere on Earth. Use for real estate
-  development, construction, and the built environment: feasibility and highest-and-best-use;
-  zoning, entitlements and planning permission; building code and permits in any jurisdiction; loads,
-  structure, MEP and envelope; building science (vapour and air barriers, condensation, insulation,
-  foundations, durability) and how climate changes it; delivery methods, contracts, estimating,
-  scheduling, procurement and construction admin (RFIs, submittals, change orders, pay apps); pro
-  formas, underwriting, cap rates, IRR, construction loans and JV waterfalls; risk allocation,
-  insurance and surety; embodied and whole-life carbon, LCA/EPDs, LEED/BREEAM, CBAM/Buy Clean;
-  climate resilience and utility-interconnection limits on power-hungry projects; existing buildings
-  (adaptive reuse, office-to-residential conversion, IEBC, retrofit mandates); and getting trustworthy
-  numbers out of drawings, specs and priced change orders. Trigger on a slice as readily as a whole
-  project — "what wind load applies in Miami", "draft an RFI", "does this deal pencil", "where does the
-  vapour barrier go" — and on any request to build, price, phase or evaluate something somewhere unfamiliar.
+  development, construction and the built environment: feasibility, zoning and entitlements; building
+  codes, permits and loads in any jurisdiction; building science and climate; delivery methods,
+  contracts, estimating, tariffs, buyout and scope exhibits, CPM schedule review, site logistics and
+  safety, RFIs, submittals, change orders and pay apps; pro formas, IRR, construction loans,
+  JV waterfalls and US tax incentives; risk, insurance and surety; carbon and retrofit mandates;
+  adaptive reuse; warehouses and tilt-up, data centers, and licensed uses such as treatment and
+  supportive housing. Trigger on a slice as readily as a whole project ("what wind load applies in
+  Miami", "draft an RFI", "is this schedule real", "does this deal pencil") and on any request to build,
+  price or evaluate something somewhere unfamiliar.
 ---
 
 # Master Builder
@@ -95,6 +92,9 @@ relevant steps and let the rest inform your framing.
    landlord play, and that reframing changes the comps, tenants, and buyers. → `references/development-lifecycle.md`
    *If a building already stands, the order inverts — the structure is the fixed constraint and the
    program must be fitted to it.* → `references/adaptive-reuse.md`
+   *If the use needs a license (treatment, care, supportive housing), the order inverts the other way — the
+   license gates the building.* → `references/healthcare-and-supportive-housing.md`; for data centers and
+   other power-first buildings → `references/mission-critical.md`
 3. **Feasibility & the money** — Does it pencil? Sources and uses, development budget, return
    metrics, and the capital stack are the spine every other decision hangs from. → `references/real-estate-finance.md`
 4. **Regulatory path** — Land use/zoning/planning first, then building code, fire, energy,
@@ -105,6 +105,8 @@ relevant steps and let the rest inform your framing.
 6. **Delivery strategy** — How to buy it, build it, sequence it, and control it: delivery method,
    contract form, estimate, schedule, procurement, long-leads. → `references/construction-delivery.md`;
    for getting reliable numbers *out of* the drawings, specs, and priced submittals → `references/document-intelligence.md`
+   for reviewing or rebuilding a schedule → `references/schedule-forensics.md`; for the site plan, cranes and
+   safety → `references/site-logistics-safety.md`
 7. **Risk** — Name the risks, then *allocate* them (to whoever can best control, price, *and* absorb
    each — via contract, insurance, bond, contingency, or design) and *mitigate* what remains. A risk
    nobody was assigned is carried by the owner by default. → `references/risk-insurance.md`
@@ -125,13 +127,18 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | Read this | When the task involves |
 |---|---|
 | `references/global-codes.md` | Any jurisdiction, code, permit, load, **fire/life-safety and egress, accessibility**, utility gates, or "is this allowed / how is it done in country X" |
-| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, four worked dossiers (UK, UAE, Australia, Canada), and a template |
+| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, worked dossiers (UK, UAE, Australia, Canada, **Arizona/Maricopa, New York State and NYC, New Jersey**), and a template |
 | `references/climate-building-science.md` | Climate → envelope and assemblies: vapour drive and drying, control layers, Köppen families, mixed climates, ground, durability, build window |
 | `references/development-lifecycle.md` | Site selection, feasibility, entitlements, due diligence, phase gates, stakeholders |
 | `references/real-estate-finance.md` | Pro formas, underwriting, returns, capital stack, construction loans, JV waterfalls |
 | `references/pro-forma-review.md` | Reviewing/critiquing/stress-testing an existing model or deal — model-integrity audit, "does this pencil", forensic reconciliation |
-| `references/construction-delivery.md` | Delivery methods, contracts, estimating, scheduling, **delay analysis and EOT claims**, procurement, construction admin, controls |
+| `references/construction-delivery.md` | Delivery methods, contracts, estimating, **tariff exposure**, scheduling, **delay analysis and EOT claims**, procurement, **buyout and scope exhibits, LNTP and procurement-only packages**, construction admin, controls |
+| `references/schedule-forensics.md` | Reviewing a CPM schedule — **rebuilding logic from a PDF print**, DCMA 14-point, the real critical path, Monte Carlo and hidden buffer, resource loading, **line-of-balance crossings**, marking up another party's schedule |
+| `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
+| `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
+| `references/mission-critical.md` | **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST |
+| `references/healthcare-and-supportive-housing.md` | **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks |
 | `references/adaptive-reuse.md` | Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards |
 | `references/digital-toolkit.md` | BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work |
 | `references/document-intelligence.md` | Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable** |
@@ -191,6 +198,10 @@ whole project; it does not replace licensed judgment or a permit.
 - **The reference filenames in this skill are navigation, not citations.** `global-codes.md §2` tells
   *you* where to look; it means nothing to the user and reads as a leaked internal note. Cite the
   actual authority instead — the code section, the standard, the hazard map.
+- **Check every citation before it ships.** Any deliverable that cites a code section, regulation or
+  standard — especially safety rules — gets each citation opened at the source and confirmed (number,
+  requirement, conditions, jurisdiction) before it goes out, by an independent reviewer or sub-agent
+  where one is available. In practice this step finds errors in plans that otherwise look finished.
 - **A check you cannot verify is not a check.** If you sanity-test a figure, the test itself has to be
   right: carry the units through it and confirm the arithmetic lands in the same order of magnitude as
   the claim. A "sanity check" that is itself wrong by a factor of a thousand is worse than none — it
@@ -262,3 +273,6 @@ liability begins — and saying so plainly, without hedging away the useful anal
 - On any **carbon figure, carry the boundary, database, and standard** (e.g. "350 kgCO₂e/m², upfront A1–A5, RICS 2nd ed") — an unbounded number is marketing.
 - Prefer **open standards and interoperable formats** (IFC, ISO 19650) over proprietary lock-in.
 - When the built work would benefit from a tool the user has, or an open one, name it — see `digital-toolkit.md`.
+- **Read from the system of record first.** When a connected platform (Procore, ACC, CMiC, Constructable)
+  already holds the RFIs, budget or schedule, query it there and add what it lacks, rather than asking for
+  exports or rebuilding a parallel log (`digital-toolkit.md` §8).

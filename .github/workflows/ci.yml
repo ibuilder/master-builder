@@ -50,6 +50,9 @@ jobs:
       - name: Retrieval eval — every question routes to the right reference
         run: python scripts/eval_retrieval.py
 
+      - name: Dated facts are well-formed (stale rows warn, never fail CI)
+        run: python scripts/stale_check.py
+
       - name: Behaviour eval set is well-formed
         run: python scripts/eval_behavior.py --check
 
@@ -78,6 +81,8 @@ jobs:
               'master_builder_read_reference',
               'master_builder_search',
               'master_builder_localize',
+              'master_builder_cpm',
+              'master_builder_break_even',
           }
           missing = required - names
           assert not missing, f"missing tools: {sorted(missing)}"
@@ -86,12 +91,8 @@ jobs:
           PY
 
       - name: dist/ and plugin/ are in sync with the source (rebuild must be a no-op)
+        # Zips are compared by contents, not bytes: DEFLATE output differs between zlib builds
+        # (stock zlib vs zlib-ng), so byte equality fails for some contributors with nothing changed.
         run: |
           python scripts/build.py
-          if ! git diff --quiet -- dist/ plugin/; then
-            echo "::error::Generated files are out of date. Run 'python scripts/build.py' and commit the result."
-            git diff --stat -- dist/ plugin/
-            git diff -- dist/ plugin/ | head -80
-            exit 1
-          fi
-          echo "dist/ and plugin/ are in sync with SKILL.md + references/."
+          python scripts/check_dist.py

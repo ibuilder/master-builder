@@ -15,6 +15,7 @@ value-engineered, not hand-waved.
 6. Method for a master builder
 7. Adaptation — the other half of climate
 8. Universal vs local
+9. Dated facts
 
 ---
 
@@ -93,6 +94,13 @@ Fold carbon into the finance reference's spine; it now shows up in every column:
 - **Value at exit** — a measurable **green premium / brown discount**: certified, low-carbon, all-electric assets
   transact at tighter caps and lease faster to corporate tenants with net-zero commitments; high-carbon assets face a
   shrinking buyer pool.
+- **US federal incentives are shrinking — date them.** The 2025 tax law ends the **179D** efficiency
+  deduction for buildings whose construction begins after 30 June 2026 and the **45L** home credit for homes
+  acquired after that date, and phases down 48E solar and wind credits. State and city programs (NYSERDA,
+  utility rebates, NYC's J-51 for co-ops and condos facing LL97) now carry more of the load. See
+  `real-estate-finance.md` §10. Where a **building performance standard** applies — NYC LL97's 2030 limits
+  are the big one — the penalty, not the incentive, is usually the number that moves the decision
+  (`adaptive-reuse.md` §6).
 - **Cost of capital** — green-finance and EU-taxonomy-aligned debt, sustainability-linked loans, and some public
   incentives are gated on carbon performance. A poor carbon story can price or foreclose the cheapest capital.
 - **Transition & stranded-asset risk** — underwrite the *future*: carbon pricing, tightening disclosure, and retrofit
@@ -165,3 +173,11 @@ limits, EPD baselines, certificate prices, and disclosure thresholds are intense
 Reason confidently about *where the carbon is and how to cut it*; **web-search the jurisdiction's current mandate,
 baseline, and CBAM/EPD rules** before quoting a limit or a compliance cost, and say which is method and which is a value
 to verify. (See `global-codes.md` for the code layer and `real-estate-finance.md` for the money it feeds.)
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| 179D / 45L sunset for projects starting after 2026-06-30 | 2026-12-19 | 2027-06-30 |

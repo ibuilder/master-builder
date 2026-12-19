@@ -16,7 +16,10 @@ physics; this file is how you land somewhere new and assemble both into a govern
 4. Worked dossier — Dubai, UAE (*the AHJ depends on the plot*)
 5. Worked dossier — Australia (*published ≠ adopted*)
 6. Worked dossier — Canada (*a model code is not law*)
-7. Dossier template — for contributing a new jurisdiction
+7. Worked dossier — Arizona / Maricopa County, US (*the utility is the AHJ that sets the finish date*)
+8. Worked dossier — New York State and New York City, US (*two code systems, one map*)
+9. Worked dossier — New Jersey, US (*one statewide code, but two editions at once*)
+10. Dossier template — for contributing a new jurisdiction
 
 > **Everything specific below is provisional and decays fast.** Editions, fees, processing times, and
 > authority boundaries all move. Use this for *structure and the questions to ask*; **web-search the
@@ -219,7 +222,133 @@ north (`climate-building-science.md` §6).
 
 ---
 
-## 7. Dossier template — for contributing a new jurisdiction
+## 7. Worked dossier — Arizona / Maricopa County, US
+### *The lesson: the utility is the AHJ that sets the finish date*
+
+**Code family.** ICC, but **Arizona has no statewide building code for private buildings**: each city or
+county adopts its own I-Code edition with local amendments, so Phoenix, Glendale, Buckeye and the
+unincorporated county can differ. Find the adopted edition on the city's building-safety page for the
+exact parcel; do not assume the newest.
+
+**Land-use track.** City zoning and site-plan review; large industrial sites often need a preliminary
+and final site plan, a drainage report, and traffic studies, with retention required on site.
+
+**Technical track.** City building permit and inspections; a separate **Maricopa County Air Quality dust
+control permit** for any dust-generating operation that disturbs 0.10 acre (4,356 sf) or more, with
+trained dust-control staff on larger sites (Rule 310 basic training for 1–5 acre sites; a comprehensive-
+trained coordinator on larger ones). **ADEQ's AZPDES Construction General Permit** and a SWPPP for
+stormwater on one acre or more. **Arizona 811 (Blue Stake)** before any digging.
+
+**Utilities — the real gate.** An investor-owned utility (**APS**) and a public power provider (**SRP**) split the
+Phoenix metro, each with its own design process, standards and schedule. The utility's design
+(service count, transformer location, conduit routes) can differ from the engineer's drawings, and
+**permanent power is frequently the critical path** on industrial work. Get the utility's design early
+and coordinate the drawings to it. Water and sewer capacity letters from the city are a second gate.
+
+**Climate & hazards.** Hot desert (Köppen **BWh**). **Heat** shapes work hours, concrete placement and
+production; the **monsoon** (roughly June–September) brings dust storms, wind events and flash flooding
+that stop crane work and test temporary bracing. Caliche and expansive or collapsible soils drive
+geotechnical programs. Seismic demand is low in most of the metro.
+
+**Safety regime.** Arizona runs an **OSHA-approved State Plan (ADOSH)** for private employers — not
+federal OSHA (`site-logistics-safety.md` §5).
+
+**Licensure & commercial.** Contractors are licensed by the **Registrar of Contractors (ROC)** by
+classification. Arizona's **transaction privilege tax (TPT)** applies to prime contracting on a portion of
+gross receipts — carry it in the estimate. Arizona has prompt-pay statutes for private construction that
+set billing, approval and payment timelines and retention limits; read the current statute for the days
+and percentages.
+
+**The trap.** Treating power as a utility line item. On a 500,000 sf warehouse the zero-float path ran
+through the utility's design and transformer delivery, not the structure.
+
+**Verify.** The city's adopted code edition; the utility's current design and energization schedule; the
+dust permit category and training requirements; TPT rates for the city; ROC classification.
+
+---
+
+## 8. Worked dossier — New York State and New York City, US
+### *The lesson: two code systems, one map*
+
+**Code family.** Outside New York City, the **NYS Uniform Fire Prevention and Building Code** applies:
+the **2025 Uniform Code** (based on the 2024 I-Codes) and the 2025 Energy Code took effect **31 December
+2025**. **New York City writes its own Construction Codes** (the NYC Building Code and companions, based
+on but heavily amended from the I-Codes), and in December 2025 the City Council passed legislation for a
+**NYC Existing Building Code**. A site in Nassau County and a site in Queens are under different codes.
+
+**All-electric new buildings.** The state's All-Electric Buildings Act was to bar fossil-fuel equipment in
+most new buildings of seven stories or fewer from 1 January 2026, but in November 2025 the state agreed
+to **suspend implementation pending a federal appeal**. NYC's own Local Law 154 restricts fossil-fuel
+combustion in most new city buildings. Check the current status of both before designing systems.
+
+**Land-use track.** In NYC, zoning (the Zoning Resolution, amended by the 2024 "City of Yes" changes),
+and **ULURP** for rezonings and special permits, with community board review; landmarks review where
+designated. Outside the city, local zoning and SEQRA environmental review.
+
+**Technical track (NYC).** **DOB NOW** filings and permits; Site Safety Plans and licensed Site Safety
+Managers/Coordinators on larger jobs; **SST** training cards for workers; crane permits; FDNY for fire
+protection and alarm; special inspections; a Certificate of Occupancy (or TCO) at the end. DOB
+complaints, violations, stop-work orders and ECB/OATH hearings are public and worth monitoring weekly for
+your own lots — a DOB administrative problem can cost months.
+
+**Building performance.** **Local Law 97** carbon caps on most buildings over 25,000 sf, tightening in
+2030 (`adaptive-reuse.md` §6); facade inspections (FISP / Local Law 11); gas-piping inspections.
+
+**Health and licensed uses.** Treatment and residential programs need state agency approval (for
+addiction services, **OASAS**) before they open — the license gates the building
+(`healthcare-and-supportive-housing.md`).
+
+**Safety regime.** Federal OSHA for private employers (New York's State Plan covers public employees only),
+plus the city's site-safety layer.
+
+**Climate & hazards.** Humid continental to humid subtropical (Köppen **Dfa/Cfa**): mixed climate,
+freeze-thaw, coastal flood (use the current FEMA maps and the city's climate-resilience guidance), and
+wind for tall buildings.
+
+**The trap.** Using state code knowledge inside the five boroughs, or city practice on Long Island.
+
+**Verify.** Which code applies to the parcel; the all-electric status; DOB NOW requirements for the job
+type; whether the use needs a state license; LL97 coverage.
+
+---
+
+## 9. Worked dossier — New Jersey, US
+### *The lesson: one statewide code, but two editions at once*
+
+**Code family.** The **Uniform Construction Code (UCC)** is statewide and administered by the
+**Department of Community Affairs (DCA)**; local construction officials enforce it but do not write their
+own amendments. The **2024 I-Codes**, 2024 National Standard Plumbing Code and 2023 NEC were adopted
+effective **17 August 2026**, with a six-month **grace period to 17 February 2027**. During the grace
+period a design may follow either edition — pick one, name it on the drawings, and design the whole
+building to it. New Jersey's **Rehabilitation Subcode** governs work in existing buildings.
+
+**Land-use track.** Municipal planning and zoning boards (site plan, variances) under the Municipal Land
+Use Law, with county planning review; regional overlays — **Highlands**, **Pinelands**, the coastal zone
+(**CAFRA**) and the Meadowlands — each with its own authority.
+
+**Flood.** NJDEP's **REAL rules** (adopted 20 January 2026) replaced the old tidal design flood elevation
+with a **Climate-Adjusted Flood Elevation** (in tidal areas, FEMA's 100-year elevation plus four feet),
+created an **Inundation Risk Zone**, and expanded stormwater triggers to some reconstruction. A legacy
+window for older applications ran to 20 July 2026, with further transition guidance since; inland, the
+2023 Inland Flood Protection Rule already raised fluvial elevations. Check flood hazard area permits early
+on any site near water — the regulated floodplain is now larger than FEMA's.
+
+**Safety regime.** Federal OSHA for private employers (New Jersey's State Plan covers public employees
+only).
+
+**Licensure & commercial.** No general state license for commercial general contractors, but home
+improvement contractors and new-home builders register with the state; prevailing wage applies to public
+work and many subsidized projects.
+
+**The trap.** Assuming the newest code applies to a project already in design, or that FEMA's map defines
+the floodplain.
+
+**Verify.** The edition chosen during the grace period; NJDEP flood and wetlands jurisdiction for the
+site; regional overlay boundaries; municipal approvals and conditions.
+
+---
+
+## 10. Dossier template — for contributing a new jurisdiction
 
 Contributions welcome (see `CONTRIBUTING.md`). Keep dossiers short, structural, and honest about what
 must be verified — one that hard-codes fees and durations rots quickly; one that names the **authorities,

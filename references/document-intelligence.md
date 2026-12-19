@@ -84,6 +84,13 @@ Two rules follow:
   than vector text must be marked as such and verified against the source page by a human. A
   picture-read number must never be presented with the same certainty as vector text.
 
+**Carry the same tags into models.** When a BIM or IFC model is built from drawings, tag every element
+**drawn** (dimensioned on a sheet), **scaled** (measured from a sheet) or **assumed** (typical value, no
+sheet), with the source sheet. And **check which disciplines exist before modeling.** A set with
+architectural and civil sheets but no structural, mechanical, plumbing, fire-protection or electrical
+sheets cannot produce those systems except as assumptions; say so at the start, not after the model is
+delivered. A model built from documents is never "LOD 500": that level means field-verified as-built.
+
 This is the estimate-class discipline (`construction-delivery.md` §3) and honest-status doctrine
 (`build-doctrine.md` §7) applied to extraction: **a ROM is not a GMP, and a scaled pixel is not a
 printed dimension.**
@@ -172,6 +179,12 @@ side. High-value fact families to compare:
 - **Schedules vs. plans** — quantities and marks that disagree between the schedule and the sheet.
 - **Finishes, assemblies, and rated construction** — where the fire rating on the drawing meets the
   assembly in the spec.
+- **Utilities against utilities, and against the utility company.** Site storm, sanitary, water, fire,
+  gas, power and telecom drawn by different consultants cross each other; plot every crossing with both
+  inverts or depths, flag the ones without clearance, and **pothole** the existing ones before
+  excavation. Then check the drawings against the **utility company's own design** (service count,
+  transformer location, conduit routes): when the utility designs one service and the drawings show two,
+  that is a top-priority RFI, because permanent power usually sits on the critical path.
 
 **Report each result in one of five states, and cite both pages:** `MATCH`, `MISMATCH`, `VERIFY`,
 `SPEC-ONLY`, `DRAWING-ONLY`.

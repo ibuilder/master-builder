@@ -2,6 +2,152 @@
 
 All notable changes to the **master-builder** skill.
 
+## [1.0.0] — 2026-12-19
+The platform release, closing the four-release upgrade (0.18 → 1.0) that brought five months of live
+project work and the industry's changes into the skill. Eighteen references, seven worked dossiers, three
+worked examples, 51 retrieval and 36 behaviour cases.
+
+### Added
+- **MCP server: two deterministic calculators.** `master_builder_cpm` runs a forward/backward pass
+  (FS and SS with lags) and returns early/late dates, total float, the critical path and duration, and
+  rejects loops; `master_builder_break_even` returns the rate per occupied bed/key/unit-day with the units
+  shown and the annual gap against an assumed rate. Both read-only, both in the self-test and the CI
+  stdio contract. The skill keeps the judgment; the arithmetic moves to code (`build-doctrine.md`).
+- **`digital-toolkit.md` §8 — connected platforms.** Procore AI's MCP connection to enterprise Claude,
+  Autodesk's MCP integrations, Constructable's GraphQL and MCP, CMiC as the cost record; the rule
+  *read from the system of record first, fill the gaps around it, write back only through the platform*.
+  The software map now names the working tools (Massing's schedule engine, massingplan, ScopeMaker, Bid
+  Desk). IFC 4.3.2 named as current and IFC5 placed honestly as alpha.
+- **SKILL.md** — an output convention to read from the system of record first.
+- Eval cases: 2 retrieval (**51/51**), 1 behaviour (**36 cases**).
+
+### Fixed
+- **The skill's description was 1,370 characters; the Agent Skills open specification allows 1,024.**
+  Clients that follow the spec may truncate or reject it. Rewritten to 1,019 characters (now also naming
+  tilt-up, data centers, licensed uses, schedule review and buyout), and `validate.py` now enforces the
+  limit so it cannot regrow unnoticed.
+
+- **CI's "dist is in sync" check compared zip files byte for byte**, which fails whenever the builder's
+  zlib differs from the runner's (zlib-ng ships in Fedora and several Python builds) even with identical
+  contents. New `scripts/check_dist.py` compares text artifacts exactly and the two zips by member names
+  and bytes. Found when this release was built on a zlib-ng Python.
+
+### Not done, stated plainly
+- **No blinded behaviour rerun for this release.** The 0.17 runs (two models, blinded) remain the latest
+  graded evidence; the 15 new behaviour cases are well-formed and CI-checked but have not yet been graded
+  against a model. Run `python scripts/eval_behavior.py` and grade before quoting lift numbers for 1.0.
+- **The MCP skills-delivery extension is not implemented.** The server already serves the protocol and
+  references on demand; formal support for the extension waits until its specification has been read
+  rather than guessed at.
+- **Worked examples are anonymized from real work** and carry no client names or contract values; their
+  numbers are conceptual and should not be reused as benchmarks.
+
+## [0.20.0] — 2026-12-19
+Places and asset types. The skill's dossiers covered four countries and no US state, while every live
+project it was used on was in the US; and two asset types it kept being asked about — data centers and
+licensed-use buildings — had no home.
+
+### Added
+- **US dossiers in `jurisdiction-dossiers.md`** — **Arizona / Maricopa County** (*the utility is the AHJ
+  that sets the finish date*: no statewide code, Rule 310 dust permits from 0.10 acre, AZPDES, Arizona
+  811, APS/SRP, ADOSH State Plan, ROC and TPT); **New York State and NYC** (*two code systems, one map*:
+  2025 Uniform Code effective 31 Dec 2025, NYC's own codes and new Existing Building Code, the All-Electric
+  Buildings Act suspended pending appeal, DOB NOW and site safety, LL97, OASAS); **New Jersey** (*one
+  statewide code, two editions at once*: 2024 I-Codes from 17 Aug 2026 with a grace period to 17 Feb
+  2027, the Rehabilitation Subcode, NJDEP's REAL rules with a climate-adjusted flood elevation).
+- **`references/mission-critical.md`** — data centers and other must-not-fail buildings: power as the
+  critical path, redundancy vocabulary (N+1, 2N, Tiers — and not claiming a Tier you have not certified),
+  air vs liquid cooling, the building and site, owner-direct long-lead procurement, commissioning L1–L5
+  and integrated systems testing, delivery and the owner's rep role.
+- **`references/healthcare-and-supportive-housing.md`** — licensed-use real estate: the license gates the
+  building; ASAM levels (and the 4th edition's integration of withdrawal management into level 3.7);
+  occupancy follows the program; FGI and behavioral-health design; payers, break-even per bed-day and the
+  operating gap; supportive and recovery housing (NARR, state certification, fair housing); LIHTC and
+  operating-subsidy stacks; siting and community.
+- **SKILL.md** — routing rows for both, and a protocol note that licensed uses invert the order.
+- **`examples/licensed-use-campus-walkthrough.md`** — a recovery campus and detox network underwritten
+  license-first, with the break-even arithmetic checked a second way.
+- Eval cases: 7 retrieval (**49/49**), 3 behaviour (**35 cases**).
+
+### Fixed
+- Three more retrieval terms collided with common substrings (`VA` in "value", `air` in "repair",
+  `rack` in "track"); replaced with distinctive phrases. Two cases (`data-center-power`,
+  `bed-day-breakeven`) now accept the new, more specific reference as a valid home alongside the old one —
+  a placement improvement, recorded rather than hidden.
+
+## [0.19.0] — 2026-12-19
+Field operations. Five months of live preconstruction on large tilt-up warehouses taught the skill things
+it could only describe before; this release writes them down.
+
+### Added
+- **`references/schedule-forensics.md`** — reading a P6/MS Project **print** with no native file (what is
+  knowable, inferable, unknowable); rebuilding logic from date arithmetic; the **DCMA 14-point** screen;
+  where the critical path really runs (permanent power, life-safety acceptance, procurement, equipment
+  vendors, named weather allowances); **Monte Carlo** percentiles and pulling **hidden buffer** into a
+  named one; resource loading and **line-of-balance** crossings (the slab-cure crossing); a triage of
+  logic fix vs crew fix vs no fix; how to mark up someone else's schedule.
+- **`references/industrial-tiltup.md`** — the big-box warehouse: the numbers that drive it, the
+  slab-first sequence, **single-layer vs double-stacked casting**, crane selection and pick sequencing,
+  bracing and the open-building period, stick-built vs **panelized** (all-steel and hybrid wood) roofs,
+  docks, ESFR and fire pumps, powered shells, early procurement, and where these jobs go wrong.
+- **`references/site-logistics-safety.md`** — one plan per phase, the **space check**, lift plans and
+  fall zones, the US federal subparts most cited and **how each is commonly mis-cited**, State Plans
+  (Arizona ADOSH; NY and NJ public-sector only) and NYC's site-safety layer, **heat without a federal
+  standard**, QA/QC hold points, and the **citation check**.
+- **`construction-delivery.md`** — **buyout and scope exhibits** (the exhibit skeleton, the scope-gap
+  matrix and classic orphans, buyout-gap RFIs, LNTP and **procurement-only** early releases with a price
+  lock-in letter, partial awards, bid leveling, one price per change item, the owner- and
+  design-furnished register); equipment-driven projects; phasing on a live operating site.
+- **`document-intelligence.md`** — drawn/scaled/assumed tags carried into models; check which discipline
+  sheets exist before modeling; "LOD 500" is field-verified, never document-derived; utility crossings,
+  potholing, and checking the drawings against the utility company's own design.
+- **SKILL.md** — a "check every citation before it ships" rule; routing rows and protocol pointers for
+  the three new references.
+- **`examples/tiltup-precon-walkthrough.md`** — an anonymized preconstruction review of a ~495,000 sf
+  tilt-up warehouse: schedule found at ~P01 with the path through permanent power, a slab-cure crossing,
+  double-stacked casting cutting same-crew overlaps 28 → 5, logistics space conflicts, and **seven OSHA
+  citation errors** caught by an independent check.
+- Eval cases: 6 retrieval (**42/42**), 7 behaviour (**32 cases**).
+
+### Fixed
+- Retrieval case `interest-reserve` used the term `draw`, which substring-matches every "drawing" in the
+  corpus; it began misrouting once document content grew. Now `draws`. A term-collision, not a content
+  regression — recorded so the next one is recognized faster.
+
+## [0.18.0] — 2026-12-19
+The freshness pass. Five months of the industry moving, brought into the references, with a mechanism so
+the next five months cannot slip past silently.
+
+### Changed
+- **`construction-delivery.md` §3 — escalation and tariffs re-dated to Q3 2026.** Section 232 duties
+  (50% steel, aluminium, copper content) still in force; the PPI for inputs to new nonresidential
+  construction rose **11.9%** Sep 2025 → Sep 2026; Mortenson's bid-side index **+1.58% q/q, +5.60% y/y**.
+  The gap between input-cost and bid-price indices is now stated as doctrine: contractors are absorbing
+  part of the rise, so the two bases cannot be swapped.
+- **`global-codes.md` §3/§7 — 2027 I-Codes finalized** (ICC/MBI off-site standards, single-stair
+  four-storey apartments, data centers and energy storage, Legionella water management, flood and
+  wildfire). **Publication is not adoption**: NJ moved to 2024 only in Aug 2026. ASCE 7-28 still in
+  committee; 7-22 remains current.
+- **`adaptive-reuse.md` §6 — LL97 after year one.** ~95% met first-period limits; only ~43% already meet
+  2030 limits; retrofits take 2–4 years, so the decision date is now.
+- **`sustainability-carbon.md` §4 — 179D/45L sunset** and the shift from incentive to penalty as the
+  number that moves a retrofit decision.
+
+### Added
+- **`real-estate-finance.md` §10–12** — the US 2026 tax overlay (OBBBA: permanent 100% bonus
+  depreciation, qualified production property, OZ 2.0 from 1 Jul 2026, LIHTC expansion, green-credit
+  sunsets); per-bed/per-unit operating break-even for buildings that only earn if a licensed business
+  runs inside them; assumable FHA/VA mortgages valued as a rate spread with the equity gap as the catch.
+- **"Dated facts" tables** at the end of every reference that carries a time-sensitive figure, each row
+  with an as-of and a re-check-by date.
+- **`scripts/stale_check.py`** — reads those tables, fails on a malformed date, warns on a stale row
+  (`--strict` fails). Now a CI step.
+- Eval cases: 4 retrieval (**36/36**), 4 behaviour (**25 cases**).
+
+### Not changed, on purpose
+The plugin tree under `plugin/skills/` was already generated by `build.py` and checked by `validate.py`;
+the upgrade plan proposed rebuilding that and it turned out to be unnecessary.
+
 ## [0.17.0] — 2026-07-31
 Closes the three items that were standing open, and the one that went least well taught the most.
 

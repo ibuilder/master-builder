@@ -13,6 +13,10 @@ underwriting, return metrics, the capital stack, construction-loan mechanics, an
 7. Sensitivity, scenario, and the exit
 8. Common traps
 9. Tooling & the tokenization frontier
+10. US tax and incentive overlay (2026)
+11. Operating businesses inside buildings — per-bed and per-unit break-even
+12. Assumable mortgages — buying the debt with the house
+13. Dated facts
 
 Physics and money are the universal parts of building. The pro forma logic below travels to every
 country; only the tax treatment, currency, and market conventions change.
@@ -178,3 +182,85 @@ custody**, and clean broker-dealer and securities analysis. Reason through the s
 register (SPV/PPM obligations, broker-dealer exposure, token-layer sequencing) — then route the final
 securities, KYC/AML, and cross-border questions to qualified counsel. The technology does not change
 the securities law; it only changes the plumbing.
+
+---
+
+## 10. US tax and incentive overlay (2026)
+
+Tax law changes the after-tax return, and therefore what a buyer pays. The **One Big Beautiful Bill Act**
+(P.L. 119-21, signed 4 July 2025) reset the US overlay. Model these explicitly in any US deal, then route
+the specifics to a CPA — eligibility turns on dates, property classes and elections.
+
+- **100% bonus depreciation is back and permanent** for qualifying property acquired and placed in
+  service after 19 January 2025. A **cost segregation** study moves building components into 5-, 7- and
+  15-year classes so they qualify. Compare it against a 1031 exchange on short holds or low-basis assets:
+  immediate expensing can beat deferral.
+- **Qualified production property** — a new, temporary election lets manufacturers expense qualifying
+  *nonresidential real property* used in production. It changes the build-vs-lease math for industrial
+  users; confirm placed-in-service windows before relying on it.
+- **Opportunity Zones are permanent ("OZ 2.0").** States designate a new round of zones every ten years,
+  starting 1 July 2026, with a rolling five-year deferral, a 10% basis step-up (30% in rural zones), and
+  the 10-year exclusion retained. Check whether a site sits in a *current* tract, not a 2018 one.
+- **LIHTC expanded** — a larger 9% allocation and a lower bond-financing test for the 4% credit, which
+  brings more 4%/bond deals into feasibility. Pair it with operating subsidy for supportive housing
+  (see `healthcare-and-supportive-housing.md` §7).
+- **Green incentives curtailed.** **179D** (commercial efficiency deduction) ends for construction
+  beginning after 30 June 2026 and **45L** (new energy-efficient homes) for homes acquired after that
+  date; 48E solar and wind credits phase down on placed-in-service deadlines. Do not carry them in a pro
+  forma for a project that has not started.
+- **QBI deduction (199A) made permanent**, and the business-interest limit returns to an EBITDA basis,
+  which helps leveraged developers.
+
+The lesson for the model: put tax in its own block, dated, with each assumption tagged to the statute
+and its sunset. A tax benefit that depends on a start date is a schedule risk.
+
+---
+
+## 11. Operating businesses inside buildings — per-bed and per-unit break-even
+
+Some real estate earns nothing unless a licensed or staffed business runs inside it: hotels, senior
+living, behavioral health, detox and residential treatment, child care, data centers. Underwrite the
+**operation**, then the building, because the operation decides whether rent gets paid.
+
+- **Find the break-even unit rate.** Total annual cost (staff + operations + debt service + reserves) ÷
+  (beds or units × 365 × stabilized occupancy) = the rate per bed-day (or key-night) needed to break
+  even. Compare it with what payers actually pay. A plan whose break-even sits above the assumed rate has
+  an **operating gap** that must be funded by grants, philanthropy or a sponsor, every year.
+- **Staffing is the cost.** In care settings, labor is often 60–70% of operating cost and is set by
+  regulation (ratios per bed or per shift). Model staff from the licensing ratios, not from a $/bed
+  rule of thumb.
+- **Local cost inverts rankings.** The same 32-bed program can earn more than a million dollars a year in
+  a low-rent, low-wage market and almost nothing in New York City. Rank candidate cities on margin after
+  local rent and wages, not on need alone.
+- **Ramp-up is a real period.** Occupancy climbs over months while full staff is on payroll. Carry an
+  operating reserve for the ramp and pre-opening costs (hiring, training, licensing surveys).
+- **The license gates the asset.** No license, no revenue; and a license is often tied to the operator
+  and the specific building. See `healthcare-and-supportive-housing.md`.
+
+---
+
+## 12. Assumable mortgages — buying the debt with the house
+
+In a high-rate market, an **assumable** FHA, VA or USDA loan at a 2–3% rate is worth real money: the
+buyer takes over the seller's loan balance and rate and pays the rest in cash or a second loan.
+
+- **Value it as a rate spread.** Compare the payment on the assumed balance with the payment on a new
+  loan at today's rate; that monthly saving over the remaining term, discounted, is what the assumption
+  is worth.
+- **The equity gap is the catch.** Price minus loan balance is cash to close (or a second lien), often
+  $150k–$250k on a mid-priced house. A low rate on a small balance can be worth less than it looks.
+- **FHA** assumptions need full credit qualification and owner-occupancy. **VA** assumptions are open to
+  non-veterans, but the seller's VA entitlement stays tied up unless a veteran buyer substitutes theirs —
+  many sellers will not agree without substitution.
+- **Servicers are slow.** Plan on 60–90 days to close and build that into the contract.
+- **Check the HOA and the listing claims** against county parcel records; a rate quoted in a listing
+  and in a calculator can differ.
+
+---
+
+## 13. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| OBBBA provisions (bonus depreciation, OZ 2.0, LIHTC, 179D/45L sunset) | 2026-12-19 | 2027-06-30 |
+| Assumable-loan servicing times (60–90 days) | 2026-08-31 | 2027-06-30 |

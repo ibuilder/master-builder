@@ -18,6 +18,7 @@ actually accept, and what does the code make me touch?"**
 6. Building performance standards — the retrofit mandate
 7. Underwriting a reuse deal
 8. Universal vs local
+9. Dated facts
 
 ---
 
@@ -170,6 +171,13 @@ on an existing building or pay. Underwrite these as scheduled capital events wit
   archetype is **NYC Local Law 97**: emissions caps for most buildings over 25,000 sf, tightening in
   **2030**, with penalties of **$268 per metric ton CO₂e over the cap, annually**, plus late-filing
   penalties (~$0.50/sf/month) and severe penalties for false statements. Reporting is engineer-certified.
+  **Where it stands (late 2026):** the first reports (calendar 2024, due 31 Dec 2025) came back with
+  about 95% of filing buildings meeting the first-period limits, but only about **43% already meet the
+  2030 limits** on 2024 energy data (Urban Green Council), and the City expects roughly 15,000
+  buildings to need major capital work. Owners can also buy offset certificates through the City's
+  Affordable Housing Reinvestment Fund at the same $268/ton as the penalty. Deep retrofits take **two to
+  four years** to design, finance and build, so for a building over its 2030 limit **the decision
+  date is now**, not 2030 — and equipment at end of life is the cheapest moment to switch.
   Similar regimes run in Boston (BERDO), Washington DC, Denver, St. Louis, Colorado, Maryland, and
   Washington State.
 - **EU — EPBD recast and MEPS.** Member-state transposition landed around **May 2026**. **Minimum energy
@@ -220,3 +228,12 @@ accessibility obligations on alteration, heritage designation and consent, hazma
 specific building-performance standard and its caps, penalties and dates, and every incentive program.
 All of these move on short cycles — **web-search the current rule for the jurisdiction** before quoting
 a threshold, a penalty, or a credit.
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| LL97: ~95% met first-period limits; ~43% meet 2030 limits | 2026-09-25 | 2027-09-30 |
+| LL97 penalty and offset price $268/tCO2e | 2026-04-22 | 2027-12-31 |

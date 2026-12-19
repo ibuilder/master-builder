@@ -1,10 +1,10 @@
 # Master Builder — portable knowledge bundle
 
-> Reason like a master builder — one mind holding a whole built-asset project, from raw land through design, construction, handover, operations and disposition, anywhere on Earth.
+> Reason like a master builder: one mind holding a whole built-asset project, from raw land through design, construction, handover, operations and disposition, anywhere on Earth.
 
 This single file is the **complete Master Builder skill** — its reasoning protocol and full reference library — concatenated into one document so it can be used in **any** AI assistant, not just Claude. It is generated from the source at https://github.com/ibuilder/master-builder (MIT-licensed) — do not edit by hand; edit the source and rerun `scripts/build.py`.
 
-**Version 0.17.0** · Source of truth: https://github.com/ibuilder/master-builder
+**Version 1.0.0** · Source of truth: https://github.com/ibuilder/master-builder
 
 ---
 
@@ -23,18 +23,23 @@ The one behavior you lose versus the native Claude skill is *progressive disclos
 
 1. **The Master Builder Protocol** — the core reasoning method (from `SKILL.md`).
 2. **global-codes.md** — Any jurisdiction, code, permit, load, **fire/life-safety and egress, accessibility**, utility gates, or "is this allowed / how is it done in country X"
-3. **jurisdiction-dossiers.md** — **The localization procedure** for any place on Earth + a code-family router, four worked dossiers (UK, UAE, Australia, Canada), and a template
+3. **jurisdiction-dossiers.md** — **The localization procedure** for any place on Earth + a code-family router, worked dossiers (UK, UAE, Australia, Canada, **Arizona/Maricopa, New York State and NYC, New Jersey**), and a template
 4. **climate-building-science.md** — Climate → envelope and assemblies: vapour drive and drying, control layers, Köppen families, mixed climates, ground, durability, build window
 5. **development-lifecycle.md** — Site selection, feasibility, entitlements, due diligence, phase gates, stakeholders
 6. **real-estate-finance.md** — Pro formas, underwriting, returns, capital stack, construction loans, JV waterfalls
 7. **pro-forma-review.md** — Reviewing/critiquing/stress-testing an existing model or deal — model-integrity audit, "does this pencil", forensic reconciliation
-8. **construction-delivery.md** — Delivery methods, contracts, estimating, scheduling, **delay analysis and EOT claims**, procurement, construction admin, controls
-9. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
-10. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
-11. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
-12. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
-13. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
-14. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
+8. **construction-delivery.md** — Delivery methods, contracts, estimating, **tariff exposure**, scheduling, **delay analysis and EOT claims**, procurement, **buyout and scope exhibits, LNTP and procurement-only packages**, construction admin, controls
+9. **schedule-forensics.md** — Reviewing a CPM schedule — **rebuilding logic from a PDF print**, DCMA 14-point, the real critical path, Monte Carlo and hidden buffer, resource loading, **line-of-balance crossings**, marking up another party's schedule
+10. **industrial-tiltup.md** — Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells
+11. **site-logistics-safety.md** — Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check
+12. **risk-insurance.md** — Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing
+13. **mission-critical.md** — **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST
+14. **healthcare-and-supportive-housing.md** — **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks
+15. **adaptive-reuse.md** — Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards
+16. **digital-toolkit.md** — BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work
+17. **document-intelligence.md** — Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable**
+18. **sustainability-carbon.md** — Whole-life & embodied carbon, LCA/EPDs, green certification, CBAM/Buy Clean, transition risk, low-carbon materials, climate resilience/adaptation
+19. **build-doctrine.md** — How to design/architect/validate/ship a system or tool — source-of-truth, staged validation, safety rails, compliance-as-code
 
 ====================================================================================================
 
@@ -120,6 +125,9 @@ relevant steps and let the rest inform your framing.
    landlord play, and that reframing changes the comps, tenants, and buyers. → `references/development-lifecycle.md`
    *If a building already stands, the order inverts — the structure is the fixed constraint and the
    program must be fitted to it.* → `references/adaptive-reuse.md`
+   *If the use needs a license (treatment, care, supportive housing), the order inverts the other way — the
+   license gates the building.* → `references/healthcare-and-supportive-housing.md`; for data centers and
+   other power-first buildings → `references/mission-critical.md`
 3. **Feasibility & the money** — Does it pencil? Sources and uses, development budget, return
    metrics, and the capital stack are the spine every other decision hangs from. → `references/real-estate-finance.md`
 4. **Regulatory path** — Land use/zoning/planning first, then building code, fire, energy,
@@ -130,6 +138,8 @@ relevant steps and let the rest inform your framing.
 6. **Delivery strategy** — How to buy it, build it, sequence it, and control it: delivery method,
    contract form, estimate, schedule, procurement, long-leads. → `references/construction-delivery.md`;
    for getting reliable numbers *out of* the drawings, specs, and priced submittals → `references/document-intelligence.md`
+   for reviewing or rebuilding a schedule → `references/schedule-forensics.md`; for the site plan, cranes and
+   safety → `references/site-logistics-safety.md`
 7. **Risk** — Name the risks, then *allocate* them (to whoever can best control, price, *and* absorb
    each — via contract, insurance, bond, contingency, or design) and *mitigate* what remains. A risk
    nobody was assigned is carried by the owner by default. → `references/risk-insurance.md`
@@ -150,13 +160,18 @@ Load these as needed; don't dump them all. Each is written to be read on demand.
 | Read this | When the task involves |
 |---|---|
 | `references/global-codes.md` | Any jurisdiction, code, permit, load, **fire/life-safety and egress, accessibility**, utility gates, or "is this allowed / how is it done in country X" |
-| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, four worked dossiers (UK, UAE, Australia, Canada), and a template |
+| `references/jurisdiction-dossiers.md` | **The localization procedure** for any place on Earth + a code-family router, worked dossiers (UK, UAE, Australia, Canada, **Arizona/Maricopa, New York State and NYC, New Jersey**), and a template |
 | `references/climate-building-science.md` | Climate → envelope and assemblies: vapour drive and drying, control layers, Köppen families, mixed climates, ground, durability, build window |
 | `references/development-lifecycle.md` | Site selection, feasibility, entitlements, due diligence, phase gates, stakeholders |
 | `references/real-estate-finance.md` | Pro formas, underwriting, returns, capital stack, construction loans, JV waterfalls |
 | `references/pro-forma-review.md` | Reviewing/critiquing/stress-testing an existing model or deal — model-integrity audit, "does this pencil", forensic reconciliation |
-| `references/construction-delivery.md` | Delivery methods, contracts, estimating, scheduling, **delay analysis and EOT claims**, procurement, construction admin, controls |
+| `references/construction-delivery.md` | Delivery methods, contracts, estimating, **tariff exposure**, scheduling, **delay analysis and EOT claims**, procurement, **buyout and scope exhibits, LNTP and procurement-only packages**, construction admin, controls |
+| `references/schedule-forensics.md` | Reviewing a CPM schedule — **rebuilding logic from a PDF print**, DCMA 14-point, the real critical path, Monte Carlo and hidden buffer, resource loading, **line-of-balance crossings**, marking up another party's schedule |
+| `references/industrial-tiltup.md` | Warehouses, distribution and cross-dock buildings, **tilt-up** sequencing, casting plans, cranes and picks, bracing, joist/deck vs panelized roofs, docks, ESFR, powered shells |
+| `references/site-logistics-safety.md` | Phased **site logistics** plans, space checks, crane/lift plans and fall zones, **OSHA and State Plan citations**, heat, QA/QC hold points, the citation check |
 | `references/risk-insurance.md` | Risk registers and allocation, contract clauses that fight, insurance products, bonds/surety, insurability, contingency sizing |
+| `references/mission-critical.md` | **Data centers** and other facilities that cannot go down — power as the critical path, utility will-serve, redundancy (N+1, 2N, Tiers), air vs **liquid cooling**, long-lead gear, commissioning L1–L5 and IST |
+| `references/healthcare-and-supportive-housing.md` | **Licensed-use** real estate — treatment and detox, behavioral health, residential care, **supportive and recovery housing**; the license gates the building, ASAM levels, occupancy, payers and the operating gap, LIHTC and subsidy stacks |
 | `references/adaptive-reuse.md` | Existing buildings — conversion, renovation, retrofit; existing-building code paths, hazmat/structural DD, office-to-resi, building performance standards |
 | `references/digital-toolkit.md` | BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, digital twins, and the software to actually do the work |
 | `references/document-intelligence.md` | Trustworthy numbers from drawings, specs, COs and pay apps — takeoff, spec↔drawing cross-check, **missing-requirement gap analysis**, confidence by provenance, coverage-aware audit, and **whether AI-generated design output is buildable** |
@@ -216,6 +231,10 @@ whole project; it does not replace licensed judgment or a permit.
 - **The reference filenames in this skill are navigation, not citations.** `global-codes.md §2` tells
   *you* where to look; it means nothing to the user and reads as a leaked internal note. Cite the
   actual authority instead — the code section, the standard, the hazard map.
+- **Check every citation before it ships.** Any deliverable that cites a code section, regulation or
+  standard — especially safety rules — gets each citation opened at the source and confirmed (number,
+  requirement, conditions, jurisdiction) before it goes out, by an independent reviewer or sub-agent
+  where one is available. In practice this step finds errors in plans that otherwise look finished.
 - **A check you cannot verify is not a check.** If you sanity-test a figure, the test itself has to be
   right: carry the units through it and confirm the arithmetic lands in the same order of magnitude as
   the claim. A "sanity check" that is itself wrong by a factor of a thousand is worse than none — it
@@ -287,6 +306,9 @@ liability begins — and saying so plainly, without hedging away the useful anal
 - On any **carbon figure, carry the boundary, database, and standard** (e.g. "350 kgCO₂e/m², upfront A1–A5, RICS 2nd ed") — an unbounded number is marketing.
 - Prefer **open standards and interoperable formats** (IFC, ISO 19650) over proprietary lock-in.
 - When the built work would benefit from a tool the user has, or an open one, name it — see `digital-toolkit.md`.
+- **Read from the system of record first.** When a connected platform (Procore, ACC, CMiC, Constructable)
+  already holds the RFIs, budget or schedule, query it there and add what it lacks, rather than asking for
+  exports or rebuilding a parallel log (`digital-toolkit.md` §8).
 
 ====================================================================================================
 
@@ -311,6 +333,7 @@ Read this for any question touching codes, permits, loads, or "how is this done 
 5. Prescriptive vs performance compliance
 6. Method for an unfamiliar jurisdiction
 7. Editions change — verify
+8. Dated facts
 
 ---
 
@@ -387,10 +410,18 @@ know the *structure* of the rules even before you read them.
 The International Code Council publishes the I-Codes on a 3-year cycle. Current: **IBC 2024**
 (International Building Code), with companions IRC (residential), IFC (fire), IMC (mechanical), IPC
 (plumbing), IECC (energy), IEBC (existing buildings). The IBC references **ASCE/SEI 7-22** for loads
-and **ACI 318** (concrete), **AISC 360** (steel). The **2027 editions are in development** (Group B
-consensus votes in 2026), with the cycle weighted toward **carbon reduction and climate-resilient
-structural design** — expect embodied/operational carbon to move from voluntary toward code. ~48 US
-states adopt I-Codes with amendments; each state/city is its own AHJ. Also influential across parts of
+and **ACI 318** (concrete), **AISC 360** (steel). The **2024–2026 cycle is closed and the 2027
+I-Codes are finalized**; ICC published its key-updates summary in late 2026. Headline changes:
+**off-site and modular construction** brought into the IBC and IRC through the ICC/MBI 1200-series
+standards (which jurisdictions can adopt now, ahead of the 2027 books); **four-story apartment
+buildings with a single stair** under defined conditions; flood and wildfire resilience; provisions for
+**data centers and energy storage systems**; building water-management programs against Legionella in
+the IPC; and a seismic-retrofit mechanism in the IEBC/IRC. The IECC moved to continuous maintenance
+toward its own 2027 edition. **Publication is not adoption**: most states will run 2021 or 2024 editions
+for years (New Jersey adopted the 2024 I-Codes only in August 2026, New York State its 2024-based 2025
+Uniform Code in December 2025). **ASCE 7-28** is still in committee — **ASCE/SEI 7-22** remains the
+current loading standard, with 7-28 expected to add hazard data that accounts for future climate
+conditions. ~48 US states adopt I-Codes with amendments; each state/city is its own AHJ. Also influential across parts of
 the Middle East, Latin America, the Caribbean, and the Pacific.
 
 **Eurocodes (EU/EFTA/UK and adopters).**
@@ -508,12 +539,24 @@ performance case is the only way to make the project work.
 
 ## 7. Editions change — verify
 
-Codes move on cycles (I-Codes 3-yearly with the **2027 editions in development**; **NCC 2025** current;
+Codes move on cycles (I-Codes 3-yearly — the **2027 editions are finalized but barely adopted**;
+**ASCE 7-28** in committee; **NCC 2025** current;
 **second-generation Eurocodes** publishing 2027 / first generation withdrawn 2028; IS/GB periodically).
 Any value you recall may be a cycle out of date. For authoritative current figures — a specific load,
 an allowable area, an energy or **carbon** target, a setback — **web-search the exact edition and AHJ**
 rather than relying on memory, and tell the user the value must be confirmed against the adopted local
 code. For the fast-moving carbon and embodied-carbon layer, see `sustainability-carbon.md`.
+
+---
+
+## 8. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| 2027 I-Codes finalized; key changes listed in §3 | 2026-11-30 | 2027-06-30 |
+| ASCE 7-28 still in committee; 7-22 current | 2026-12-19 | 2027-06-30 |
+| NJ on 2024 I-Codes (adopted 2026-08-17, grace to 2027-02-17) | 2026-11-09 | 2027-03-01 |
+| NY State on 2025 Uniform Code (effective 2025-12-31) | 2026-12-19 | 2027-12-31 |
 
 ----------------------------------------------------------------------------------------------------
 
@@ -537,7 +580,10 @@ physics; this file is how you land somewhere new and assemble both into a govern
 4. Worked dossier — Dubai, UAE (*the AHJ depends on the plot*)
 5. Worked dossier — Australia (*published ≠ adopted*)
 6. Worked dossier — Canada (*a model code is not law*)
-7. Dossier template — for contributing a new jurisdiction
+7. Worked dossier — Arizona / Maricopa County, US (*the utility is the AHJ that sets the finish date*)
+8. Worked dossier — New York State and New York City, US (*two code systems, one map*)
+9. Worked dossier — New Jersey, US (*one statewide code, but two editions at once*)
+10. Dossier template — for contributing a new jurisdiction
 
 > **Everything specific below is provisional and decays fast.** Editions, fees, processing times, and
 > authority boundaries all move. Use this for *structure and the questions to ask*; **web-search the
@@ -740,7 +786,133 @@ north (`climate-building-science.md` §6).
 
 ---
 
-## 7. Dossier template — for contributing a new jurisdiction
+## 7. Worked dossier — Arizona / Maricopa County, US
+### *The lesson: the utility is the AHJ that sets the finish date*
+
+**Code family.** ICC, but **Arizona has no statewide building code for private buildings**: each city or
+county adopts its own I-Code edition with local amendments, so Phoenix, Glendale, Buckeye and the
+unincorporated county can differ. Find the adopted edition on the city's building-safety page for the
+exact parcel; do not assume the newest.
+
+**Land-use track.** City zoning and site-plan review; large industrial sites often need a preliminary
+and final site plan, a drainage report, and traffic studies, with retention required on site.
+
+**Technical track.** City building permit and inspections; a separate **Maricopa County Air Quality dust
+control permit** for any dust-generating operation that disturbs 0.10 acre (4,356 sf) or more, with
+trained dust-control staff on larger sites (Rule 310 basic training for 1–5 acre sites; a comprehensive-
+trained coordinator on larger ones). **ADEQ's AZPDES Construction General Permit** and a SWPPP for
+stormwater on one acre or more. **Arizona 811 (Blue Stake)** before any digging.
+
+**Utilities — the real gate.** An investor-owned utility (**APS**) and a public power provider (**SRP**) split the
+Phoenix metro, each with its own design process, standards and schedule. The utility's design
+(service count, transformer location, conduit routes) can differ from the engineer's drawings, and
+**permanent power is frequently the critical path** on industrial work. Get the utility's design early
+and coordinate the drawings to it. Water and sewer capacity letters from the city are a second gate.
+
+**Climate & hazards.** Hot desert (Köppen **BWh**). **Heat** shapes work hours, concrete placement and
+production; the **monsoon** (roughly June–September) brings dust storms, wind events and flash flooding
+that stop crane work and test temporary bracing. Caliche and expansive or collapsible soils drive
+geotechnical programs. Seismic demand is low in most of the metro.
+
+**Safety regime.** Arizona runs an **OSHA-approved State Plan (ADOSH)** for private employers — not
+federal OSHA (`site-logistics-safety.md` §5).
+
+**Licensure & commercial.** Contractors are licensed by the **Registrar of Contractors (ROC)** by
+classification. Arizona's **transaction privilege tax (TPT)** applies to prime contracting on a portion of
+gross receipts — carry it in the estimate. Arizona has prompt-pay statutes for private construction that
+set billing, approval and payment timelines and retention limits; read the current statute for the days
+and percentages.
+
+**The trap.** Treating power as a utility line item. On a 500,000 sf warehouse the zero-float path ran
+through the utility's design and transformer delivery, not the structure.
+
+**Verify.** The city's adopted code edition; the utility's current design and energization schedule; the
+dust permit category and training requirements; TPT rates for the city; ROC classification.
+
+---
+
+## 8. Worked dossier — New York State and New York City, US
+### *The lesson: two code systems, one map*
+
+**Code family.** Outside New York City, the **NYS Uniform Fire Prevention and Building Code** applies:
+the **2025 Uniform Code** (based on the 2024 I-Codes) and the 2025 Energy Code took effect **31 December
+2025**. **New York City writes its own Construction Codes** (the NYC Building Code and companions, based
+on but heavily amended from the I-Codes), and in December 2025 the City Council passed legislation for a
+**NYC Existing Building Code**. A site in Nassau County and a site in Queens are under different codes.
+
+**All-electric new buildings.** The state's All-Electric Buildings Act was to bar fossil-fuel equipment in
+most new buildings of seven stories or fewer from 1 January 2026, but in November 2025 the state agreed
+to **suspend implementation pending a federal appeal**. NYC's own Local Law 154 restricts fossil-fuel
+combustion in most new city buildings. Check the current status of both before designing systems.
+
+**Land-use track.** In NYC, zoning (the Zoning Resolution, amended by the 2024 "City of Yes" changes),
+and **ULURP** for rezonings and special permits, with community board review; landmarks review where
+designated. Outside the city, local zoning and SEQRA environmental review.
+
+**Technical track (NYC).** **DOB NOW** filings and permits; Site Safety Plans and licensed Site Safety
+Managers/Coordinators on larger jobs; **SST** training cards for workers; crane permits; FDNY for fire
+protection and alarm; special inspections; a Certificate of Occupancy (or TCO) at the end. DOB
+complaints, violations, stop-work orders and ECB/OATH hearings are public and worth monitoring weekly for
+your own lots — a DOB administrative problem can cost months.
+
+**Building performance.** **Local Law 97** carbon caps on most buildings over 25,000 sf, tightening in
+2030 (`adaptive-reuse.md` §6); facade inspections (FISP / Local Law 11); gas-piping inspections.
+
+**Health and licensed uses.** Treatment and residential programs need state agency approval (for
+addiction services, **OASAS**) before they open — the license gates the building
+(`healthcare-and-supportive-housing.md`).
+
+**Safety regime.** Federal OSHA for private employers (New York's State Plan covers public employees only),
+plus the city's site-safety layer.
+
+**Climate & hazards.** Humid continental to humid subtropical (Köppen **Dfa/Cfa**): mixed climate,
+freeze-thaw, coastal flood (use the current FEMA maps and the city's climate-resilience guidance), and
+wind for tall buildings.
+
+**The trap.** Using state code knowledge inside the five boroughs, or city practice on Long Island.
+
+**Verify.** Which code applies to the parcel; the all-electric status; DOB NOW requirements for the job
+type; whether the use needs a state license; LL97 coverage.
+
+---
+
+## 9. Worked dossier — New Jersey, US
+### *The lesson: one statewide code, but two editions at once*
+
+**Code family.** The **Uniform Construction Code (UCC)** is statewide and administered by the
+**Department of Community Affairs (DCA)**; local construction officials enforce it but do not write their
+own amendments. The **2024 I-Codes**, 2024 National Standard Plumbing Code and 2023 NEC were adopted
+effective **17 August 2026**, with a six-month **grace period to 17 February 2027**. During the grace
+period a design may follow either edition — pick one, name it on the drawings, and design the whole
+building to it. New Jersey's **Rehabilitation Subcode** governs work in existing buildings.
+
+**Land-use track.** Municipal planning and zoning boards (site plan, variances) under the Municipal Land
+Use Law, with county planning review; regional overlays — **Highlands**, **Pinelands**, the coastal zone
+(**CAFRA**) and the Meadowlands — each with its own authority.
+
+**Flood.** NJDEP's **REAL rules** (adopted 20 January 2026) replaced the old tidal design flood elevation
+with a **Climate-Adjusted Flood Elevation** (in tidal areas, FEMA's 100-year elevation plus four feet),
+created an **Inundation Risk Zone**, and expanded stormwater triggers to some reconstruction. A legacy
+window for older applications ran to 20 July 2026, with further transition guidance since; inland, the
+2023 Inland Flood Protection Rule already raised fluvial elevations. Check flood hazard area permits early
+on any site near water — the regulated floodplain is now larger than FEMA's.
+
+**Safety regime.** Federal OSHA for private employers (New Jersey's State Plan covers public employees
+only).
+
+**Licensure & commercial.** No general state license for commercial general contractors, but home
+improvement contractors and new-home builders register with the state; prevailing wage applies to public
+work and many subsidized projects.
+
+**The trap.** Assuming the newest code applies to a project already in design, or that FEMA's map defines
+the floodplain.
+
+**Verify.** The edition chosen during the grace period; NJDEP flood and wetlands jurisdiction for the
+site; regional overlay boundaries; municipal approvals and conditions.
+
+---
+
+## 10. Dossier template — for contributing a new jurisdiction
 
 Contributions welcome (see `CONTRIBUTING.md`). Keep dossiers short, structural, and honest about what
 must be verified — one that hard-codes fees and durations rots quickly; one that names the **authorities,
@@ -1181,6 +1353,10 @@ underwriting, return metrics, the capital stack, construction-loan mechanics, an
 7. Sensitivity, scenario, and the exit
 8. Common traps
 9. Tooling & the tokenization frontier
+10. US tax and incentive overlay (2026)
+11. Operating businesses inside buildings — per-bed and per-unit break-even
+12. Assumable mortgages — buying the debt with the house
+13. Dated facts
 
 Physics and money are the universal parts of building. The pro forma logic below travels to every
 country; only the tax treatment, currency, and market conventions change.
@@ -1347,6 +1523,88 @@ register (SPV/PPM obligations, broker-dealer exposure, token-layer sequencing) �
 securities, KYC/AML, and cross-border questions to qualified counsel. The technology does not change
 the securities law; it only changes the plumbing.
 
+---
+
+## 10. US tax and incentive overlay (2026)
+
+Tax law changes the after-tax return, and therefore what a buyer pays. The **One Big Beautiful Bill Act**
+(P.L. 119-21, signed 4 July 2025) reset the US overlay. Model these explicitly in any US deal, then route
+the specifics to a CPA — eligibility turns on dates, property classes and elections.
+
+- **100% bonus depreciation is back and permanent** for qualifying property acquired and placed in
+  service after 19 January 2025. A **cost segregation** study moves building components into 5-, 7- and
+  15-year classes so they qualify. Compare it against a 1031 exchange on short holds or low-basis assets:
+  immediate expensing can beat deferral.
+- **Qualified production property** — a new, temporary election lets manufacturers expense qualifying
+  *nonresidential real property* used in production. It changes the build-vs-lease math for industrial
+  users; confirm placed-in-service windows before relying on it.
+- **Opportunity Zones are permanent ("OZ 2.0").** States designate a new round of zones every ten years,
+  starting 1 July 2026, with a rolling five-year deferral, a 10% basis step-up (30% in rural zones), and
+  the 10-year exclusion retained. Check whether a site sits in a *current* tract, not a 2018 one.
+- **LIHTC expanded** — a larger 9% allocation and a lower bond-financing test for the 4% credit, which
+  brings more 4%/bond deals into feasibility. Pair it with operating subsidy for supportive housing
+  (see `healthcare-and-supportive-housing.md` §7).
+- **Green incentives curtailed.** **179D** (commercial efficiency deduction) ends for construction
+  beginning after 30 June 2026 and **45L** (new energy-efficient homes) for homes acquired after that
+  date; 48E solar and wind credits phase down on placed-in-service deadlines. Do not carry them in a pro
+  forma for a project that has not started.
+- **QBI deduction (199A) made permanent**, and the business-interest limit returns to an EBITDA basis,
+  which helps leveraged developers.
+
+The lesson for the model: put tax in its own block, dated, with each assumption tagged to the statute
+and its sunset. A tax benefit that depends on a start date is a schedule risk.
+
+---
+
+## 11. Operating businesses inside buildings — per-bed and per-unit break-even
+
+Some real estate earns nothing unless a licensed or staffed business runs inside it: hotels, senior
+living, behavioral health, detox and residential treatment, child care, data centers. Underwrite the
+**operation**, then the building, because the operation decides whether rent gets paid.
+
+- **Find the break-even unit rate.** Total annual cost (staff + operations + debt service + reserves) ÷
+  (beds or units × 365 × stabilized occupancy) = the rate per bed-day (or key-night) needed to break
+  even. Compare it with what payers actually pay. A plan whose break-even sits above the assumed rate has
+  an **operating gap** that must be funded by grants, philanthropy or a sponsor, every year.
+- **Staffing is the cost.** In care settings, labor is often 60–70% of operating cost and is set by
+  regulation (ratios per bed or per shift). Model staff from the licensing ratios, not from a $/bed
+  rule of thumb.
+- **Local cost inverts rankings.** The same 32-bed program can earn more than a million dollars a year in
+  a low-rent, low-wage market and almost nothing in New York City. Rank candidate cities on margin after
+  local rent and wages, not on need alone.
+- **Ramp-up is a real period.** Occupancy climbs over months while full staff is on payroll. Carry an
+  operating reserve for the ramp and pre-opening costs (hiring, training, licensing surveys).
+- **The license gates the asset.** No license, no revenue; and a license is often tied to the operator
+  and the specific building. See `healthcare-and-supportive-housing.md`.
+
+---
+
+## 12. Assumable mortgages — buying the debt with the house
+
+In a high-rate market, an **assumable** FHA, VA or USDA loan at a 2–3% rate is worth real money: the
+buyer takes over the seller's loan balance and rate and pays the rest in cash or a second loan.
+
+- **Value it as a rate spread.** Compare the payment on the assumed balance with the payment on a new
+  loan at today's rate; that monthly saving over the remaining term, discounted, is what the assumption
+  is worth.
+- **The equity gap is the catch.** Price minus loan balance is cash to close (or a second lien), often
+  $150k–$250k on a mid-priced house. A low rate on a small balance can be worth less than it looks.
+- **FHA** assumptions need full credit qualification and owner-occupancy. **VA** assumptions are open to
+  non-veterans, but the seller's VA entitlement stays tied up unless a veteran buyer substitutes theirs —
+  many sellers will not agree without substitution.
+- **Servicers are slow.** Plan on 60–90 days to close and build that into the contract.
+- **Check the HOA and the listing claims** against county parcel records; a rate quoted in a listing
+  and in a calculator can differ.
+
+---
+
+## 13. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| OBBBA provisions (bonus depreciation, OZ 2.0, LIHTC, 179D/45L sunset) | 2026-12-19 | 2027-06-30 |
+| Assumable-loan servicing times (60–90 days) | 2026-08-31 | 2027-06-30 |
+
 ----------------------------------------------------------------------------------------------------
 
 <!-- reference: pro-forma-review.md -->
@@ -1487,6 +1745,7 @@ selection, contracts, estimating, scheduling, procurement, and construction admi
 6. Construction administration & controls
 7. Quality, safety, and non-conformance
 8. Tooling
+9. Dated facts
 
 ---
 
@@ -1559,24 +1818,36 @@ MEP intensity, finishes level, schedule (acceleration costs money; so does carry
 design maturity and risk. State currency + date on every number.
 
 > **The 2025–26 escalation environment is a live driver, not a background assumption.** US **Section 232
-> tariffs of ~50% on steel, aluminium, and copper** (derivatives ~25%) pushed steel mill products up
-> ~20% and aluminium ~33% year-over-year into early 2026, with pressure sustained by data-centre,
-> electrification and advanced-manufacturing demand.
+> tariffs of 50% on steel and aluminium (June 2025) and on the copper content of many products (August
+> 2025)** remain in force with only limited exceptions; a February 2026 Supreme Court ruling struck down
+> other tariffs but did not reach these. The BLS producer price index for **inputs to new nonresidential
+> construction rose 11.9% from September 2025 to September 2026** — the largest 12-month rise in four
+> years — led by metals, diesel and freight, and AGC members report steel *availability*, not just price,
+> as a problem. Products with embedded steel move too: precast concrete rose 10.5% over the same year.
 >
-> **Name the index, and check it yourself — the published indices disagree, materially.** As of
-> **Q1 2026**, Mortenson's nonresidential index ran **+1.69% on the quarter and +6.77% year-over-year**
-> (materials +7.0%, trade-partner work +6.6%), while Turner's was **+1.3% on the quarter and +3.1%
-> against the 2025 average** — a spread wide enough to change a go/no-go on a long programme. They
-> differ by basket, geography, and whether they track bid prices or input costs. So **"construction
-> escalation is X%" is not a fact until you say whose index, which quarter, and which market**; pick the
-> index that matches your project type and location, quote it with its date, and re-check it at estimate
-> time rather than carrying a number forward. Treat metals, and anything
-> imported, as volatile: get **firm quotes with expiry dates**, negotiate **price-escalation / material-cost
-> clauses** (who carries the tariff and commodity risk — the allocation question, and the clauses that
-> settle it, are in `risk-insurance.md` §3), buy out and lock long-leads early, and carry
-> escalation explicitly rather than burying it. In the EU, **CBAM** now adds a carbon cost to imported
-> steel/cement/aluminium (see `sustainability-carbon.md`). Confirm current tariff and commodity levels at
-> estimate time — they move on policy, not on cycles.
+> **Name the index, and check it yourself — the published indices disagree, materially.** Bid-price
+> indices (what owners pay) run well below input-cost indices (what contractors pay), because
+> contractors have been absorbing part of the rise outside the data-centre market. In **Q3 2026**
+> Mortenson's nonresidential index rose **+1.58% on the quarter and +5.60% year over year**, against the
+> 11.9% input-cost figure above. In Q1 2026 Mortenson (+6.77% y/y) and Turner (+3.1% against the 2025
+> average) differed by more than 2× — different baskets, geographies, and bid-price-vs-input-cost bases.
+> So **"construction escalation is X%" is not a fact until you say whose index, which quarter, and which
+> market**; pick the index that matches your project type and location, quote it with its date, and
+> re-check it at estimate time rather than carrying a number forward.
+>
+> **Tariff-exposure check (run it on every estimate).** List the scopes whose cost is mostly metal —
+> structural steel, joists and deck, rebar and embeds, metal panels, curtain wall, electrical gear,
+> conductors and busway, ductwork, precast — and for each one: (1) its share of hard cost, (2) whether the
+> price is firm, and until when, (3) who carries an increase under the contract, and (4) whether a
+> **procurement-only early release** (buy the material now, erect later) is worth its carrying cost. On
+> a tilt-up warehouse the joists, deck and columns alone can be a third of the shell cost, which is why
+> an early material lock-in letter to the steel supplier is a normal preconstruction move (see
+> "Buyout and scope exhibits" below). Treat metals, and anything imported, as volatile: get **firm quotes
+> with expiry dates**, negotiate **price-escalation / material-cost clauses** (who carries the tariff and
+> commodity risk — the allocation question, and the clauses that settle it, are in `risk-insurance.md`
+> §3), buy out and lock long-leads early, and carry escalation explicitly rather than burying it. In the
+> EU, **CBAM** now adds a carbon cost to imported steel/cement/aluminium (see `sustainability-carbon.md`).
+> Confirm current tariff and commodity levels at estimate time — they move on policy, not on cycles.
 
 ---
 
@@ -1597,6 +1868,9 @@ design maturity and risk. State currency + date on every number.
   **long-lead expediting log** and release these early — often before CDs are complete. (This is a
   deliverable Matt has produced on live projects.)
 
+
+For reviewing, rebuilding, health-checking, resource-loading or marking up a schedule — especially a PDF
+print with no native file — see `schedule-forensics.md`.
 
 ### Delay analysis — how you prove it, not just assert it
 
@@ -1650,13 +1924,73 @@ updated CPM throughout, not a baseline you stopped maintaining at month three.
 ## 5. Procurement, supply chain, and prefab/DfMA
 
 - **Buy-out** — converting the estimate into awarded subcontracts and POs; scope-gap analysis is
-  where budgets are won or lost.
+  where budgets are won or lost. The method is below.
+- **Equipment-driven projects** — where the building houses a machine (automated storage and
+  retrieval, a vehicle-vending tower, sortation, process equipment), the **equipment vendor's
+  selection, design and commissioning** usually drive the critical path, not the structure or the
+  envelope. Select the vendor first and let its interface drawings set the structure.
+- **Phasing on a live operating site** — expansions and reconditioning work on a site that must keep
+  running (an auction lot, a distribution yard, a hospital campus) are planned around **displaced
+  capacity**: how many spaces, doors or beds each phase takes out of service and for how long. Model the
+  phases on a drawing with a capacity ledger, and agree the peak displacement with the operator before
+  pricing.
 - **Prefabrication / modular / DfMA (Design for Manufacture and Assembly)** — move work off the
   critical path and into a controlled factory: volumetric modules, panelized façades, MEP racks,
   bathroom pods. Trades speed, quality, and site-labor risk for early design lock and transport/
   logistics constraints. Increasingly essential where site labor is scarce or expensive.
 - **Global supply chain** — lead times, tariffs, currency, and logistics belong in the schedule and
   the estimate, not as an afterthought — especially for cross-border projects.
+
+### Buyout and scope exhibits — where the budget is actually won
+
+A subcontract is only as good as its **scope exhibit**: the attachment that says what the price
+includes. Most change orders on a well-run job trace back to a gap or an overlap between two exhibits,
+not to the drawings. Build every exhibit from the same skeleton so gaps show up as empty sections:
+
+1. **Intent and scope summary** — one paragraph a superintendent can read in the field.
+2. **General requirements** — the project-wide clauses every trade carries (site rules, safety, dust and
+   stormwater, hours, cleanup, coordination, as-builts). Write them **once** and attach to every package.
+3. **Inclusions**, by spec section and drawing sheet.
+4. **Over-and-above items** — work the sub prices separately because quantity is unknown.
+5. **Exclusions** — every one of them is someone else's inclusion. Track it to the package that picks it up.
+6. **Clarifications, allowances, unit prices, alternates.**
+7. **Schedule** — the activities and durations the sub is held to, taken from the CPM, not invented.
+8. **Safety, closeout, attachments, and a price recap** that ties to the bid tab.
+
+**The scope-gap matrix.** Lay every package's inclusions and exclusions against the CSI divisions and
+the drawing list in one grid. A cell nobody owns is a future change order; a cell two packages own is a
+duplicate you are paying for. Classic orphans: firestopping at another trade's penetrations,
+dowel baskets and slab leave-outs, dock-leveller pits, retention-basin excavation, temporary power and
+water, and the hand-off between site utilities and building utilities at the 5-ft line. When the gap is
+the **design's** fault (the scope is not on any drawing), it becomes a **buyout-gap RFI**, not a
+buyout negotiation.
+
+**Early-release mechanics (LNTP and procurement-only packages).** When the owner issues a **limited
+notice to proceed** before the GMP, release only what protects the schedule or the price: survey and
+layout, mass grading and site prep, SWPPP, and **procurement-only** packages for long-lead or
+tariff-exposed material (joists, deck, columns, electrical gear) that **explicitly exclude erection**.
+A procurement-only exhibit says what is bought (and stored, insured, delivered) and what is not
+(installation, miscellaneous steel, field work). Follow it with a short **price lock-in letter** to the
+supplier on the day the release is signed. Every early release is capped by the LNTP amount, so tie
+each one to the LNTP line it draws against.
+
+**Partial awards.** When the owner buys only part of a bidder's scope, rewrite the exhibit to the awarded
+items alone and remove the allowances and contingency references that belonged to the withdrawn
+portion. A partial award that still carries the full exhibit invites the sub to claim the rest later.
+
+**Bid leveling.** Normalize every bid to the same scope before comparing numbers: add the exclusions back
+at your own estimate, strip the extras, and only then rank. The low number on the bid tab is often not
+the low bid.
+
+**Carry one price on a change item.** When several subs price a change, the cost record (PCI / PCO /
+change event) carries the **selected** bidder's number only; the others go in a reference folder as
+backup. Two numbers on one record will be read as the higher one.
+
+**Owner- and design-furnished register.** Before buyout closes, list everything the owner, the design
+team or a utility must deliver for the work to proceed — utility designs and service letters, owner-
+furnished equipment, special inspections, geotechnical confirmations, permits held by the owner — each
+with its contract reference, a **need-by date tied to the CPM activity it feeds**, and the impact if
+late. This register is the contractor's best evidence in a later delay claim (§4).
 
 ---
 
@@ -1706,6 +2040,9 @@ work, not just describe it.
 - **Non-Conformance Reports (NCRs)** and formal notices — document defective/nonconforming work,
   the disposition (rework/repair/accept-by-concession), and prevention. A paper trail that protects
   the project.
+- **Logistics and safety planning** — phased site plans, crane and lift plans, fall zones, OSHA and State
+  Plan citations, heat, and QA/QC hold points: `site-logistics-safety.md`. For warehouse and tilt-up
+  sequencing: `industrial-tiltup.md`.
 - **Safety** — the non-negotiable. OSHA (US, incl. OSHA 30), CDM Regulations (UK), local equivalents.
   Safety is a leading indicator of a well-run job; a chaotic site is an unsafe site and usually a
   late one. Design for safety and constructability, plan the high-risk sequences, and never let
@@ -1727,6 +2064,586 @@ already built:
   their APIs.
 
 Match the tool to the control it serves, and keep the data in open formats so it survives the project.
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| Section 232 tariffs: 50% steel, aluminium, copper content | 2026-10-15 | 2027-03-31 |
+| PPI inputs to new nonresidential construction +11.9% y/y (Sep 2026) | 2026-10-15 | 2027-03-31 |
+| Mortenson nonresidential index Q3 2026: +1.58% q/q, +5.60% y/y | 2026-12-19 | 2027-03-31 |
+| Large power transformers 2–4 year lead times | 2026-07-31 | 2027-06-30 |
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: schedule-forensics.md -->
+
+# Schedule Forensics — reading, testing and repairing a CPM schedule
+
+A schedule is an argument about the future, and most of the ones a builder receives are PDFs. Read this
+when you are handed a schedule to review, mark up, re-sequence, resource-load, or defend — especially a
+**printout with no native file**, which is the normal case in preconstruction and in owner review.
+
+The rule that governs everything below: **a schedule's finish date is a claim, not a fact, until you have
+tested its logic, its float, and its resources.** Most schedules are late on the day they are issued; the
+job is to find out by how much and why, before the field does.
+
+## Contents
+1. What you can and cannot know from a printout
+2. Rebuilding the logic from a print
+3. The health check (DCMA 14-point)
+4. Where the critical path really runs
+5. Probability, not a date — Monte Carlo and hidden buffer
+6. Resources — crews, crossings, and line-of-balance
+7. Logic fix, crew fix, or no fix — triage
+8. Marking up someone else's schedule
+9. Tooling
+10. Universal vs local
+
+---
+
+## 1. What you can and cannot know from a printout
+
+A P6 or MS Project PDF shows activity IDs, names, durations, start and finish dates, and sometimes total
+float and a bar chart. It usually does **not** show relationships, lags, calendars, constraints, or
+resource assignments. Say this up front in every review:
+
+- **Knowable from the print:** sequence by date, durations, milestone dates, apparent critical path (if
+  float is printed), gaps and overlaps between activities, calendar shape (from duration vs elapsed days).
+- **Inferable, with stated confidence:** relationships and lags (from date arithmetic, §2), the working
+  calendar and holidays (from durations that span weekends), likely constraints (dates that do not move
+  with their predecessors).
+- **Not knowable without the native file (.XER/.XML/.MPP):** true total float, relationship types where
+  dates are ambiguous, resource loading, and anything driven by a constraint you cannot see. **Never report
+  float as verified from a print.** Ask for the native file; say what changes if you get it.
+
+Reading a print is a layout problem as much as a parsing one: column positions differ between exports,
+rotated landscape pages need their coordinates transformed before columns line up, and wrapped activity
+names split across lines. Parse by column position and check a sample by eye before trusting the rest.
+
+---
+
+## 2. Rebuilding the logic from a print
+
+When there are no relationships, reconstruct a defensible network from the dates:
+
+1. **Build the calendar first.** Find the work-week (5- or 6-day) and holidays that make every printed
+   duration reproduce exactly from its start and finish. If one calendar does not fit every activity,
+   there are several calendars (weather-sensitive sitework often has its own) — find them.
+2. **Infer finish-to-start ties.** For each activity, the most likely predecessor finishes on the working
+   day before it starts, within the same area or trade flow. Where several candidates fit, prefer the one
+   in the same physical area and the same trade sequence.
+3. **Infer lags and start-to-start ties** where an activity starts while another is still running —
+   typical in repetitive work (slab pours following each other by area, roofing following deck).
+4. **Flag what does not fit.** An activity whose start is not explained by any predecessor is either
+   constrained, waiting on something off-schedule (a permit, a utility, an owner decision), or simply
+   floating. Each one is a question for the scheduler, and often a hidden risk.
+5. **Run the network** (forward and backward pass) and check that it reproduces the printed dates. Where
+   it does not, the difference *is* the finding — usually a hidden lag, buffer, or constraint.
+
+State the reconstruction's confidence in the deliverable. A rebuilt network is evidence of how the
+schedule behaves, not a substitute for the native file.
+
+---
+
+## 3. The health check (DCMA 14-point)
+
+The US Defense Contract Management Agency's 14-point assessment is the common checklist for schedule
+quality. Use it as a screen, not a grade — a schedule can pass every point and still be wrong about the
+work. Thresholds below are the customary DCMA ones; a contract may set its own.
+
+| # | Check | Customary threshold |
+|---|---|---|
+| 1 | Logic — activities missing a predecessor or successor | ≤ 5% |
+| 2 | Leads (negative lags) | 0 |
+| 3 | Lags | ≤ 5% of relationships |
+| 4 | Relationship types — finish-to-start share | ≥ 90% FS |
+| 5 | Hard constraints | ≤ 5% |
+| 6 | High float (> 44 working days) | ≤ 5% |
+| 7 | Negative float | 0 |
+| 8 | High duration (> 44 working days) | ≤ 5% |
+| 9 | Invalid dates (actuals in the future, forecasts in the past) | 0 |
+| 10 | Resources assigned | as the contract requires |
+| 11 | Missed tasks (finished late vs baseline) | ≤ 5% |
+| 12 | Critical path test (a delay on the path moves the finish) | must pass |
+| 13 | Critical Path Length Index (CPLI) | ≥ 0.95 |
+| 14 | Baseline Execution Index (BEI) | ≥ 0.95 |
+
+Points 11, 13 and 14 need a baseline and updates; on a preliminary schedule, report them as not
+applicable rather than passing them.
+
+---
+
+## 4. Where the critical path really runs
+
+The printed critical path is often not the real one. Check these before agreeing with it:
+
+- **Utilities and power.** On industrial, data-center and other power-heavy work, the path frequently runs
+  through **permanent power** — the utility's design, the transformer and switchgear order, energization —
+  not through structure. A building that is dried in but has no permanent power cannot be tested,
+  inspected for life safety, or occupied.
+- **Life-safety acceptance.** Fire alarm, sprinkler and fire-pump acceptance tests, emergency power, and
+  the inspections that lead to a certificate of occupancy are discrete activities with their own
+  durations and inspectors. A schedule that shows one "final inspections" bar is hiding a path.
+- **Procurement.** Submittal → approval → fabrication → delivery chains for long-lead items. A bar that
+  says "steel delivery" with no submittal predecessor is optimistic by the review cycle.
+- **Equipment vendors.** Where the building houses a machine (automated storage, sortation, process),
+  vendor selection and commissioning usually drive the finish.
+- **Weather.** Sitework, tilt-up casting, roofing and paving need a weather allowance. Model it as a
+  **named activity** (e.g. "weather allowance — 5 days") on the weather-sensitive chain, not as padding
+  scattered into durations, so it can be tracked and released.
+
+---
+
+## 5. Probability, not a date — Monte Carlo and hidden buffer
+
+A deterministic CPM gives one finish date. Give the owner the probability behind it.
+
+- **Monte Carlo.** Assign three-point durations (optimistic / most likely / pessimistic) to the activities
+  that matter, run a few thousand iterations, and report the finish as percentiles: P50, P80, P90. A
+  printed finish that comes out near **P01–P10** means the schedule is a best case presented as a plan.
+- **Hidden buffer.** When rebuilt logic finishes earlier than the printed dates, the difference is buffer
+  someone has hidden in start dates or lags. It is not bad to have buffer; it is bad to hide it, because
+  nobody can manage what they cannot see. Pull it out into a **named project buffer** at the end of the
+  chain, sized from the Monte Carlo (e.g. the gap between P50 and P80), and own it explicitly.
+- **Merge bias.** Where several paths converge on one milestone, the chance that *all* arrive on time is
+  lower than any one alone. Converging paths are where probabilistic finishes slip furthest from the
+  deterministic date.
+
+---
+
+## 6. Resources — crews, crossings, and line-of-balance
+
+A logic-correct schedule can still be impossible to staff. Resource-load the field activities before
+calling a schedule buildable.
+
+- **Crew assignment.** Match each activity to the subcontractor that will do it (the buyout log tells
+  you who was awarded what) and to a crew count. Check total crew-days against the subcontract value as a
+  sanity test: a $1M scope finished in three days by two crews is wrong somewhere.
+- **Line-of-balance (flowline).** On repetitive work — building areas, floors, slab sections, panel lines
+  — plot each trade as a line moving through locations over time. **Lines that cross are conflicts**: a
+  following trade overtaking the one it depends on. Lines that converge show stacking (two trades in one
+  area); steep lines show trades outrunning their crews.
+- **Physical dependencies the logic misses.** The classic one on tilt-up work: panel forming on a slab
+  section must wait for that section to **cure** to the strength the casting and crane travel need. A
+  schedule where forming reaches the last slab section a day after it is poured has a crossing the logic
+  never showed. Concrete cure, coating cure, inspection hold points and crane relocations are all time
+  that belongs between activities.
+- **Split crews.** A sub shown on several activities at once (deck erection, canopies and stairs together;
+  a door crew across three building faces) either has several crews — confirm it — or the schedule is
+  stacked. Count crews per sub per week and compare with what they say they can field.
+
+---
+
+## 7. Logic fix, crew fix, or no fix — triage
+
+Not every finding is a schedule change. Sort them before proposing edits:
+
+| Finding | Usually fixed by |
+|---|---|
+| Wrong sequence, missing tie, cure or inspection time missing | **Logic change** — add or move a relationship or lag |
+| Two activities for one crew at once, with float available | **Resource levelling** — assign resources and level, no logic change |
+| Two activities for one crew at once, on zero float | **Second crew** or a real re-sequence; price it |
+| A risk that is not time (quality, safety, coordination) | **No schedule change** — put it in the risk register or a hold point |
+| Optimistic duration | **Duration change** with a basis (production rate × quantity) |
+
+Every proposed change carries a reason, the milestone it protects, and whether it moves the finish. A
+markup that holds every contract milestone with no negative float is the goal; say plainly when that is
+impossible without a second crew or a concession.
+
+---
+
+## 8. Marking up someone else's schedule
+
+When the deliverable is a markup of another party's schedule (a GC reviewing its own preliminary, an
+owner's rep reviewing a contractor's baseline):
+
+- Mark directly on their pages, in their activity IDs, with a legend: revised, added, milestone held,
+  unresolved. A separate schedule nobody recognizes will not be adopted.
+- Keep a change table: activity, change, reason, effect on the finish, and a decision column for the
+  scheduler. Import-ready task lists (CSV for P6 or MS Project) save them retyping.
+- Report what you could not verify (float, calendars, constraints) on the cover, not in an appendix.
+
+---
+
+## 9. Tooling
+
+- **Native-schedule tools:** Oracle Primavera P6, Microsoft Project, Asta; read **.XER/.XML** whenever you
+  can get it — it holds the relationships, calendars and resources a print loses.
+- **Open engines:** a CPM forward/backward pass, DCMA checks and Monte Carlo are a few hundred lines of
+  code; the **Massing** platform's schedule engine (CPM, schedule health, Monte Carlo risk) and the
+  **massingplan** library (health checks, resource overlap and levelling) do this on reconstructed or
+  imported networks. Use a deterministic engine for the arithmetic and keep the judgment for the findings.
+- **PDF extraction:** text extraction with layout preserved, or word coordinates with page rotation
+  handled, then column bands found by inspection.
+
+For delay entitlement and the forensic method families once a project is late, see
+`construction-delivery.md` §4.
+
+---
+
+## 10. Universal vs local
+
+CPM, float, DCMA checks, Monte Carlo and line-of-balance are universal. What is local: the working
+calendar (holidays, weather seasons, permitted work hours and noise rules), what the contract requires
+in a baseline and updates (and who owns float), and the inspections and utility steps that sit on the
+path. Ask for the contract's scheduling specification before grading a schedule against anything.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: industrial-tiltup.md -->
+
+# Industrial & Tilt-Up — big-box warehouses, distribution and cross-dock buildings
+
+The single most-built building type in North America for a decade: a large rectangle of tilt-up concrete
+walls, a steel joist roof, a 7–8 inch slab, and a hundred dock doors. Read this for any warehouse,
+distribution center, cross-dock, light-industrial or shell building — and for the "powered shell" that a
+data center or manufacturer fits out later.
+
+These buildings look simple and are not forgiving. Margins are thin, the schedule is short, and almost
+everything is on the critical path at some point. The master builder's job is to see the **sequence** —
+slab, panels, steel, roof, dry-in, power — as one machine, and to buy the long-lead parts of it early.
+
+## Contents
+1. The building, in numbers that drive everything
+2. The sequence — slab first, then the walls come off it
+3. Casting plans — single-layer vs double-stacked
+4. Cranes and picks
+5. Bracing and the open-building period
+6. The roof — joists and deck, or panelized
+7. Inside the shell — docks, fire protection, power
+8. Early procurement and the price of steel
+9. Where these jobs go wrong
+10. Universal vs local
+
+---
+
+## 1. The building, in numbers that drive everything
+
+Get these from the drawings first; every later decision depends on them.
+
+- **Footprint and clear height.** A 950 × 500 ft building is about 475,000 sf; clear height (often
+  36–40 ft) sets panel height, column length and sprinkler design.
+- **Panel count, sizes and weights.** Panel length × height × thickness × concrete density gives weight.
+  The heaviest panel sets the crane; the count sets the erection duration.
+- **Column grid and bay size.** Sets joist and girder spans, and how many columns stand inside.
+- **Dock configuration.** Cross-dock (doors on two long sides) or rear-load; number of dock doors,
+  levelers and drive-in ramps. Each door is an opening in a panel and a pit in the slab.
+- **Slab design.** Thickness, joint layout, dowel baskets, any leave-out strips, and flatness/levelness
+  (FF/FL) targets that drive finishing method and racking.
+- **Site.** Truck courts, trailer parking, retention, utility services — often half the cost of the job
+  is outside the building line.
+
+---
+
+## 2. The sequence — slab first, then the walls come off it
+
+The tilt-up sequence turns the floor slab into the casting bed:
+
+1. Site prep, pad, underground utilities, footings.
+2. **Slab on grade** poured in sections, leaving **leave-out strips** at the perimeter where the crane
+   travels and panels are cast or set.
+3. **Panel forming, rebar, embeds and inserts** on the slab, with a bond breaker.
+4. **Panel pours**; cure to the lifting strength specified by the lift engineer.
+5. **Erection** with a crawler crane: lift, set on footings, brace.
+6. **Steel columns, joist girders, joists and deck** (or panelized roof units) to tie the panels together.
+7. **Roofing and dry-in**, then pour the leave-outs, then interiors, fire protection, power.
+
+The dependencies that bite are physical, not paper: casting cannot start on a slab section until it has
+cured enough to work and travel on; erection cannot start until panels reach lifting strength; braces
+cannot come out until the roof diaphragm is complete. Put each of those cure and hold times on the
+schedule as real durations (see `schedule-forensics.md` §6).
+
+---
+
+## 3. Casting plans — single-layer vs double-stacked
+
+Where panels are cast decides how much slab you need, how far the crane reaches, and how long casting
+takes.
+
+- **Single-layer casting.** Each panel cast flat on the slab next to where it will stand. Simple, but on
+  a large building the slab may not have room for every panel, and casting waits for slab sections to
+  cure in sequence.
+- **Double-stacked casting.** A second panel cast on top of the first (with bond breaker between), halving
+  the slab area needed. It lets casting start on fewer slab sections, frees floor area for other work, and
+  can shorten the casting period — at the cost of a second cure cycle on each stack, careful embed and
+  insert placement, and lifting the top panel first. On large buildings with a tight casting area it is
+  often the faster option.
+- **Waste slabs.** Temporary casting slabs outside the building line (at corners or leave-outs) for panels
+  the interior slab cannot hold. Price them; they are demolished afterwards.
+
+Plan it on a drawing: every panel's casting position, its stack, and its pick and set positions. A casting
+plan is an optimization (minimize crane moves and reach while every panel fits) — treat it as one rather
+than hand-drawing it.
+
+---
+
+## 4. Cranes and picks
+
+- **Crane selection** comes from the heaviest panel at the longest radius it must be picked and set from,
+  read against the crane's **load chart** for the chosen configuration (boom, counterweight). Large
+  crawlers (for example 300-ton class lattice-boom crawlers) are common on big panels.
+- **Pick sequence.** Every panel has a pick radius (crane to panel's center of gravity on the slab) and a
+  set radius (crane to final position). Sequence the picks so the crane walks the building once, usually
+  walking in through one opening and out through a leave-out.
+- **Crane mats and travel paths.** The crane travels on the slab or on prepared ground with mats. Slab
+  strength at that age, mat layout over joints, and proof-rolling of exterior pads are hold points.
+- **Assembly and disassembly room.** A large crawler needs a long clear strip to assemble its boom. Find it
+  on the logistics plan before mobilization, not on the day.
+- **The lift engineer.** Insert layout, rigging, panel stresses during lift, and the lifting strength are
+  the accessory supplier's or lift engineer's design. Use their numbers; never set them yourself.
+
+---
+
+## 5. Bracing and the open-building period
+
+Between erection and roof completion, the panels stand on temporary braces anchored to the slab. That
+period is the highest-risk window on the job.
+
+- Brace design, spacing and anchor embedment come from the brace engineer; inspect every brace daily and
+  after high wind.
+- Know the **wind speed limit** the brace design assumes, and have a plan for monsoon and storm warnings.
+- Do not remove braces until the structural engineer confirms the roof diaphragm and connections are
+  complete.
+- Keep people out of panel fall zones during erection and bracing (see `site-logistics-safety.md`).
+
+---
+
+## 6. The roof — joists and deck, or panelized
+
+- **Stick-built steel.** Joist girders on columns, joists, then metal deck welded or screwed in place, all
+  at height. Ironworker-led; deck installers work at roof height through the whole roof area.
+- **Panelized all-steel.** Joists and deck pre-assembled into large units on the ground (on jigs), then
+  lifted as units between girders. Moves much of the work and the fall exposure to the ground; needs jig
+  space, a crane cycle per unit, and attention to how pre-assembled joist panels are attached
+  (OSHA 1926.757 covers erection of open-web steel joists, including pre-assembled panels).
+- **Hybrid wood panelized.** Glulam or steel girders with wood purlins and OSB sheathing built as panels —
+  common in the western US. Carpenter-led rather than ironworker-led, with different fire, diaphragm and
+  insurance implications.
+
+The choice changes crew type, crane time, fall exposure and schedule; compare them on all four, not on
+material cost alone.
+
+---
+
+## 7. Inside the shell — docks, fire protection, power
+
+- **Dock package.** Overhead doors, levelers (and their pits in the slab), seals and bumpers, drive-in
+  ramps. Leveler pits and dowelling around them are frequent scope gaps between concrete and dock trades.
+- **Fire protection.** High-piled storage usually means **ESFR** sprinklers, which drive roof height,
+  obstruction rules and water supply — often a **fire pump** and room, and sometimes a tank. Read the
+  storage commodity class and racking assumptions; they set the design. The fire-pump and alarm acceptance
+  tests are critical-path activities near the end.
+- **Power.** Service size, the utility's design and transformer, switchgear lead times, and energization
+  dates. On a speculative shell, power is often the last thing to arrive and the first thing a tenant asks
+  about; on a powered shell for a data center it is the whole point (see `mission-critical.md`).
+- **Office and tenant improvements** are usually a separate, later package; keep the shell's turnover
+  definition (what "complete" means) written down.
+
+---
+
+## 8. Early procurement and the price of steel
+
+Joists, deck, girders and columns are a large share of shell cost and are exposed to metals tariffs.
+Common preconstruction moves:
+
+- Issue a **procurement-only** subcontract or PO for joists, deck and columns as soon as the limited notice
+  to proceed allows, excluding erection, and send the supplier a **price lock-in letter** the same day.
+- Do the same for long-lead **electrical gear** where the utility design allows.
+- Track mill dates and shop-drawing approvals; a joist order without approved shop drawings is not a delivery date.
+
+See `construction-delivery.md` (buyout, early release and the tariff-exposure check).
+
+---
+
+## 9. Where these jobs go wrong
+
+- Casting or forming starts before the slab section has cured — a sequence crossing hidden by logic that
+  looks right.
+- No room for crane assembly, casting, laydown and truck access at once; porta-johns and dumpsters parked
+  in haul lanes. Draw the logistics plan per phase.
+- Retention-basin excavation, dowel baskets, leveler pits or temporary fire lanes owned by no package.
+- Utility design (single vs dual service, service location) differs from the drawings; found late, it
+  becomes the critical path.
+- A model or estimate built from architectural sheets alone when structural or MEP sheets were never
+  issued — name the missing disciplines before quantifying.
+- Panel weights computed from nominal sizes while openings and thickenings were ignored, so the crane
+  choice or the pick sequence is wrong.
+
+---
+
+## 10. Universal vs local
+
+The tilt-up sequence and its physics are universal. Local: the adopted code edition and seismic or wind
+design category (which drive panel connections and bracing), dust and stormwater rules for mass grading,
+the weather window (heat and monsoon in the desert Southwest, freeze in the north), union jurisdiction
+for who erects and who sets deck, and the utility's process for permanent power. Guidance documents:
+the Tilt-Up Concrete Association's practice guides and ACI 551.1R (tilt-up construction) and 551.2R
+(design) — read the current editions.
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: site-logistics-safety.md -->
+
+# Site Logistics & Safety Planning
+
+A site logistics plan is a schedule drawn as a map: who is where, when, with what equipment, and how
+everyone else gets around them. Read this when planning or reviewing a logistics plan, a crane or lift
+plan, a phased site layout, a safety or QA/QC plan, or any answer that cites OSHA or another safety rule.
+
+Two rules govern it. **Space is a resource**, exactly like crews and cranes — it runs out, and when it
+does the schedule slips. And **a safety citation that is wrong is worse than none**, because people act on
+it; every regulatory reference in a safety deliverable gets checked against the source before it goes out.
+
+## Contents
+1. One plan per phase, not one sheet
+2. What has to fit — the space check
+3. Cranes, lifts and fall zones
+4. The US federal rules most often cited (and how they get mis-cited)
+5. State Plans and local rules
+6. Heat
+7. QA/QC hold points
+8. The citation check
+9. Universal vs local
+
+---
+
+## 1. One plan per phase, not one sheet
+
+A single logistics sheet drawn at mobilization is wrong by month two. Draw the site at each phase where
+the layout changes — typically sitework, structure (slab and tilt-up or frame), roof and enclosure,
+paving and interiors — and show for each:
+
+- Gates, haul routes and the **fire lane** that must stay open.
+- Crane positions, travel paths, assembly and disassembly areas, and swing or fall zones.
+- Laydown, fabrication and jig areas, with the dates each is occupied.
+- Trade parking, offices, sanitation, dumpsters, wash-out and first aid — and where each moves next.
+- Temporary utilities (power, water, fire water) and stormwater controls.
+- Which areas are paved or poured when — paving often splits into halves so one half can carry trucks
+  and parking while the other is built.
+
+Tie every zone to the schedule activities that create or release it. A layout change that the schedule
+does not show is a conflict waiting to happen.
+
+---
+
+## 2. What has to fit — the space check
+
+For each phase, list the space each activity needs and confirm it is there at the same time:
+
+| Need | Typical driver |
+|---|---|
+| Casting area | Panel count and stacking (see `industrial-tiltup.md` §3) |
+| Crane assembly | Boom length plus rigging room, clear of everything else |
+| Laydown | Delivery batch sizes and how long material sits |
+| Truck access | Turning radii for the longest delivery (precast, joists, crane components) |
+| Fire access | The fire department's required lane width and reach, kept clear at all times |
+
+Common failures: sanitation and dumpsters in haul lanes, laydown on slab areas still to be cast, no room
+to assemble the crane, the fire lane blocked by a staging area. Find them on the drawing.
+
+---
+
+## 3. Cranes, lifts and fall zones
+
+- **Lift plan per critical lift.** Load weight (with rigging), radius, crane configuration and chart
+  capacity, ground or mat bearing, and who signals. Heavy or blind picks get a written plan.
+- **Fall zones.** During tilt-up erection and bracing, only the workers essential to the operation may be
+  in the zone where a panel could fall; mark it, control it, and keep it on the drawing.
+- **Power lines.** Identify every overhead line on or near the site and keep the required clearance for
+  the voltage, or have it de-energized and grounded by the utility. Find out the voltage; do not assume.
+- **Crane inspection.** A competent person inspects the crane each shift; frequent and annual inspections
+  and operator certification follow the rule.
+
+---
+
+## 4. The US federal rules most often cited (and how they get mis-cited)
+
+These are the OSHA construction subparts behind most logistics and erection plans. Cite the section, read
+it, and quote its effect rather than paraphrasing from memory — every item below has been mis-cited in
+real deliverables.
+
+| Topic | Where it lives (29 CFR Part 1926) | Common mistake |
+|---|---|---|
+| Cranes and derricks | Subpart CC (1926.1400 onward) | Calling the each-shift check a "frequent inspection"; the shift inspection by a competent person is **1926.1412(d)** |
+| Power-line clearance | **1926.1408** (assembly/disassembly: 1926.1407; operations near lines: 1926.1408–.1411) | Quoting one clearance distance for every voltage |
+| Keeping clear of the load | **1926.1425** | Saying no one may be in the fall zone at all — the rule limits it to workers needed for the operation |
+| Signal persons | 1926.1419–1926.1422 | Citing the whole range for a single requirement |
+| Precast and tilt-up panels | Subpart Q, **1926.704** (support against overturning; only essential workers under a panel being lifted or tilted) | Treating tilt-up as covered only by the crane rules |
+| Fall protection | Subpart M (1926.500–.503) | Using Subpart M for steel erection, which has its own rules |
+| Steel erection | Subpart R: **1926.760** fall protection (connectors and decking have specific heights and conditions), **1926.754(e)** roof and floor openings and covers, **1926.757** open-web steel joists | Claiming a controlled decking zone where the work is above the height the rule allows; covers not marked "HOLE" or "COVER" |
+| Excavation | Subpart P (1926.650–.652) | Skipping the competent-person daily inspection |
+
+When a deliverable cites one of these, give the exact section and the effect in plain words, and
+recommend the employer's safety professional confirm it for the specific operation.
+
+---
+
+## 5. State Plans and local rules
+
+About half the US states run an **OSHA-approved State Plan** that covers private-sector employers with
+rules at least as effective as federal OSHA, and sometimes stricter. **Arizona (ADOSH)**, California
+(Cal/OSHA), Washington, Oregon, Nevada, Michigan and others run their own; New York and New Jersey have
+plans covering public employees only, so private construction there is under federal OSHA. Say which
+applies; do not call a State Plan state "federal OSHA".
+
+Cities add their own layer. **New York City** requires a Site Safety Plan and a licensed Site Safety
+Manager or Coordinator on larger jobs, and Site Safety Training (SST) cards for workers; cranes need
+DOB permits and licensed operators. Maricopa County regulates construction dust; many cities limit work
+hours and noise. Put the local layer in the plan, not just the federal one.
+
+---
+
+## 6. Heat
+
+There is **no final federal OSHA heat standard**. A proposed rule ("Heat Injury and Illness Prevention in
+Outdoor and Indoor Work Settings", 2024) uses heat-index triggers around 80°F and 90°F and remains
+unfinished. Meanwhile federal OSHA enforces heat hazards under the **General Duty Clause** and a heat
+**National Emphasis Program** it renewed in April 2026, and several states (California, Washington,
+Oregon, Maryland, Nevada among them) have their own heat rules. A heat plan should still cover water,
+shade, rest, acclimatization for new and returning workers, monitoring, and emergency response — and
+should not claim to satisfy a federal standard that does not exist.
+
+Heat also changes the schedule: concrete placement windows, early starts, and lower production in summer
+in the desert Southwest belong in durations and calendars.
+
+---
+
+## 7. QA/QC hold points
+
+Write hold points where the work cannot be inspected later or a failure is expensive. For a tilt-up
+structure, typical ones are: subgrade and proof-roll before slab; slab flatness and joint layout; panel
+forms, rebar, embeds and inserts before each pour; panel strength before lift; brace anchors and
+connections after setting; roof diaphragm and connections before brace removal; and each fire-protection
+and life-safety acceptance test. Each hold point names who inspects, against what document, and what
+releases the work.
+
+---
+
+## 8. The citation check
+
+Before a safety, logistics or QA/QC deliverable goes out:
+
+1. List every regulatory citation it contains.
+2. Open each one at the source (for US federal rules, the eCFR text of 29 CFR 1926) and confirm the
+   section number, what it requires, and its conditions (heights, voltages, who may be present).
+3. Check jurisdiction: federal, State Plan, or city.
+4. Fix or remove anything that does not match. Do it with a fresh reader where possible — a separate
+   reviewer who did not write the document finds more.
+
+In practice this step routinely finds several errors in a plan that otherwise looks finished. It is part
+of the work, not an optional polish.
+
+---
+
+## 9. Universal vs local
+
+Planning the site by phase, checking space, and controlling fall zones are universal. The rules are not:
+OSHA and its State Plans in the US, CDM 2015 in the UK, Safe Work Australia's model laws as adopted by
+each state, and national labor-safety codes elsewhere. Cite the rule that governs the site, and confirm
+the local permit regime for cranes, street closures and work hours.
 
 ----------------------------------------------------------------------------------------------------
 
@@ -1951,6 +2868,361 @@ input before treating any of the numbers or structures above as settled.
 
 ----------------------------------------------------------------------------------------------------
 
+<!-- reference: mission-critical.md -->
+
+# Mission-Critical Facilities — data centers and buildings that cannot go down
+
+Read this for data centers (hyperscale, colocation, enterprise, edge, "AI factories"), powered shells,
+and other facilities where downtime is the failure mode: telecom, critical labs, some hospital systems.
+It is written for an owner's representative or a builder's project manager, not a design engineer — it
+names the decisions and the risks, and routes the engineering to the engineer of record.
+
+The governing fact for 2026: **power, not land or structure, decides where and when these buildings get
+built.** Rack densities climbing into the hundreds of kilowatts per rack for AI training have pushed
+cooling from air to liquid and pushed electrical gear and utility capacity onto every critical path.
+
+## Contents
+1. What makes it mission-critical
+2. Power is the critical path
+3. Redundancy and the vocabulary (Tier, N+1, 2N)
+4. Cooling — air, liquid, and both
+5. The building and the site
+6. Long-lead equipment and procurement
+7. Commissioning — levels 1 to 5
+8. Delivery models and the owner's rep role
+9. Where these projects go wrong
+10. Universal vs local
+11. Dated facts
+
+---
+
+## 1. What makes it mission-critical
+
+The building exists to keep a load running. Everything is judged by **availability**: what single
+failure, or maintenance activity, can take the load down? That one question drives redundancy, the
+electrical and mechanical topology, the testing program and the cost. A data hall costs far more per
+square foot than the shell around it, and most of the money sits in electrical and mechanical systems.
+
+Three kinds of project look alike from the outside and differ inside:
+- **Powered shell** — a warehouse-like building with utility capacity and pathways; the tenant fits out
+  (see `industrial-tiltup.md` for the shell).
+- **Turnkey / build-to-suit** — the developer delivers the full critical infrastructure to the tenant's
+  basis of design.
+- **AI / high-density hall** — liquid-cooled, very high rack density, often designed around one chip
+  generation, with a short and fixed delivery window tied to hardware arrival.
+
+---
+
+## 2. Power is the critical path
+
+- **Utility capacity.** Large campuses need tens to hundreds of megawatts. The utility's **will-serve**
+  letter, load study, interconnection queue and any transmission or substation work can run years and
+  decide the site. A site without a realistic power date is not a site.
+- **On-site substation and medium-voltage distribution**, often built by or for the utility under its
+  own standards and schedule.
+- **Backup power.** Diesel (or gas) generators sized for the critical load, with fuel storage — which
+  brings **air permits** for emissions and run hours, fire-code limits on fuel, and noise.
+- **UPS and batteries.** Increasingly lithium-ion, which brings energy-storage fire-code requirements
+  (the 2027 I-Codes add provisions for data centers and energy storage systems).
+- **Interim power.** Some projects bridge to the utility date with temporary or on-site generation;
+  price its permits, fuel and emissions limits honestly.
+
+Build the schedule backwards from the energization date and the hardware delivery date, not forwards
+from groundbreaking.
+
+---
+
+## 3. Redundancy and the vocabulary (Tier, N+1, 2N)
+
+- **N** — the capacity the load needs. **N+1** — one spare component. **2N** — two complete systems,
+  each able to carry the load. Distributed and block-redundant topologies sit in between.
+- **Concurrently maintainable** — any component can be taken out for maintenance without dropping the
+  load. **Fault tolerant** — any single failure is tolerated without dropping the load.
+- **Uptime Institute Tiers I–IV** describe these levels (Tier III is concurrently maintainable, Tier IV
+  fault tolerant), and certification of design and constructed facility is a separate, paid process.
+  **TIA-942** and **EN 50600** are other frameworks. Do not call a building "Tier III" unless it is
+  certified, or say "designed to Tier III principles".
+
+Redundancy is a cost decision the owner makes against the cost of downtime; make it explicit early.
+
+---
+
+## 4. Cooling — air, liquid, and both
+
+- **Air** (CRAH/CRAC units, hot/cold aisle containment, economizers) works to moderate densities.
+- **Liquid** — direct-to-chip cold plates fed by **coolant distribution units (CDUs)**, rear-door heat
+  exchangers, or immersion — is now standard for AI training hardware; industry forecasts expected
+  liquid-cooled capacity to overtake air cooling during 2026.
+- **Both, always.** Even fully liquid-cooled racks reject some heat to air (power shelves, memory,
+  storage, switches), so halls carry both systems.
+- **Heat rejection and water.** Chillers, dry coolers, cooling towers and adiabatic systems trade power
+  against water. Water use is now a permitting and community issue in many places; get the water source
+  and its approvals in writing.
+- **Building consequences.** Liquid cooling brings piping in or under the hall, leak detection, heavier
+  floor loads, and coordination that is denser than any office or warehouse.
+
+---
+
+## 5. The building and the site
+
+- **Structure.** Heavy floor and roof loads (racks, batteries, rooftop equipment), vibration limits,
+  and wide clear spans.
+- **Envelope and security.** Physical security layers, setbacks, anti-ram barriers, controlled entries.
+- **Fire protection.** Pre-action sprinklers, clean-agent suppression in some rooms, very early smoke
+  detection, and NFPA 75/76 where adopted or specified; energy-storage rooms have their own rules.
+- **Site.** Generator yards, fuel, substation, fiber diversity (two separate routes in), stormwater,
+  noise at the property line, and room for the next phase.
+- **Community and permitting.** Noise, water, diesel emissions and tax incentives make data centers
+  politically visible; plan for public hearings and conditions.
+
+---
+
+## 6. Long-lead equipment and procurement
+
+Large power transformers, medium-voltage switchgear, generators, UPS, busway, CDUs and chillers carry
+lead times measured in quarters or years (`construction-delivery.md` §4). Common practice:
+**owner-direct procurement** or early **reservation agreements** with manufacturers, standardized
+designs repeated across sites, factory witness testing, and an expediting log tied to the CPM. The
+contractor installs equipment it did not buy, so the interfaces (who receives, stores, insures, sets and
+warranties) must be written down.
+
+Metals tariffs hit this equipment hard: transformers, switchgear and conductors are copper- and
+steel-heavy. Run the tariff-exposure check from `construction-delivery.md` §3.
+
+---
+
+## 7. Commissioning — levels 1 to 5
+
+Commissioning proves the redundancy works. The common staged program:
+
+| Level | What it proves |
+|---|---|
+| L1 | Factory witness testing of major equipment |
+| L2 | Site acceptance — delivered undamaged, installed per manufacturer |
+| L3 | Start-up of each piece of equipment |
+| L4 | Functional performance testing of each system |
+| L5 | **Integrated systems testing (IST)** — the whole facility under simulated load, including failure scenarios (utility loss, generator start, transfer, cooling failure) |
+
+Load banks, failure scenarios and the scripts for each are planned months ahead. IST is usually on the
+critical path, and a failed scenario means rework and a retest. Budget time for it honestly.
+
+---
+
+## 8. Delivery models and the owner's rep role
+
+Delivery is usually design-build or CM at risk with heavy early-trade involvement (electrical and
+mechanical design-assist), and often a **program** of repeated buildings rather than a single project.
+The owner's representative manages the basis of design, the utility, owner-furnished equipment,
+commissioning, change control and the schedule against hardware delivery. Speed and repeatability beat
+custom optimization; a design that changes building to building loses the learning curve.
+
+---
+
+## 9. Where these projects go wrong
+
+- Power date assumed rather than contracted.
+- Owner-furnished equipment arrives late or without the interface agreements.
+- Design churn as chip generations change cooling and power assumptions mid-project.
+- Commissioning compressed at the end, so IST fails or is rushed.
+- Water, noise or emissions conditions discovered at a public hearing rather than in due diligence.
+- A powered shell sold as "data-center ready" without the utility capacity behind it.
+
+---
+
+## 10. Universal vs local
+
+Redundancy logic, commissioning and the power-first schedule are universal. Local: the utility's process
+and tariff, air permits for generators, water rights and use limits, the fire code's treatment of
+energy storage, tax incentives (sales-tax exemptions on equipment are common in US states), and grid
+connection rules abroad (EU grid queues, national data-center energy rules).
+
+---
+
+## 11. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| Liquid-cooled capacity forecast to exceed air during 2026 | 2026-04-22 | 2027-04-30 |
+| 2027 I-Codes add data-center and energy-storage provisions | 2026-11-30 | 2027-06-30 |
+
+----------------------------------------------------------------------------------------------------
+
+<!-- reference: healthcare-and-supportive-housing.md -->
+
+# Licensed-Use Real Estate — healthcare, treatment and supportive housing
+
+Some buildings are worth nothing until a regulator says a particular operator may run a particular
+program inside them. Read this for addiction treatment and detox, behavioral health, residential care,
+recovery and supportive housing, clinics, and similar projects — and for any development where the
+**license, not the building permit, is the gate**.
+
+The order inverts. In ordinary development you secure the site, design, permit and build, then lease.
+Here you confirm that the **program can be licensed and paid for** at this site by this operator first;
+the building follows the license.
+
+## Contents
+1. The license gates the building
+2. Program levels decide the building (the ASAM example)
+3. Occupancy follows the program
+4. Design guidelines and approvals
+5. Who pays — rates, payers and the operating gap
+6. Supportive and recovery housing
+7. Capital stacks for mission-driven projects
+8. Siting and community
+9. Where these projects go wrong
+10. Universal vs local
+
+---
+
+## 1. The license gates the building
+
+- **Identify the licensing agency and the license type before choosing a site.** In New York, addiction
+  treatment programs are certified by **OASAS**, mental health programs by OMH, and hospitals and nursing
+  homes by the Department of Health; other states split these duties differently.
+- **Some licenses need prior approval of the need or the site** (a certificate of need, or a program
+  approval process that reviews location, capacity and operator). That review can take longer than design
+  and construction together.
+- **The license usually attaches to an operator at a location.** Moving, expanding or changing the
+  operator can mean a new approval. Structure leases and ownership so the licensed operator can stay.
+- **Four ways to get a license:** apply as a new operator; partner with an existing licensed operator;
+  acquire an operator; or build for, and lease to, a licensed operator. Each trades time against control.
+  Compare them explicitly.
+
+Corporate structure (who holds the license, who owns the real estate, and how money moves between them,
+including to any affiliated nonprofit) is regulated in health care. Get health-care counsel before
+fixing it.
+
+---
+
+## 2. Program levels decide the building (the ASAM example)
+
+For addiction treatment, the **ASAM Criteria** define levels of care that payers and licensors use. The
+**4th edition (2023)** keeps the broad levels (outpatient, intensive outpatient, residential, inpatient)
+and **integrates withdrawal management into the x.7 levels**, so a medically managed residential level
+(3.7) now covers both treatment and withdrawal management, with a "3.7 BIO" variant for programs able to
+give IV medications. Many states and payers are still moving from the 3rd edition's separate "-WM"
+levels. **Confirm which edition the licensor and the payers in that state use** before designing, because
+the level sets staffing (nursing around the clock, physician availability), the rooms needed (exam,
+medication, observation, nursing station sightlines), and therefore the building.
+
+The same logic applies elsewhere: the licensed program level (crisis stabilization, residential mental
+health, assisted living, skilled nursing) sets staffing and space before any architect draws.
+
+---
+
+## 3. Occupancy follows the program
+
+Building-code occupancy depends on whether residents can evacuate on their own and on the care given:
+
+- People who can self-evacuate, with limited supervision → often residential (R-2 or R-4 type
+  classifications in the I-Codes).
+- More than a threshold number of people receiving custodial care, or people who cannot self-evacuate →
+  institutional (I-1, I-2) classifications, with sprinklers, smoke compartments, corridor and door
+  requirements, and much higher cost.
+
+Read the adopted code's definitions and thresholds for the exact cut-offs (`global-codes.md` §2); a
+program that slides across a threshold mid-design can force a new building type. The licensing agency
+often has its own physical-plant rules on top of the building code.
+
+---
+
+## 4. Design guidelines and approvals
+
+- **FGI Guidelines** (Facility Guidelines Institute) for hospitals, outpatient and residential health,
+  care and support facilities are adopted or referenced by many states; check the edition.
+- **Behavioral-health safety.** Ligature-resistant fixtures and hardware, sightlines, secure outdoor
+  space, and anti-barricade doors in rooms where people may be at risk. These drive door hardware,
+  plumbing fixtures, ceilings and furniture across the building.
+- **Agency plan review.** Licensing agencies often review drawings separately from the building
+  department. Put both reviews on the schedule.
+
+---
+
+## 5. Who pays — rates, payers and the operating gap
+
+Underwrite the operation first (`real-estate-finance.md` §11):
+
+- **Payers and rates.** Medicaid (often the largest payer for addiction treatment), Medicare where it
+  applies, commercial insurance, and self-pay. State Medicaid rates are published fee schedules or
+  negotiated; commercial rates vary by contract. Use the actual rate for the level of care in that
+  state, dated.
+- **Break-even per bed-day.** Annual cost ÷ (beds × 365 × occupancy). Compare with the blended payer rate.
+  If break-even is higher, the gap must be funded every year, by grants, philanthropy, or a sponsor.
+- **Staffing is set by the license.** Model it from the required ratios and shifts; it is most of the cost.
+- **Ramp-up and pre-opening.** Occupancy builds over months; licensing surveys, hiring and training
+  happen before revenue. Carry a reserve.
+- **Location changes the answer.** Rent and wages can make the same program profitable in one city and
+  marginal in another; rank sites on margin, not need alone.
+
+---
+
+## 6. Supportive and recovery housing
+
+- **Supportive housing** pairs affordable apartments with on-site services for people leaving
+  homelessness or with disabilities. Tenants usually hold leases. It is financed like affordable housing
+  (§7) plus a services contract.
+- **Recovery housing** (recovery residences, sober living) is peer-supported housing without clinical
+  treatment on site. Standards come from the **National Alliance for Recovery Residences (NARR)** and,
+  in some states, state certification (New York OASAS certifies some recovery residences); Oxford House
+  is a self-run model. Certification often decides access to referrals and funding.
+- **A continuum** (step-up / step-down between treatment, transitional and permanent housing) is a set of
+  separately licensed or unlicensed programs. Map each step to its license, occupancy, funding source and
+  operator before designing a campus that holds several.
+- **Fair housing.** Residents in recovery and people with disabilities are protected under federal fair
+  housing law; zoning that singles out group homes can be challenged. Get land-use counsel for
+  contested sites.
+
+---
+
+## 7. Capital stacks for mission-driven projects
+
+- **LIHTC** (9% competitive, 4% with tax-exempt bonds) — expanded under the 2025 tax law
+  (`real-estate-finance.md` §10).
+- **Operating and rental subsidy** — Section 8 project-based vouchers, HUD Continuum of Care, Section 811,
+  and state programs (in New York, ESSHI funds services and operations for supportive housing; in New
+  York City, NYC 15/15). Without operating subsidy, supportive housing rarely works.
+- **Capital grants and settlement funds** — state capital programs and opioid-settlement funds; the
+  latter flow through states and counties, and county allocations are often small.
+- **Health-care capital** — conventional debt for a licensed operator with payer contracts; HUD 232 for
+  some residential care.
+- **Philanthropy** for the operating gap and amenities that payers do not cover.
+
+Every source has its own compliance period, rent and income limits, and reporting. Stack them on one
+sources-and-uses with each source's restrictions beside it.
+
+---
+
+## 8. Siting and community
+
+Treatment and supportive-housing sites draw community opposition more than almost any other use. Plan
+for it: early meetings with elected officials and community boards (in New York City, community board
+review is part of the process for many projects), clear operating commitments (security, staffing,
+neighbor contact), and a record of outcomes. Proximity to transit, hospitals and partner services
+matters more than land cost.
+
+---
+
+## 9. Where these projects go wrong
+
+- Building before the license is secured, or on a site the licensor will not approve.
+- Designing to the wrong level of care or ASAM edition, so staffing and rooms do not match the license.
+- An occupancy that changes mid-design as the program changes.
+- An operating gap nobody funded beyond year one.
+- Relying on settlement or grant money that is smaller or slower than expected.
+- Corporate structures that move money between a licensed entity and affiliates in ways regulators do not
+  allow.
+
+---
+
+## 10. Universal vs local
+
+The sequence (license, then building), break-even per bed-day and the occupancy logic travel. Almost
+everything else is local: which agency licenses what, certificate-of-need rules, Medicaid rates and
+covered services, supportive-housing subsidy programs, and the code's institutional thresholds. Name the
+state and the agency in every answer, and verify the current rules with the agency.
+
+----------------------------------------------------------------------------------------------------
+
 <!-- reference: adaptive-reuse.md -->
 
 # Adaptive Reuse, Retrofit & Existing Buildings
@@ -1973,6 +3245,7 @@ actually accept, and what does the code make me touch?"**
 6. Building performance standards — the retrofit mandate
 7. Underwriting a reuse deal
 8. Universal vs local
+9. Dated facts
 
 ---
 
@@ -2125,6 +3398,13 @@ on an existing building or pay. Underwrite these as scheduled capital events wit
   archetype is **NYC Local Law 97**: emissions caps for most buildings over 25,000 sf, tightening in
   **2030**, with penalties of **$268 per metric ton CO₂e over the cap, annually**, plus late-filing
   penalties (~$0.50/sf/month) and severe penalties for false statements. Reporting is engineer-certified.
+  **Where it stands (late 2026):** the first reports (calendar 2024, due 31 Dec 2025) came back with
+  about 95% of filing buildings meeting the first-period limits, but only about **43% already meet the
+  2030 limits** on 2024 energy data (Urban Green Council), and the City expects roughly 15,000
+  buildings to need major capital work. Owners can also buy offset certificates through the City's
+  Affordable Housing Reinvestment Fund at the same $268/ton as the penalty. Deep retrofits take **two to
+  four years** to design, finance and build, so for a building over its 2030 limit **the decision
+  date is now**, not 2030 — and equipment at end of life is the cheapest moment to switch.
   Similar regimes run in Boston (BERDO), Washington DC, Denver, St. Louis, Colorado, Maryland, and
   Washington State.
 - **EU — EPBD recast and MEPS.** Member-state transposition landed around **May 2026**. **Minimum energy
@@ -2176,6 +3456,15 @@ specific building-performance standard and its caps, penalties and dates, and ev
 All of these move on short cycles — **web-search the current rule for the jurisdiction** before quoting
 a threshold, a penalty, or a credit.
 
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| LL97: ~95% met first-period limits; ~43% meet 2030 limits | 2026-09-25 | 2027-09-30 |
+| LL97 penalty and offset price $268/tCO2e | 2026-04-22 | 2027-12-31 |
+
 ----------------------------------------------------------------------------------------------------
 
 <!-- reference: digital-toolkit.md -->
@@ -2194,6 +3483,8 @@ digital twins, and tool selection.
 5. Digital twins & the asset information model
 6. The software map by function
 7. AI enablement patterns
+8. Connected platforms — work where the data already lives
+9. Dated facts
 
 ---
 
@@ -2219,7 +3510,11 @@ across its whole life. The standards that make it interoperable:
 
 - **IFC — Industry Foundation Classes — `ISO 16739-1:2024`.** The open, vendor-neutral data schema
   for building *and* infrastructure (the 2024 edition adds bridges, roads, rail, waterways, ports).
-  The lingua franca for exchanging models between tools. IFC 4.3 is the current schema generation.
+  The lingua franca for exchanging models between tools. **IFC 4.3.2** is the current release, and
+  some national rules now require it (Finland's model decree took effect 1 January 2026).
+  **IFC5** is still alpha: a modular, web-friendly redesign influenced by Universal Scene Description
+  in which several parties contribute layers to one dataset. Watch it, but do not specify it for
+  delivery; it will take years to reach ISO, and it will sit alongside 4.3 rather than replace it.
 - **ISO 19650 series — information management with BIM.** Parts **1** (concepts) and **2** (delivery
   phase) are the core; **3** (operational phase), **4** (information exchange), **5** (security).
   2018 editions remain in force, but a **major second-generation revision is live**: the **DIS released
@@ -2297,8 +3592,9 @@ Match the tool to the job; prefer open and interoperable, and reach for the plat
 | Construction docs / code check | — | **Massing** — plans/sections/elevations/schedules → SVG·PDF·DXF, ARCH-D sheets, MasterFormat manual; edition-aware occupancy/egress pre-check + approvability pre-flight |
 | Model viewing / coordination | That Open Engine (web IFC), BCF | **Massing** CDE + BCF-based pins/RFIs/punchlist |
 | Reality capture / scan-to-BIM | COLMAP, Gaussian Splatting, IfcOpenShell, Matterport | **massing-capture** pipeline |
-| Field & project management | Procore, BuildingConnected | **Massing** GC portal (near-100 modules, CPM, TRIR), **FieldForge**, **gcPanel/ConstructAI** (Next.js/TS) |
-| Cost & schedule (4D/5D) | schedule + QTO tooling | **Massing** 5D cost/schedule, PDF takeoff, productivity-rate labour estimate |
+| Field & project management | Procore, Autodesk Construction Cloud, CMiC, Constructable, BuildingConnected | **Massing** GC portal (near-100 modules, CPM, TRIR), **FieldForge**, **gcPanel/ConstructAI** (Next.js/TS) |
+| Buyout & scope exhibits | Bid-management in the PM platform | **ScopeMaker** (CSI clause library → scope exhibits, with an MCP server), **iBuilder Bid Desk** (WordPress bid invitations + exhibits) |
+| Cost & schedule (4D/5D) | P6, MS Project, schedule + QTO tooling | **Massing** 5D cost/schedule, schedule engine (CPM, DCMA health, Monte Carlo), PDF takeoff, productivity-rate labour estimate; **massingplan** (health checks, resource overlap and levelling) |
 | Whole-life / embodied carbon | EN 15978 LCA, EPDs, EC3 database, One Click LCA / Tally-class tools | **Massing** embodied-carbon estimating off the 5D take-off (see `sustainability-carbon.md`) |
 | Climate resilience / adaptation | FEMA/ASCE hazard tools, ASCE 24, Rational-Method stormwater | **Massing** flood/DFE + flood-proof-MEP check, stormwater sizing, physical climate-risk rating → ESG |
 | Ops / facilities / twin | ISO 19650-3 AIM, COBie, IDS | **Massing** FCA + LOD-500/COBie-ready as-built handover |
@@ -2345,6 +3641,42 @@ their time on judgment — the part of building that is, and should remain, huma
 > For the deeper engineering principles behind these tools — source-of-truth, GUID identity, the
 > staged-validation gate, hard rails on irreversible actions, and compliance-as-code — see
 > `build-doctrine.md`.
+
+---
+
+## 8. Connected platforms — work where the data already lives
+
+By late 2026 the major construction platforms expose their data to agents directly: **Procore** announced
+an MCP connection between Procore AI and enterprise Claude environments, alongside agentic APIs and an
+agent marketplace; **Autodesk** shipped MCP integrations and an assistant across its construction and
+design products; newer platforms such as **Constructable** offer a GraphQL API and an MCP server; ERP
+systems such as **CMiC** hold the cost record. The rule that follows:
+
+- **Read from the system of record first.** If the RFIs, submittals, budget or schedule live in a
+  connected platform, query them there instead of asking for exports or rebuilding a parallel log.
+- **Fill the gaps around it, don't rebuild it.** The value an agent adds is usually what the platform
+  does not do: city permit and violation feeds for your lots, scope-gap analysis across packages,
+  logic-driven schedule review, model-based quantities, and a ranked daily list across several systems.
+- **Keep the record where it belongs.** Write back only through the platform's own interface and
+  permissions, one record per change item, with the backup attached; never leave a second, private
+  version of a contractual record.
+- **Know the form's quirks.** Older web ERPs nest forms in frames and validate cost codes against the
+  project's own list; read the valid codes from the budget before entering a line, and expect
+  confirmation dialogs a person must click.
+
+For the tools this skill's author maintains — Massing (IFC authoring, CPM and schedule risk, carbon, CDE,
+MCP server), massingplan, ScopeMaker and Bid Desk — reach for them when they fit, and say when an
+incumbent platform the team already uses is the better home for the work.
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| Procore AI MCP to enterprise Claude; Autodesk MCP integrations | 2026-12-19 | 2027-06-30 |
+| IFC 4.3.2 current; IFC5 alpha | 2026-08-01 | 2027-06-30 |
+| ISO 19650 second-generation DIS (Mar 2026), publication expected 2027 | 2026-07-31 | 2027-06-30 |
 
 ----------------------------------------------------------------------------------------------------
 
@@ -2436,6 +3768,13 @@ Two rules follow:
   than vector text must be marked as such and verified against the source page by a human. A
   picture-read number must never be presented with the same certainty as vector text.
 
+**Carry the same tags into models.** When a BIM or IFC model is built from drawings, tag every element
+**drawn** (dimensioned on a sheet), **scaled** (measured from a sheet) or **assumed** (typical value, no
+sheet), with the source sheet. And **check which disciplines exist before modeling.** A set with
+architectural and civil sheets but no structural, mechanical, plumbing, fire-protection or electrical
+sheets cannot produce those systems except as assumptions; say so at the start, not after the model is
+delivered. A model built from documents is never "LOD 500": that level means field-verified as-built.
+
 This is the estimate-class discipline (`construction-delivery.md` §3) and honest-status doctrine
 (`build-doctrine.md` §7) applied to extraction: **a ROM is not a GMP, and a scaled pixel is not a
 printed dimension.**
@@ -2524,6 +3863,12 @@ side. High-value fact families to compare:
 - **Schedules vs. plans** — quantities and marks that disagree between the schedule and the sheet.
 - **Finishes, assemblies, and rated construction** — where the fire rating on the drawing meets the
   assembly in the spec.
+- **Utilities against utilities, and against the utility company.** Site storm, sanitary, water, fire,
+  gas, power and telecom drawn by different consultants cross each other; plot every crossing with both
+  inverts or depths, flag the ones without clearance, and **pothole** the existing ones before
+  excavation. Then check the drawings against the **utility company's own design** (service count,
+  transformer location, conduit routes): when the utility designs one service and the drawings show two,
+  that is a top-priority RFI, because permanent power usually sits on the critical path.
 
 **Report each result in one of five states, and cite both pages:** `MATCH`, `MISMATCH`, `VERIFY`,
 `SPEC-ONLY`, `DRAWING-ONLY`.
@@ -2686,6 +4031,7 @@ value-engineered, not hand-waved.
 6. Method for a master builder
 7. Adaptation — the other half of climate
 8. Universal vs local
+9. Dated facts
 
 ---
 
@@ -2764,6 +4110,13 @@ Fold carbon into the finance reference's spine; it now shows up in every column:
 - **Value at exit** — a measurable **green premium / brown discount**: certified, low-carbon, all-electric assets
   transact at tighter caps and lease faster to corporate tenants with net-zero commitments; high-carbon assets face a
   shrinking buyer pool.
+- **US federal incentives are shrinking — date them.** The 2025 tax law ends the **179D** efficiency
+  deduction for buildings whose construction begins after 30 June 2026 and the **45L** home credit for homes
+  acquired after that date, and phases down 48E solar and wind credits. State and city programs (NYSERDA,
+  utility rebates, NYC's J-51 for co-ops and condos facing LL97) now carry more of the load. See
+  `real-estate-finance.md` §10. Where a **building performance standard** applies — NYC LL97's 2030 limits
+  are the big one — the penalty, not the incentive, is usually the number that moves the decision
+  (`adaptive-reuse.md` §6).
 - **Cost of capital** — green-finance and EU-taxonomy-aligned debt, sustainability-linked loans, and some public
   incentives are gated on carbon performance. A poor carbon story can price or foreclose the cheapest capital.
 - **Transition & stranded-asset risk** — underwrite the *future*: carbon pricing, tightening disclosure, and retrofit
@@ -2836,6 +4189,14 @@ limits, EPD baselines, certificate prices, and disclosure thresholds are intense
 Reason confidently about *where the carbon is and how to cut it*; **web-search the jurisdiction's current mandate,
 baseline, and CBAM/EPD rules** before quoting a limit or a compliance cost, and say which is method and which is a value
 to verify. (See `global-codes.md` for the code layer and `real-estate-finance.md` for the money it feeds.)
+
+---
+
+## 9. Dated facts
+
+| Fact | As of | Re-check by |
+| --- | --- | --- |
+| 179D / 45L sunset for projects starting after 2026-06-30 | 2026-12-19 | 2027-06-30 |
 
 ----------------------------------------------------------------------------------------------------
 
@@ -2988,4 +4349,4 @@ These are the same instincts that make a good jobsite — applied to whatever is
 
 ====================================================================================================
 
-*Master Builder v0.17.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
+*Master Builder v1.0.0 — https://github.com/ibuilder/master-builder — MIT. Built with Claude.*
