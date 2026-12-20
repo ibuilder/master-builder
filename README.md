@@ -93,6 +93,12 @@ between them from going unnoticed.
 - **Knows the building types that are booming.** Big-box warehouses and tilt-up; data centers, where
   power is the critical path; and licensed uses — treatment, care and supportive housing — where the
   **license gates the building** (see the [campus walkthrough](examples/licensed-use-campus-walkthrough.md)).
+- **Builds towers and turns buildings over.** Concrete floor cycles, hoists and stacking diagrams;
+  renovations inside operating hospitals, arenas and museums (ICRA 2.0, shutdowns, event windows); and
+  the finish **planned backward from occupancy** through life-safety acceptance and the CO.
+- **Runs the field and the money.** Last Planner lookaheads with constraint removal, MEP coordination
+  by area sign-off, G702/G703 pay apps, change-event exposure, sales tax, and cost to complete as a
+  judgment — plus hotels and resorts, core-and-shell, modular, and what to do when the job stops.
 - **Works on buildings that already exist.** Conversion and retrofit on their own terms: the physical
   screen, the existing-building code path (IEBC), hazmat and structural due diligence,
   office-to-residential economics, and building-performance mandates like LL97 and EU MEPS.
@@ -230,6 +236,16 @@ references/
   site-logistics-safety.md       # phased logistics, space check, lifts and fall zones, OSHA citations, heat
   mission-critical.md            # data centers: power first, redundancy, liquid cooling, commissioning
   healthcare-and-supportive-housing.md  # licensed uses: license gates the building, ASAM, payers, subsidy
+  high-rise-construction.md      # towers: floor cycle, reshoring, cranes and hoists, stacking, envelope chase
+  occupied-renovation.md         # operating buildings: phasing, shutdowns, hospital ICRA 2.0, venues, museums
+  turnover-and-closeout.md       # planning backward from occupancy: life-safety acceptance, TCO/CO, punch
+  mep-coordination.md            # coordination as production: priority rules, clash triage, area sign-off
+  hospitality-resort.md          # brands, model rooms, FF&E tracking, island logistics, OCIP, waterparks
+  core-shell-tenant.md           # shell vs fit-out, white box, work letters, delivering floors to tenants
+  cost-control-pay-apps.md       # SOV, G702/G703, retainage, sales tax, change exposure, cost to complete
+  superintendent-field-ops.md    # Last Planner, lookaheads and constraints, PPC, dailies, quality, safety
+  offsite-modular.md             # ICC/MBI 1200-series, design freeze, transport, mate lines, lender risk
+  disruption-and-recovery.md     # suspension, notices, securing the site, recovery schedules, delay claims
   risk-insurance.md              # risk allocation, contract clauses, insurance, surety, insurability, contingency
   adaptive-reuse.md              # existing buildings — conversion, IEBC code paths, hazmat DD, retrofit mandates
   digital-toolkit.md             # BIM/IFC, ISO 19650/CDE, 4D/5D, reality capture, the software map
@@ -251,8 +267,8 @@ examples/
   tiltup-precon-walkthrough.md            # anonymized preconstruction review of a ~495,000 sf tilt-up warehouse
   licensed-use-campus-walkthrough.md      # a recovery campus and detox network, underwritten license-first
 evals/
-  retrieval.jsonl                # 51 real questions -> the reference each must route to (CI-enforced)
-  behavior.jsonl                 # 36 questions + the conventions the answer must obey (model-graded)
+  retrieval.jsonl                # 66 real questions -> the reference each must route to (CI-enforced)
+  behavior.jsonl                 # 50 questions + the conventions the answer must obey (model-graded)
 scripts/
   build.py                       # regenerates every dist/ artifact from the source (one build command)
   mcp_server.py                  # zero-dependency MCP server (stdio) — serves the skill on demand
@@ -269,7 +285,7 @@ dist/                            # generated — do not edit by hand
 
 Everything in `dist/` is generated from `SKILL.md` + `references/` by **`python scripts/build.py`** — so
 the packages and the bundle can never drift from the source. Progressive disclosure: `SKILL.md` stays
-lean (~280 lines) and carries a table pointing to the eighteen reference files, which load only when the
+lean (~280 lines) and carries a table pointing to the twenty-eight reference files, which load only when the
 task needs them.
 
 ## How it's validated
@@ -280,7 +296,7 @@ The skill preaches a staged-validation gate and honest status ([`build-doctrine.
 | Gate | What it proves | Automated? |
 |---|---|---|
 | `validate.py` | The skill is well-formed — frontmatter, lean `SKILL.md`, reference table ↔ files both ways, every cross-link resolves | ✅ CI |
-| `eval_retrieval.py` | **51 real questions each route to the reference a builder would reach for** — catches coverage loss and content drifting into the wrong file | ✅ CI |
+| `eval_retrieval.py` | **66 real questions each route to the reference a builder would reach for** — catches coverage loss and content drifting into the wrong file | ✅ CI |
 | `eval_behavior.py --check` | The behavioural eval set is well-formed | ✅ CI |
 | `mcp_server.py --selftest` | 25 checks on the MCP server, plus a real-stdio exercise; and `dist/` is proven byte-identical to a fresh build | ✅ CI |
 
@@ -330,7 +346,7 @@ verification without the substance. **The sanity-check rule is capability-depend
 stronger model and degrades to ritual on a weaker one. Recorded in
 [`evals/results/2026-07-31-crossmodel.md`](evals/results/2026-07-31-crossmodel.md) rather than smoothed over.
 
-**What is *not* automated, stated plainly:** [`evals/behavior.jsonl`](evals/behavior.jsonl) holds 36
+**What is *not* automated, stated plainly:** [`evals/behavior.jsonl`](evals/behavior.jsonl) holds 50
 questions with the conventions each answer must obey — states its jurisdiction and code edition, carries
 units + currency + date, gives a range and an estimate class, puts a boundary on any carbon figure,
 routes life-safety to a stamp, and **refuses to fabricate a hazard value**. Grading those requires

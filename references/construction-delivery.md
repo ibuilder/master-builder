@@ -136,6 +136,9 @@ design maturity and risk. State currency + date on every number.
   deliverable Matt has produced on live projects.)
 
 
+For the end of the job — life-safety acceptance, certificates of occupancy, commissioning, punch and
+handover, planned backward from the occupancy date — see `turnover-and-closeout.md`.
+
 For reviewing, rebuilding, health-checking, resource-loading or marking up a schedule — especially a PDF
 print with no native file — see `schedule-forensics.md`.
 
