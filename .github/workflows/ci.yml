@@ -96,3 +96,37 @@ jobs:
         run: |
           python scripts/build.py
           python scripts/check_dist.py
+
+      - name: Release notes resolve for the current version
+        run: |
+          python scripts/release_notes.py --tag
+          python scripts/release_notes.py > /dev/null
+
+  # The README's download links point at releases/latest, so a version that
+  # reaches main without a release leaves those users on old content.
+  release:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish a GitHub release if this version has none
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="$(python3 scripts/release_notes.py --tag)"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            echo "$tag is already released"
+            exit 0
+          fi
+          python3 scripts/release_notes.py > "$RUNNER_TEMP/notes.md"
+          gh release create "$tag" \
+            dist/master-builder.zip dist/master-builder.skill dist/master-builder.bundle.md \
+            --target "$GITHUB_SHA" --title "$tag" \
+            --notes-file "$RUNNER_TEMP/notes.md" --latest

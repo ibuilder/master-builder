@@ -16,6 +16,8 @@ Hand this [Claude Skill](https://docs.claude.com) any fragment of a project — 
 line in a pro forma, a schedule slip — and it reasons about that fragment inside the whole: the ground,
 the money, the code, the climate, the crew, and the life of the building long after handover.
 
+[Install](#install) · [How it's validated](#how-its-validated) · [Companion templates and kits](#companion-templates-and-kits)
+
 ## A short history of the master builder
 
 **One mind, one workshop.** For most of building history the *master builder* — the **capomastro**,
@@ -220,6 +222,31 @@ Verify it any time with:
 python scripts/mcp_server.py --selftest
 ```
 
+## Companion templates and kits
+
+Master Builder gives you the reasoning. When you need the working files, iBuilder sells Excel and Word
+kits for several of the same topics. They're optional, and this skill stays free and complete without them.
+
+**Start free:** [The Trade-Gap Matrix](https://ibuilder.gumroad.com/l/nvxnd?utm_source=github&utm_medium=readme&utm_campaign=master-builder) lists 46 items that fall between subcontracts and names the package that should own each one.
+
+| If you're working on | Reference | Kit | What's in it |
+|---|---|---|---|
+| Estimating and preconstruction | [`construction-delivery`](references/construction-delivery.md) | [Preconstruction & Estimating Kit](https://ibuilder.gumroad.com/l/wcqha?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Estimate by division with escalation and contingency, general conditions, bid packages, VE log, GMP exhibit |
+| Buyout and scope gaps | [`construction-delivery`](references/construction-delivery.md) | [Subcontract Scope of Work Templates](https://ibuilder.gumroad.com/l/noewxr?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Scope exhibits for 27 trades, with interfaces assigned so each item lands in one package |
+| Starting a job | [`construction-delivery`](references/construction-delivery.md), [`risk-insurance`](references/risk-insurance.md) | [GC Project Start-Up Pack](https://ibuilder.gumroad.com/l/ntsrqe?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Linked logs for buyout, bid leveling, sub insurance, long leads, submittals and RFIs |
+| Monthly billing | [`cost-control-pay-apps`](references/cost-control-pay-apps.md) | [Pay App & SOV Pack](https://ibuilder.gumroad.com/l/tefpho?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Schedule of values, pay applications, retainage, stored materials and lien waivers |
+| Changes and notices | [`cost-control-pay-apps`](references/cost-control-pay-apps.md), [`disruption-and-recovery`](references/disruption-and-recovery.md) | [Change Order Kit](https://ibuilder.gumroad.com/l/mlwck?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Change events with notice deadlines, PCO pricing, T&M tickets and seven letters and forms |
+| Running the field | [`superintendent-field-ops`](references/superintendent-field-ops.md), [`site-logistics-safety`](references/site-logistics-safety.md) | [Superintendent Field Pack](https://ibuilder.gumroad.com/l/ypwhxk?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Daily log, manpower, delays, inspections, pours, safety and punch, plus 14 QC checklists |
+| Closeout | [`turnover-and-closeout`](references/turnover-and-closeout.md) | [Closeout Manual Kit](https://ibuilder.gumroad.com/l/axgom?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Closeout tracker, warranty register, turnover manual and seven letters |
+| Tilt-up warehouses | [`industrial-tiltup`](references/industrial-tiltup.md), [`schedule-forensics`](references/schedule-forensics.md) | [Tilt-Up Warehouse Playbook](https://ibuilder.gumroad.com/l/busiqq?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Pull plan back from TCO, panel schedule with a lift-strength check, lift day |
+| Underwriting a development | [`real-estate-finance`](references/real-estate-finance.md), [`pro-forma-review`](references/pro-forma-review.md) | [Developer Pro Forma Workbook](https://ibuilder.gumroad.com/l/mhxbq?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Monthly ground-up model with loan draws, returns, sensitivities and a JV waterfall |
+| The subcontractor's side | [`construction-delivery`](references/construction-delivery.md), [`risk-insurance`](references/risk-insurance.md) | [Subcontractor Edition](https://ibuilder.gumroad.com/l/wurlnk?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Bid proposal, exclusions library, subcontract review checklist, notices and billing |
+| Everyday PM paperwork in Claude | [`document-intelligence`](references/document-intelligence.md), [`cost-control-pay-apps`](references/cost-control-pay-apps.md) | [Claude Skills for Builders](https://ibuilder.gumroad.com/l/mggrzi?utm_source=github&utm_medium=readme&utm_campaign=master-builder) | Five task skills: RFIs, bid leveling, pay app review, submittal registers and change orders |
+
+Bundles: the [GC Buyout System](https://ibuilder.gumroad.com/l/czhjwi?utm_source=github&utm_medium=readme&utm_campaign=master-builder) (all 27 scopes plus the Start-Up Pack) and the [Project Lifecycle Bundle](https://ibuilder.gumroad.com/l/xrxpj?utm_source=github&utm_medium=readme&utm_campaign=master-builder) (pay apps, field, closeout, tilt-up and AI prompts). The full list is at [go.ibuilder.me](https://go.ibuilder.me).
+
+These kit links appear only in this README and in release notes. None of them are in the skill files the model reads.
+
 ## Structure
 
 ```
@@ -260,6 +287,7 @@ plugin/                          # generated — the skill in the layout a plugi
   skills/master-builder/         # mirror of SKILL.md + references/, built by scripts/build.py
 docs/
   banner.svg                     # README banner — cathedral bay in construction-document convention
+  releases/                      # hand-written GitHub release notes, one file per tag
 examples/
   hempstead-vertical-farm-case-study.md   # using the skill to critique the author's own 2021 thesis
   hempstead-corrected-model.xlsx          # the rebuilt, formula-driven feasibility model
@@ -277,6 +305,7 @@ scripts/
   verify_plugin.py               # simulates plugin discovery (does NOT run /plugin install)
   eval_retrieval.py              # proves the corpus answers real questions, from the right file
   eval_behavior.py               # validates + prints the behavioural grading sheet
+  release_notes.py               # prints the tag and notes for the GitHub release CI publishes
 dist/                            # generated — do not edit by hand
   master-builder.skill           # installable Claude skill (zip)
   master-builder.zip             # same package, .zip extension for the claude.ai uploader
@@ -345,6 +374,18 @@ It also found the skill's clearest limit. `numeric-sanity` **failed in both arms
 verification without the substance. **The sanity-check rule is capability-dependent**: it holds on a
 stronger model and degrades to ritual on a weaker one. Recorded in
 [`evals/results/2026-07-31-crossmodel.md`](evals/results/2026-07-31-crossmodel.md) rather than smoothed over.
+
+### Do the December 2026 additions hold up?
+
+The 29 cases added from 0.18 to 1.3 were run with the same blinded design on Claude Opus 5.5:
+
+| Cases | No skill | With skill |
+|---|---|---|
+| [0.18–1.0](evals/results/2026-12-19-v1.0-ab.md) | 6 / 15 | **14 / 15** (13 / 15 after one criterion was corrected) |
+| [1.1–1.3](evals/results/2026-12-19-v1.3-ab.md) | 8 / 14 | **14 / 14** |
+
+Each run used one model family and one grader. The fixes those runs prompted are in the
+[changelog](CHANGELOG.md).
 
 **What is *not* automated, stated plainly:** [`evals/behavior.jsonl`](evals/behavior.jsonl) holds 50
 questions with the conventions each answer must obey — states its jurisdiction and code edition, carries
