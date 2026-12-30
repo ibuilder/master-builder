@@ -38,3 +38,9 @@ Thanks for helping build this out.
 6. Open a PR describing what changed and why.
 
 Every script in `scripts/` is **stdlib-only** — no dependencies, no lockfile, nothing to install. Keep it that way.
+
+## Releases
+The top entry in `CHANGELOG.md` sets the version. When a push to `main` passes CI and no GitHub release
+exists for that version, CI publishes one with the three files in `dist/`. The notes come from
+`docs/releases/vX.Y.Z.md` if that file exists, and otherwise from the changelog entry. Preview them with
+`python scripts/release_notes.py`.
